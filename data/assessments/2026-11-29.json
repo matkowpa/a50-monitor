@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody nie wskazują wariantu A50 przez północną część gminy Sobienie-Jeziory, więc score pozostaje na poziomie 37. Materiały dotyczą zachodniego odcinka OAW albo nieaktualnego stanowiska powiatu z 2020 r.",
+      "rationale": "Oficjalny materiał GDDKiA opisuje zadanie A50/S50 na odcinku DK92–S7, czyli zachodni fragment OAW, a nie odcinek wschodni ani warianty w gminie Sobienie-Jeziory. Drugi dowód to dokument powiatu otwockiego z 2020 r., który nie przedstawia aktualnego wariantu przez pas między wsią a doliną Wisły. Brak nowego, oficjalnego sygnału o przebiegu przez tereny zalewowe i Natura 2000 w północnej części gminy. Wobec braku istotnych nowych dowodów score pozostaje bez zmiany, a confidence jest niska.",
+      "key_findings": [
+        {
+          "claim": "Oficjalny materiał GDDKiA dotyczy odcinka DK92–S7, czyli zachodniego fragmentu OAW, a nie wschodniego odcinka w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia/a50s50-od-dk92-do-s8"
+          ]
+        },
+        {
+          "claim": "Dokument powiatu otwockiego z 2020 r. nie wskazuje aktualnego wariantu przez północną część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą zachodniego odcinka OAW DK92–S7 oraz dawnego stanowiska powiatu otwockiego wobec CPK, a nie wariantu A50 na południe od Sobienie-Jezior. Brak oficjalnego wskazania przebiegu przez południową część gminy, więc ocena pozostaje na poziomie 18%.",
+      "rationale": "Poprzednia ocena tego scenariusza wynosiła 18% przy niskiej confidence, a nowe materiały nie dostarczają rozstrzygającego dowodu dla odcinka wschodniego OAW. Pierwszy dowód to strona GDDKiA dotycząca odcinka DK92–S7, czyli zachodniej części obwodnicy, a nie rejonu Sobienie-Jezior. Drugi dowód to projekt stanowiska Rady Powiatu Otwockiego z 2020 r. w sprawie Studium Lokalizacyjnego CPK, który nie wskazuje aktualnego wariantu A50 przez południową część gminy. Wobec braku oficjalnego wariantu, decyzji środowiskowej lub przetargu STEŚ dla odcinka południowo-wschodniego utrzymuję score blisko poprzedniej wartości, bez wyraźnej zmiany.",
+      "key_findings": [
+        {
+          "claim": "Nowy materiał GDDKiA dotyczy odcinka OAW DK92–S7, a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia/a50s50-od-dk92-do-s8"
+          ]
+        },
+        {
+          "claim": "Stanowisko powiatu otwockiego z 2020 r. odnosi się do Studium Lokalizacyjnego CPK, a nie do aktualnego wariantu przebiegu A50 na południe od Sobienie-Jezior.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        },
+        {
+          "claim": "Żaden z nowych dowodów nie wskazuje oficjalnego wariantu prowadzącego A50 przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia/a50s50-od-dk92-do-s8",
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "A50/S50 Obwodnica Aglomeracji Warszawskiej odcinek DK92 - S7 - Generalna Dyrekcja Dróg Krajowych i Autostrad - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia/a50s50-od-dk92-do-s8",
+      "source": "exa",
+      "published": "",
+      "snippet": "## A50/S50 Obwodnica Aglomeracji Warszawskiej odcinek DK92 - S7 Podstawowe informacje Nr drogi : A50 / S50 Nazwa odcinka : Obwodnica Aglomeracji Warszawskiej odcinek DK92 - S7 System realizacji : Projektuj i Buduj Program : Rządowy Program Budowy Dróg Krajowych do 2030 r. (z perspektywą do 2033 r.) Oddział GDDKiA : Warszawa ### Aktualnie realizowany etap - #### Przygotowanie Studium techniczno-eko",
+      "stance": "neutral"
+    },
+    {
+      "title": "4.,Projekt stanowiska w sprawie Strategicznegoi Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego - A50 - grudzień 2020",
+      "url": "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf",
+      "source": "exa",
+      "published": "",
+      "snippet": "STANOWISKO NR …./2020 RADY POWIATU OTWOCKIEGO z dnia …………..…. 2020 r. w sprawie Strategicznego Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego wraz z Prognozą oddziaływania na środowisko Pozostając w zgodzie z przepisem art. 9 ust. 1 w związku z art. 4 ust. 1 pkt 6 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2020 r., poz. 920) oraz na podstawie § 7 ust.",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 2,
+  "source_funnel": {
+    "fetched": {
+      "engine": 0,
+      "feeds": 0,
+      "agent_reach": 25,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 0,
+      "feeds": 0,
+      "agent_reach": 4,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 4
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-11-29.json"
+}
