@@ -1,0 +1,284 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [
+      {
+        "label": "brave",
+        "resultCount": 5,
+        "webSearchQueries": [
+          "A50 obwodnica Warszawy przebieg trasy"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "score": 42.01774193548387,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania"
+    },
+    {
+      "candidate_ids": [
+        "https://warszawa.fandom.com/wiki/trasa_armii_krajowej"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://warszawa.fandom.com/wiki/trasa_armii_krajowej"
+      ],
+      "score": 5.8362295081967215,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Trasa Armii Krajowej | Warszawikia | Fandom"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-03T02:06:27.548088+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "Trasa Armii Krajowej | Warszawikia | Fandom\nJest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+        "container": "warszawa.fandom.com",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 52,
+        "item_id": "WB3",
+        "local_rank_score": 0.3185,
+        "local_relevance": 0.29,
+        "metadata": {},
+        "published_at": "2026-11-19",
+        "relevance_hint": 0.8,
+        "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+        "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>.",
+        "container": "moto.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 38,
+        "item_id": "WB1",
+        "local_rank_score": 0.212,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-11-14",
+        "relevance_hint": 0.8,
+        "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+        "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Factual infrastructure-route query; prioritize official/grounding results and use community sources only for local discussion or maps."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.55,
+      "hackernews": 0.05,
+      "reddit": 0.25,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route",
+        "ranking_query": "Jaki jest przebieg trasy obwodnicy autostradowej Warszawy A50?",
+        "search_query": "A50 obwodnica Warszawy przebieg trasy",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-03",
+  "range_to": "2026-12-03",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions future A50 as part of OAW, but gives no specific route details or Sobienie-Jeziory context.",
+      "final_score": 42.01774193548387,
+      "freshness": 38,
+      "fun_explanation": "Dry infrastructure news; the delay is mildly ironic but there\u2019s no punchline.",
+      "fun_score": 8.0,
+      "item_id": "WB1",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB1",
+            "native_rank": 2,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-03",
+        "range_to": "2026-12-03"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 2
+      },
+      "rerank_score": 55.0,
+      "rrf_score": 0.008870967741935484,
+      "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>.",
+          "container": "moto.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 38,
+          "item_id": "WB1",
+          "local_rank_score": 0.212,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-11-14",
+          "relevance_hint": 0.8,
+          "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+          "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+      "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+    },
+    {
+      "candidate_id": "https://warszawa.fandom.com/wiki/trasa_armii_krajowej",
+      "cluster_id": "cluster-2",
+      "explanation": "Mentions a Warsaw express route but not A50 or the Sobienie-Jeziory route; off-target for the primary entity.",
+      "final_score": 5.8362295081967215,
+      "freshness": 52,
+      "fun_explanation": "Straight wiki definition with no wit or shareable joke.",
+      "fun_score": 3.0,
+      "item_id": "WB3",
+      "local_relevance": 0.29,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB3",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-03",
+        "range_to": "2026-12-03"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 1
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.009016393442622951,
+      "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Trasa Armii Krajowej | Warszawikia | Fandom\nJest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+          "container": "warszawa.fandom.com",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 52,
+          "item_id": "WB3",
+          "local_rank_score": 0.3185,
+          "local_relevance": 0.29,
+          "metadata": {},
+          "published_at": "2026-11-19",
+          "relevance_hint": 0.8,
+          "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+          "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+      "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-03T02:06:23.879134Z",
+      "attempted": true,
+      "items_returned": 2,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-03T02:06:23.117009Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Some sources failed: reddit"
+  ]
+}

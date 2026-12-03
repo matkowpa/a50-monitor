@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody nie dotyczą wariantowania odcinka wschodniego OAW ani pasa między wsią Sobienie-Jeziory a doliną Wisły — mówią ogólnie o strukturze OAW (S50 + przyszła A50) oraz o odcinku zachodnim w gminie Pniewy. Brak sygnałów potwierdzających korytarz północny, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Materiał z moto.pl potwierdza jedynie, że częścią OAW będą S50 i przyszła autostrada A50, ale nie wskazuje żadnego przebiegu na wschód od S7, a tym bardziej wariantu w pasie między wsią Sobienie-Jeziory a doliną Wisły. Strona gminy Pniewy dotyczy konsultacji przebiegu A50 na odcinku zachodnim, czyli obszaru odległego od powiatu otwockiego, i nie ma przełożenia na ten scenariusz. Stanowisko Rady Powiatu Otwockiego z 2020 r. wobec Studium Lokalizacyjnego CPK jest dokumentem archiwalnym, nieodnoszącym się do obecnego procesu wariantowania odcinka południowo-wschodniego. Zgodnie z kontekstem geograficznym północna granica gminy to dolina Wisły z obszarem Natura 2000 i terenami zalewowymi, co dodatkowo obciąża wariant północny, ale nie jest to nowy dowód z listy. Wobec braku nowych, istotnych sygnałów score utrzymuję blisko poprzedniej oceny (37), z confidence niska.",
+      "key_findings": [
+        {
+          "claim": "Media ogólnopolskie potwierdzają, że OAW obejmie nową drogę ekspresową S50 oraz przyszłą autostradę A50, ale nie podają żadnego wariantu przebiegu odcinka wschodniego ani pasa na północ od wsi Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+          ]
+        },
+        {
+          "claim": "Materiał gminy Pniewy dotyczy zbierania uwag do przebiegu A50 przez tę gminę, czyli odcinka zachodniego OAW — nie odnosi się do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://pniewy.pl/cms/8987/autostrada_a50"
+          ]
+        },
+        {
+          "claim": "Dokument powiatu otwockiego to stanowisko z 2020 r. wobec Studium Lokalizacyjnego CPK — archiwalne, nieprzynoszące informacji o aktualnym wariantowaniu odcinka wschodniego OAW.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "local_gov",
+      "delta_capped": false,
+      "change_reason": "local_gov: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Brak nowych, rozstrzygających dowodów wskazujących na wariant przebiegu A50 przez południową część gminy Sobienie-Jeziory. Utrzymuję score 18, ponieważ nowe materiały dotyczą ogólnych opóźnień OAW lub innych odcinków i nie wskazują wariantu w tym rejonie.",
+      "rationale": "Utrzymuję score 18, ponieważ żaden z nowych dowodów nie zawiera oficjalnego wskazania wariantu przez południową część gminy Sobienie-Jeziory. Dowód [1] mówi ogólnie o opóźnieniach OAW i przyszłej A50, bez rozstrzygnięcia przebiegu. Dowód [2] dotyczy gminy Pniewy, czyli zachodniego odcinka A50, a dowód [3] to archiwalne stanowisko powiatu otwockiego związane z SSLI CPK, bez potwierdzenia scenariusza południowego. Wobec braku nowych sygnałów dotyczących tego konkretnego korytarza score pozostaje blisko poprzedniej oceny, a confidence jest niska.",
+      "key_findings": [
+        {
+          "claim": "Nowy materiał medialny potwierdza istnienie przyszłej A50 w ramach OAW, ale nie wskazuje wariantu przebiegu przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+          ]
+        },
+        {
+          "claim": "Materiał gminy Pniewy dotyczy zachodniego odcinka A50 i nie odnosi się do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://pniewy.pl/cms/8987/autostrada_a50"
+          ]
+        },
+        {
+          "claim": "Stanowisko Rady Powiatu Otwockiego związane z SSLI CPK/A50 nie zawiera potwierdzenia przebiegu przez południową stronę gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "local_gov",
+      "delta_capped": false,
+      "change_reason": "local_gov: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa się opóźnia",
+      "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+      "source": "grounding",
+      "published": "2026-11-14",
+      "snippet": "Częścią OAW będą nowa droga ekspresowa S50 oraz <strong>przyszła autostrada A50</strong>.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Autostrada A50 - Gmina Pniewy",
+      "url": "https://pniewy.pl/cms/8987/autostrada_a50",
+      "source": "exa",
+      "published": "",
+      "snippet": "## Autostrada A50 ### Autostrada A50 Drodzy Mieszkańcy Gminy Pniewy zachęcamy do przesyłania Państwa uwag, sugestii i spostrzeżeń dotyczących przebiegu A50 przez teren naszej gminy na specjalny adres mailowy: a50@pniewy.pl utworzony przez Urząd Gminy Pniewy do zbierania Państwa opinii. Stanowisko Wójta Gminy Pniewy w sprawie Obwodnicy Aglomeracji Warszawskiej (pobierz) 025) [76.19 MB] UCHWAŁA Nr L",
+      "stance": "neutral"
+    },
+    {
+      "title": "4.,Projekt stanowiska w sprawie Strategicznegoi Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego - A50 - grudzień 2020",
+      "url": "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf",
+      "source": "exa",
+      "published": "",
+      "snippet": "STANOWISKO NR …./2020 RADY POWIATU OTWOCKIEGO z dnia …………..…. 2020 r. w sprawie Strategicznego Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego wraz z Prognozą oddziaływania na środowisko Pozostając w zgodzie z przepisem art. 9 ust. 1 w związku z art. 4 ust. 1 pkt 6 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2020 r., poz. 920) oraz na podstawie § 7 ust.",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 3,
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 0,
+      "agent_reach": 20,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 0,
+      "agent_reach": 2,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 3
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-03.json"
+}
