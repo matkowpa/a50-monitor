@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-04",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Brak nowych dowodów dotyczących wariantu północnego; dostępne materiały są ogólne lub dotyczą innych przedsięwzięć, więc utrzymuję score 37. Żaden z nowych materiałów nie wskazuje korytarza między wsią Sobienie-Jeziory a doliną Wisły.",
+      "rationale": "Poprzednia ocena tego scenariusza wynosiła 37 i opierała się na braku oficjalnego wariantu dla wschodniego odcinka OAW. Nowe dowody nie zawierają komunikatu GDDKiA, studium, raportu OOŚ ani przetargu wskazującego pas północny gminy. Źródła [2] i [3] mówią ogólnie o obwodnicach lub A50, a [1] i [4] nie dotyczą przebiegu przez tę część gminy. Wobec braku istotnych sygnałów score pozostaje bez zmiany, a confidence jest niska z powodu szczupłości i pośredniości materiału.",
+      "key_findings": [
+        {
+          "claim": "Źródło [3] wymienia A50 jako Tranzytową Obwodnicę Warszawy, ale nie podaje przebiegu na wschód od S7 ani w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo_mazowieckie"
+          ]
+        },
+        {
+          "claim": "Warszawikia opisuje otwartą w 2021 r. Południową Obwodnicę Warszawy i linie autobusowe, a nie planowany wariant A50 przez północną część gminy.",
+          "evidence_urls": [
+            "https://warszawa.fandom.com/wiki/Po%C5%82udniowa_Obwodnica_Warszawy"
+          ]
+        },
+        {
+          "claim": "Stanowisko Rady Powiatu Otwockiego dotyczy Strategicznego Studium Lokalizacyjnego CPK/A50 z 2020 r., więc jest materiałem historycznym, nie nowym wskazaniem wariantu.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        },
+        {
+          "claim": "Informacja o Sobienie Kiełczewskie Pierwsze jako miejscowości i siedzibie koła gospodyń nie odnosi się do przebiegu A50.",
+          "evidence_urls": [
+            "https://szkoleniakgw.pl/mazowieckie/otwocki/sobienie-jeziory/sobienie-kielczewskie-pierwsze"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "local_gov",
+      "delta_capped": false,
+      "change_reason": "local_gov: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Brak nowych, istotnych sygnałów o wariancie A50 prowadzącym przez południową część gminy Sobienie-Jeziory; score pozostaje na poziomie 18. Dostarczone dowody są nieistotne, ogólne lub archiwalne i nie rozstrzygają przebiegu trasy.",
+      "rationale": "Nowe dowody nie zawierają oficjalnego komunikatu GDDKiA, wskazania wariantu, decyzji środowiskowej ani przetargu dotyczącego południowego przebiegu przez gminę. Dowód [1] dotyczy koła gospodyń wiejskich, a [2] istniejącej Południowej Obwodnicy Warszawy i linii autobusowych, więc nie odnoszą się do A50/OAW w tym rejonie. Dowód [3] jedynie ogólnie wymienia A50 jako Tranzytową Obwodnicę Warszawy, bez wskazania przebiegu. Dowód [4] to archiwalne stanowisko powiatu otwockiego związane z SSLI CPK, które nie potwierdza scenariusza południowego.",
+      "key_findings": [
+        {
+          "claim": "Dowód [1] dotyczy odrębnej miejscowości i koła gospodyń wiejskich, nie zawiera informacji o przebiegu A50.",
+          "evidence_urls": [
+            "https://szkoleniakgw.pl/mazowieckie/otwocki/sobienie-jeziory/sobienie-kielczewskie-pierwsze"
+          ]
+        },
+        {
+          "claim": "Dowód [2] opisuje otwartą w 2021 r. Południową Obwodnicę Warszawy i linie autobusowe, bez odniesienia do wariantu A50 w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://warszawa.fandom.com/wiki/Po%C5%82udniowa_Obwodnica_Warszawy"
+          ]
+        },
+        {
+          "claim": "Dowód [3] wymienia A50 jako Tranzytową Obwodnicę Warszawy, ale nie wskazuje przebiegu przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo_mazowieckie"
+          ]
+        },
+        {
+          "claim": "Dowód [4] to stanowisko Rady Powiatu Otwockiego związane z SSLI CPK, bez potwierdzenia scenariusza południowego przez gminę.",
+          "evidence_urls": [
+            "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "local_gov",
+      "delta_capped": false,
+      "change_reason": "local_gov: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Sobienie Kiełczewskie Pierwsze — miejscowość i koła gospodyń wiejskich | SzkoleniaKGW.pl",
+      "url": "https://szkoleniakgw.pl/mazowieckie/otwocki/sobienie-jeziory/sobienie-kielczewskie-pierwsze",
+      "source": "grounding",
+      "published": "2026-11-27",
+      "snippet": "<strong>Sobienie</strong> Kiełczewskie Pierwsze są odrębną miejscowością i siedzibą własnego koła.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Południowa Obwodnica Warszawy | Warszawikia | Fandom",
+      "url": "https://warszawa.fandom.com/wiki/Po%C5%82udniowa_Obwodnica_Warszawy",
+      "source": "grounding",
+      "published": "2026-11-19",
+      "snippet": "Została otwarta w grudniu 2021. Trasą poruszają się linie autobusowe 229, 319 i 733.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Województwo mazowieckie – Wikipedia, wolna encyklopedia",
+      "url": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo_mazowieckie",
+      "source": "grounding",
+      "published": "2026-11-11",
+      "snippet": "Transport drogowy: droga krajowa nr 50, droga ekspresowa S50, <strong>autostrada A50 – Tranzytowa Obwodnica Warszawy</strong>.",
+      "stance": "neutral"
+    },
+    {
+      "title": "4.,Projekt stanowiska w sprawie Strategicznegoi Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego - A50 - grudzień 2020",
+      "url": "https://www.bip.powiat-otwocki.pl/plik,22845,projekt-stanowiska-w-sprawie-strategicznego-studium-lokalizacyjnego-inwestycji-centralnego-portu-komunikacyjnego-wraz-z-prognoza-oddzialywania-na-srodowisko.pdf",
+      "source": "exa",
+      "published": "",
+      "snippet": "STANOWISKO NR …./2020 RADY POWIATU OTWOCKIEGO z dnia …………..…. 2020 r. w sprawie Strategicznego Studium Lokalizacyjnego Inwestycji Centralnego Portu Komunikacyjnego wraz z Prognozą oddziaływania na środowisko Pozostając w zgodzie z przepisem art. 9 ust. 1 w związku z art. 4 ust. 1 pkt 6 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2020 r., poz. 920) oraz na podstawie § 7 ust.",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 4,
+  "source_funnel": {
+    "fetched": {
+      "engine": 4,
+      "feeds": 0,
+      "agent_reach": 21,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 4,
+      "feeds": 0,
+      "agent_reach": 2,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 6
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-04.json"
+}
