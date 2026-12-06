@@ -1,0 +1,474 @@
+y A50 Sobienie-Jeziory przebieg trasy"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "score": 47.21774193548387,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania"
+    },
+    {
+      "candidate_ids": [
+        "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991"
+      ],
+      "score": 18.8484375,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew"
+    },
+    {
+      "candidate_ids": [
+        "https://pl.wikipedia.org/wiki/autostrady_i_drogi_ekspresowe_w_polsce"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://pl.wikipedia.org/wiki/autostrady_i_drogi_ekspresowe_w_polsce"
+      ],
+      "score": 6.616229508196721,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia"
+    },
+    {
+      "candidate_ids": [
+        "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja"
+      ],
+      "score": 3.7747619047619043,
+      "sources": [
+        "grounding"
+      ],
+      "title": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-06T11:47:34.248296+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia\nLini\u0105 ci\u0105g\u0142\u0105 oznaczono drogi klasy A oraz S, natomiast lini\u0105 przerywan\u0105 \u2013 odcinki klasy GP (o parametrach S).",
+        "container": "pl.wikipedia.org",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 78,
+        "item_id": "WB4",
+        "local_rank_score": 0.195,
+        "local_relevance": 0.0,
+        "metadata": {},
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.8,
+        "snippet": "Lini\u0105 ci\u0105g\u0142\u0105 oznaczono drogi klasy A oraz S, natomiast lini\u0105 przerywan\u0105 \u2013 odcinki klasy GP (o parametrach S).",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Autostrady_i_drogi_ekspresowe_w_Polsce",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz przysz\u0142a <strong>autostrada A50</strong>.",
+        "container": "moto.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 30,
+        "item_id": "WB2",
+        "local_rank_score": 0.1595,
+        "local_relevance": 0.13,
+        "metadata": {},
+        "published_at": "2026-11-14",
+        "relevance_hint": 0.8,
+        "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz przysz\u0142a <strong>autostrada A50</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+        "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa\nW zwi\u0105zku z prowadzonym remontem i zamkni\u0119ciem drogi wojew\u00f3dzkiej nr 805 w miejscowo\u015bci <strong>Warszawice</strong> informujemy, \u017ce w dniach 12\u201320 listopada br.",
+        "container": "nka.powiat-otwocki.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 44,
+        "item_id": "WB3",
+        "local_rank_score": 0.11,
+        "local_relevance": 0.0,
+        "metadata": {},
+        "published_at": "2026-11-19",
+        "relevance_hint": 0.8,
+        "snippet": "W zwi\u0105zku z prowadzonym remontem i zamkni\u0119ciem drogi wojew\u00f3dzkiej nr 805 w miejscowo\u015bci <strong>Warszawice</strong> informujemy, \u017ce w dniach 12\u201320 listopada br.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa",
+        "url": "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja/",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew\nAwatar u\u017cytkownika Kilometry - niezalogowany 2026-11-11 19:11:23 Po <strong>obwodnicy</strong> jedzia w kierunku B\u0142ona wi\u0119c te samochody pozostan\u0105 a do\u2026",
+        "container": "e-sochaczew.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 17,
+        "item_id": "WB5",
+        "local_rank_score": 0.0815,
+        "local_relevance": 0.06,
+        "metadata": {},
+        "published_at": "2026-11-09",
+        "relevance_hint": 0.8,
+        "snippet": "Awatar u\u017cytkownika Kilometry - niezalogowany 2026-11-11 19:11:23 Po <strong>obwodnicy</strong> jedzia w kierunku B\u0142ona wi\u0119c te samochody pozostan\u0105 a do\u2026",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew",
+        "url": "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Factual infrastructure query; prioritize Polish official/grounding sources.",
+      "Hacker News is included at low weight because it is unlikely to be useful for this local road-planning topic."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.55,
+      "hackernews": 0.05,
+      "reddit": 0.25,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route Sobienie-Jeziory",
+        "ranking_query": "Jaki jest przebieg trasy obwodnicy autostradowej Warszawy A50 w rejonie Sobienie-Jeziory?",
+        "search_query": "obwodnica autostradowa Warszawy A50 Sobienie-Jeziory przebieg trasy",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions A50 and the Warsaw agglomeration bypass, but gives no specific route details for Sobienie-Jeziory.",
+      "final_score": 47.21774193548387,
+      "freshness": 30,
+      "fun_explanation": "Dry infrastructure news; no punchline.",
+      "fun_score": 5.0,
+      "item_id": "WB2",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB2",
+            "native_rank": 2,
+            "source": "grounding",
+            "subquery_label": "A50 route Sobienie-Jeziory"
+          }
+        ],
+        "range_from": "2026-11-06",
+        "range_to": "2026-12-06"
+      },
+      "native_ranks": {
+        "A50 route Sobienie-Jeziory:grounding": 2
+      },
+      "rerank_score": 65.0,
+      "rrf_score": 0.008870967741935484,
+      "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz przysz\u0142a <strong>autostrada A50</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz przysz\u0142a <strong>autostrada A50</strong>.",
+          "container": "moto.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 30,
+          "item_id": "WB2",
+          "local_rank_score": 0.1595,
+          "local_relevance": 0.13,
+          "metadata": {},
+          "published_at": "2026-11-14",
+          "relevance_hint": 0.8,
+          "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz przysz\u0142a <strong>autostrada A50</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+          "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route Sobienie-Jeziory"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+      "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+    },
+    {
+      "candidate_id": "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991",
+      "cluster_id": "cluster-2",
+      "explanation": "Discusses S50 route near Sochaczew, not A50 or the Sobienie-Jeziory section.",
+      "final_score": 18.8484375,
+      "freshness": 17,
+      "fun_explanation": "Local comment with a typo, but mostly earnest road frustration.",
+      "fun_score": 12.0,
+      "item_id": "WB5",
+      "local_relevance": 0.06,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB5",
+            "native_rank": 4,
+            "source": "grounding",
+            "subquery_label": "A50 route Sobienie-Jeziory"
+          }
+        ],
+        "range_from": "2026-11-06",
+        "range_to": "2026-12-06"
+      },
+      "native_ranks": {
+        "A50 route Sobienie-Jeziory:grounding": 4
+      },
+      "rerank_score": 20.0,
+      "rrf_score": 0.00859375,
+      "snippet": "Awatar u\u017cytkownika Kilometry - niezalogowany 2026-11-11 19:11:23 Po <strong>obwodnicy</strong> jedzia w kierunku B\u0142ona wi\u0119c te samochody pozostan\u0105 a do\u2026",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew\nAwatar u\u017cytkownika Kilometry - niezalogowany 2026-11-11 19:11:23 Po <strong>obwodnicy</strong> jedzia w kierunku B\u0142ona wi\u0119c te samochody pozostan\u0105 a do\u2026",
+          "container": "e-sochaczew.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 17,
+          "item_id": "WB5",
+          "local_rank_score": 0.0815,
+          "local_relevance": 0.06,
+          "metadata": {},
+          "published_at": "2026-11-09",
+          "relevance_hint": 0.8,
+          "snippet": "Awatar u\u017cytkownika Kilometry - niezalogowany 2026-11-11 19:11:23 Po <strong>obwodnicy</strong> jedzia w kierunku B\u0142ona wi\u0119c te samochody pozostan\u0105 a do\u2026",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew",
+          "url": "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route Sobienie-Jeziory"
+      ],
+      "title": "Trasa S50 - decyzj\u0119 o jej przebiegu przez powiat sochaczewski poznamy dopiero w po\u0142owie grudnia - wiadomo\u015bci Sochaczew",
+      "url": "https://e-sochaczew.pl/artykul/trasa-s50--decyzje-n2572991"
+    },
+    {
+      "candidate_id": "https://pl.wikipedia.org/wiki/autostrady_i_drogi_ekspresowe_w_polsce",
+      "cluster_id": "cluster-3",
+      "explanation": "Generic Polish highway overview; no mention of A50, Warsaw bypass, or Sobienie-Jeziory.",
+      "final_score": 6.616229508196721,
+      "freshness": 78,
+      "fun_explanation": "Pure Wikipedia road-class boilerplate.",
+      "fun_score": 2.0,
+      "item_id": "WB4",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB4",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route Sobienie-Jeziory"
+          }
+        ],
+        "range_from": "2026-11-06",
+        "range_to": "2026-12-06"
+      },
+      "native_ranks": {
+        "A50 route Sobienie-Jeziory:grounding": 1
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.009016393442622951,
+      "snippet": "Lini\u0105 ci\u0105g\u0142\u0105 oznaczono drogi klasy A oraz S, natomiast lini\u0105 przerywan\u0105 \u2013 odcinki klasy GP (o parametrach S).",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia\nLini\u0105 ci\u0105g\u0142\u0105 oznaczono drogi klasy A oraz S, natomiast lini\u0105 przerywan\u0105 \u2013 odcinki klasy GP (o parametrach S).",
+          "container": "pl.wikipedia.org",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 78,
+          "item_id": "WB4",
+          "local_rank_score": 0.195,
+          "local_relevance": 0.0,
+          "metadata": {},
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.8,
+          "snippet": "Lini\u0105 ci\u0105g\u0142\u0105 oznaczono drogi klasy A oraz S, natomiast lini\u0105 przerywan\u0105 \u2013 odcinki klasy GP (o parametrach S).",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia",
+          "url": "https://pl.wikipedia.org/wiki/Autostrady_i_drogi_ekspresowe_w_Polsce",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route Sobienie-Jeziory"
+      ],
+      "title": "Autostrady i drogi ekspresowe w Polsce \u2013 Wikipedia, wolna encyklopedia",
+      "url": "https://pl.wikipedia.org/wiki/Autostrady_i_drogi_ekspresowe_w_Polsce"
+    },
+    {
+      "candidate_id": "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja",
+      "cluster_id": "cluster-4",
+      "explanation": "About local bus route changes near Warszawice; no A50, Warsaw bypass, or Sobienie-Jeziory entity.",
+      "final_score": 3.7747619047619043,
+      "freshness": 44,
+      "fun_explanation": "Official bus-route notice; no humor or wit.",
+      "fun_score": 3.0,
+      "item_id": "WB3",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB3",
+            "native_rank": 3,
+            "source": "grounding",
+            "subquery_label": "A50 route Sobienie-Jeziory"
+          }
+        ],
+        "range_from": "2026-11-06",
+        "range_to": "2026-12-06"
+      },
+      "native_ranks": {
+        "A50 route Sobienie-Jeziory:grounding": 3
+      },
+      "rerank_score": 5.0,
+      "rrf_score": 0.00873015873015873,
+      "snippet": "W zwi\u0105zku z prowadzonym remontem i zamkni\u0119ciem drogi wojew\u00f3dzkiej nr 805 w miejscowo\u015bci <strong>Warszawice</strong> informujemy, \u017ce w dniach 12\u201320 listopada br.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa\nW zwi\u0105zku z prowadzonym remontem i zamkni\u0119ciem drogi wojew\u00f3dzkiej nr 805 w miejscowo\u015bci <strong>Warszawice</strong> informujemy, \u017ce w dniach 12\u201320 listopada br.",
+          "container": "nka.powiat-otwocki.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 44,
+          "item_id": "WB3",
+          "local_rank_score": 0.11,
+          "local_relevance": 0.0,
+          "metadata": {},
+          "published_at": "2026-11-19",
+          "relevance_hint": 0.8,
+          "snippet": "W zwi\u0105zku z prowadzonym remontem i zamkni\u0119ciem drogi wojew\u00f3dzkiej nr 805 w miejscowo\u015bci <strong>Warszawice</strong> informujemy, \u017ce w dniach 12\u201320 listopada br.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa",
+          "url": "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja/",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route Sobienie-Jeziory"
+      ],
+      "title": "INFORMACJA O ZMIANACH W KOMUNIKACJI DLA LINII S1 \u2013 AKTUALIZACJA - Nadwi\u015bla\u0144ska Komunikacja Autobusowa",
+      "url": "https://nka.powiat-otwocki.pl/informacja-o-zmianach-w-komunikacji-dla-linii-s1-aktualizacja/"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-06T11:47:28.448696Z",
+      "attempted": true,
+      "items_returned": 4,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-06T11:47:27.851424Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source.",
+    "Some sources failed: reddit"
+  ]
+}
+
+--- STDERR ---
+/last30days · researching: obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory
+⏳ [95mProcessing[0m Organizing findings...
+[Planner] Plan: intent=factual, freshness=balanced_recent, cluster_mode=none, subqueries=1, source=llm
+[Planner]   sq1 label=A50 route Sobienie-Jeziory search="obwodnica autostradowa Warszawy A50 Sobienie-Jeziory przebieg trasy" sources=[grounding,reddit]
+[RedditKeyless] Tier 1 (RSS) 0 posts; score-only; 0 scored cards
+✓ Research complete (12.1s) - Reddit: 0 threads, YouTube: 0 videos, HN: 0 stories, Web: 4 results
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-06/report.json
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-06/obwodnica-autostradowa-warszawy-a50-przebieg-trasy-sobienie-jeziory-raw.json

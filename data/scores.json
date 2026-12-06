@@ -6987,6 +6987,99 @@
         "merged": 2,
         "new": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Utrzymuję ocenę 37%: nowe dowody nie zawierają oficjalnego wskazania wariantu przez północną część gminy, a jeden z nich dotyczy zachodniego odcinka OAW.",
+          "rationale": "Poprzednia ocena 37% opierała się na braku rozstrzygnięć dla odcinka wschodniego. Nowy materiał Sobienie.pl ma charakter redakcyjny i choć zbiera dokumenty oraz uchwałę gminy, nie przedstawia oficjalnego wariantu północnego. Pismo Ministerstwa Infrastruktury odnosi się do odcinka DK92–S7 i stwierdza brak preferowanego wariantu na obecnym etapie, więc nie przesądza przebiegu w gminie. Wobec braku oficjalnego komunikatu GDDKiA o wariancie przez północny pas, score pozostaje bez zmiany, a confidence jest niska.",
+          "key_findings": [
+            {
+              "claim": "Lokalne opracowanie Sobienie.pl zbiera dokumenty GDDKiA i uchwałę rady gminy, ale nie wskazuje oficjalnego wariantu przebiegu przez północną część gminy.",
+              "evidence_urls": [
+                "https://sobienie.pl/a50"
+              ]
+            },
+            {
+              "claim": "Minister Infrastruktury podaje, że na odcinku od DK92 do S7 żaden z dotychczas przedstawionych wariantów OAW nie jest preferowany; to odcinek zachodni, więc nie rozstrzyga o gminie Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Oba nowe dowody mają charakter ogólny: redakcyjne opracowanie serwisu gminnego oraz ministerialna odpowiedź dotycząca wyłącznie odcinka DK92–S7. Żaden nie wskazuje wariantu przebiegu przez południową część gminy Sobienie-Jeziory, więc utrzymuję poprzednią ocenę.",
+          "rationale": "Materiał sobienie.pl jest jawnie opisany jako opracowanie redakcji, a nie pismo urzędu, i odsyła po oficjalne stanowisko na stronę UG — nie dostarcza więc rozstrzygnięcia co do wariantu. Pismo Ministerstwa Infrastruktury dotyczy odcinka od DK92 do S7 i stwierdza jedynie, że na obecnym etapie żaden z przedstawionych wariantów nie jest preferowany, co nie odnosi się do odcinka wschodniego ani do korytarza na południe od wsi Sobienie-Jeziory. Brak oficjalnego komunikatu GDDKiA, wskazania wariantu, przetargu na STEŚ odcinka południowo-wschodniego lub dokumentu środowiskowego, który lokowałby trasę po południowej stronie gminy. Wobec braku nowych, istotnych sygnałów score pozostaje na poziomie poprzedniej oceny (18), a jakość dowodów uzasadnia confidence „niska”.",
+          "key_findings": [
+            {
+              "claim": "Opracowanie sobienie.pl ma charakter redakcyjny, a nie urzędowy — oficjalne stanowisko gminy znajduje się na stronie urzędu, więc materiał nie rozstrzyga o wariancie przebiegu.",
+              "evidence_urls": [
+                "https://sobienie.pl/a50"
+              ]
+            },
+            {
+              "claim": "Ministerstwo Infrastruktury podaje, że na obecnym etapie prac żaden z dotychczas przedstawionych wariantów OAW na odcinku DK92–S7 nie jest preferowany, co dotyczy odcinka zachodniego, a nie korytarza w gminie Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "A50 a gmina Sobienie-Jeziory — co naprawdę wiadomo | Sobienie.pl",
+          "url": "https://sobienie.pl/a50",
+          "source": "exa",
+          "published": "",
+          "snippet": "To opracowanie redakcji, nie pismo urzędu. Zebraliśmy dokumenty GDDKiA, uchwałę rady gminy i przepisy w jedno miejsce. Oficjalne stanowisko gminy znajdziesz na stronie urzędu. Odpowiedź jest niewygodna dla obu stron sporu: żadna z krążących map nie pokazuje przebiegu A50 przez naszą gminę, bo taki przebieg nie został jeszcze narysowany — a jednocześnie nic nie gwarantuje, że nie zostanie. Poniżej",
+          "stance": "neutral"
+        },
+        {
+          "title": "Minister Infrastruktury",
+          "url": "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58",
+          "source": "exa",
+          "published": "",
+          "snippet": "Co istotne, w ramach aktualnego etapu prac żaden z dotychczas przedstawionych wariantów przebiegu OAW na odcinku od drogi krajowej nr 92 (bez węzła) do drogi ekspresowej S7 (z węzłem) nie jest preferowany ani rekomendowany do wniosku 0 wydanie decyzji o",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 2,
+      "source_funnel": {
+        "fetched": {
+          "engine": 1,
+          "feeds": 0,
+          "agent_reach": 16,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 1,
+          "feeds": 0,
+          "agent_reach": 2,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 3
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-06.json"
     }
   ]
 }
