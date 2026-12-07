@@ -1,0 +1,388 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [
+      {
+        "label": "brave",
+        "resultCount": 5,
+        "webSearchQueries": [
+          "A50 obwodnica Warszawy przebieg trasy"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+      ],
+      "score": 40.98253968253968,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania"
+    },
+    {
+      "candidate_ids": [
+        "https://pl.wikipedia.org/wiki/droga_ekspresowa_s8_(polska)"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://pl.wikipedia.org/wiki/droga_ekspresowa_s8_(polska)"
+      ],
+      "score": 25.654098360655738,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia"
+    },
+    {
+      "candidate_ids": [
+        "https://warszawa.fandom.com/wiki/trasa_armii_krajowej"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://warszawa.fandom.com/wiki/trasa_armii_krajowej"
+      ],
+      "score": 5.525322580645161,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Trasa Armii Krajowej | Warszawikia | Fandom"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T13:13:35.833213+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia\n<strong>Trasa S8 jest te\u017c cz\u0119\u015bci\u0105 Ekspresowej Obwodnicy Warszawy</strong> (na odcinku w. Konotopa-w.",
+        "container": "pl.wikipedia.org",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 84,
+        "item_id": "WB5",
+        "local_rank_score": 0.32699999999999996,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-12-05",
+        "relevance_hint": 0.8,
+        "snippet": "<strong>Trasa S8 jest te\u017c cz\u0119\u015bci\u0105 Ekspresowej Obwodnicy Warszawy</strong> (na odcinku w. Konotopa-w.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Droga_ekspresowa_S8_(Polska)",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Trasa Armii Krajowej | Warszawikia | Fandom\nJest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+        "container": "warszawa.fandom.com",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 42,
+        "item_id": "WB4",
+        "local_rank_score": 0.2285,
+        "local_relevance": 0.19,
+        "metadata": {},
+        "published_at": "2026-11-19",
+        "relevance_hint": 0.8,
+        "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+        "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>. Oto jedna z tras, kt\u00f3ra jest potrzebna niemal od zaraz.",
+        "container": "moto.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 28,
+        "item_id": "WB2",
+        "local_rank_score": 0.187,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-11-14",
+        "relevance_hint": 0.8,
+        "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>. Oto jedna z tras, kt\u00f3ra jest potrzebna niemal od zaraz.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+        "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Factual infrastructure route query; prioritize grounding and local community context."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.55,
+      "hackernews": 0.1,
+      "reddit": 0.2,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route alignment",
+        "ranking_query": "Jaki jest przebieg trasy obwodnicy autostradowej Warszawy A50, zw\u0142aszcza w rejonie Sobienie-Jeziory?",
+        "search_query": "A50 obwodnica Warszawy przebieg trasy",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-07",
+  "range_to": "2026-12-07",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://moto.pl/motopl/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions future A50 as part of OAW, so it is relevant to A50, but it lacks route alignment details and does not mention Sobienie-Jeziory.",
+      "final_score": 40.98253968253968,
+      "freshness": 28,
+      "fun_explanation": "Dry infrastructure news; no punchline or wit.",
+      "fun_score": 8.0,
+      "item_id": "WB2",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB2",
+            "native_rank": 3,
+            "source": "grounding",
+            "subquery_label": "A50 route alignment"
+          }
+        ],
+        "range_from": "2026-11-07",
+        "range_to": "2026-12-07"
+      },
+      "native_ranks": {
+        "A50 route alignment:grounding": 3
+      },
+      "rerank_score": 55.0,
+      "rrf_score": 0.00873015873015873,
+      "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>. Oto jedna z tras, kt\u00f3ra jest potrzebna niemal od zaraz.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania\nCz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>. Oto jedna z tras, kt\u00f3ra jest potrzebna niemal od zaraz.",
+          "container": "moto.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 28,
+          "item_id": "WB2",
+          "local_rank_score": 0.187,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-11-14",
+          "relevance_hint": 0.8,
+          "snippet": "Cz\u0119\u015bci\u0105 OAW b\u0119d\u0105 nowa droga ekspresowa S50 oraz <strong>przysz\u0142a autostrada A50</strong>. Oto jedna z tras, kt\u00f3ra jest potrzebna niemal od zaraz.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+          "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route alignment"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej. Kiedy doczekamy nowej trasy? Sprawa si\u0119 op\u00f3\u017ania",
+      "url": "https://moto.pl/MotoPL/7,190330,33130820,obwodnica-aglomeracji-warszawskiej-kiedy-doczekamy-nowej-trasy.html"
+    },
+    {
+      "candidate_id": "https://pl.wikipedia.org/wiki/droga_ekspresowa_s8_(polska)",
+      "cluster_id": "cluster-2",
+      "explanation": "Mentions S8 and Ekspresowa Obwodnica Warszawy, but not A50 or Sobienie-Jeziory; off-target for the specific A50 route query.",
+      "final_score": 25.654098360655738,
+      "freshness": 84,
+      "fun_explanation": "Encyclopedic road fact; completely straight.",
+      "fun_score": 3.0,
+      "item_id": "WB5",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB5",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route alignment"
+          }
+        ],
+        "range_from": "2026-11-07",
+        "range_to": "2026-12-07"
+      },
+      "native_ranks": {
+        "A50 route alignment:grounding": 1
+      },
+      "rerank_score": 20.0,
+      "rrf_score": 0.009016393442622951,
+      "snippet": "<strong>Trasa S8 jest te\u017c cz\u0119\u015bci\u0105 Ekspresowej Obwodnicy Warszawy</strong> (na odcinku w. Konotopa-w.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia\n<strong>Trasa S8 jest te\u017c cz\u0119\u015bci\u0105 Ekspresowej Obwodnicy Warszawy</strong> (na odcinku w. Konotopa-w.",
+          "container": "pl.wikipedia.org",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 84,
+          "item_id": "WB5",
+          "local_rank_score": 0.32699999999999996,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-12-05",
+          "relevance_hint": 0.8,
+          "snippet": "<strong>Trasa S8 jest te\u017c cz\u0119\u015bci\u0105 Ekspresowej Obwodnicy Warszawy</strong> (na odcinku w. Konotopa-w.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia",
+          "url": "https://pl.wikipedia.org/wiki/Droga_ekspresowa_S8_(Polska)",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route alignment"
+      ],
+      "title": "Droga ekspresowa S8 (Polska) \u2013 Wikipedia, wolna encyklopedia",
+      "url": "https://pl.wikipedia.org/wiki/Droga_ekspresowa_S8_(Polska)"
+    },
+    {
+      "candidate_id": "https://warszawa.fandom.com/wiki/trasa_armii_krajowej",
+      "cluster_id": "cluster-3",
+      "explanation": "Mentions a Warsaw bypass-related road but not A50 or Sobienie-Jeziory; weak relevance.",
+      "final_score": 5.525322580645161,
+      "freshness": 42,
+      "fun_explanation": "Dry wiki-style route description; no humor.",
+      "fun_score": 4.0,
+      "item_id": "WB4",
+      "local_relevance": 0.19,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB4",
+            "native_rank": 2,
+            "source": "grounding",
+            "subquery_label": "A50 route alignment"
+          }
+        ],
+        "range_from": "2026-11-07",
+        "range_to": "2026-12-07"
+      },
+      "native_ranks": {
+        "A50 route alignment:grounding": 2
+      },
+      "rerank_score": 15.0,
+      "rrf_score": 0.008870967741935484,
+      "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Trasa Armii Krajowej | Warszawikia | Fandom\nJest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+          "container": "warszawa.fandom.com",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 42,
+          "item_id": "WB4",
+          "local_rank_score": 0.2285,
+          "local_relevance": 0.19,
+          "metadata": {},
+          "published_at": "2026-11-19",
+          "relevance_hint": 0.8,
+          "snippet": "Jest to trasa <strong>szybkiego ruchu od Po\u0142udniowej Obwodnicy Warszawy w Morach do ul</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+          "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route alignment"
+      ],
+      "title": "Trasa Armii Krajowej | Warszawikia | Fandom",
+      "url": "https://warszawa.fandom.com/wiki/Trasa_Armii_Krajowej"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-07T13:13:32.017564Z",
+      "attempted": true,
+      "items_returned": 3,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-07T13:13:31.368544Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source.",
+    "Some sources failed: reddit"
+  ]
+}
+
+--- STDERR ---
+/last30days · researching: obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory
+⏳ [95mProcessing[0m Removing duplicates...
+[Planner] Plan: intent=factual, freshness=balanced_recent, cluster_mode=none, subqueries=1, source=llm
+[Planner]   sq1 label=A50 route alignment search="A50 obwodnica Warszawy przebieg trasy" sources=[grounding,reddit]
+[RedditKeyless] Tier 1 (RSS) 0 posts; score-only; 0 scored cards
+✓ Research complete (9.5s) - Reddit: 0 threads, YouTube: 0 videos, HN: 0 stories, Web: 3 results
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-07/report.json
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-07/obwodnica-autostradowa-warszawy-a50-przebieg-trasy-sobienie-jeziory-raw.json
