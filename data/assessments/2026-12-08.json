@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Brak nowych dowodów w podglądanych źródłach — utrzymuję poprzednią ocenę (37%).",
+      "trend_vs_prev": 0,
+      "rationale": "Brak nowych dowodów w podglądanych źródłach — utrzymuję poprzednią ocenę (37%).",
+      "key_findings": [],
+      "score_raw": 37,
+      "evidence_grade": "none",
+      "delta_capped": false,
+      "change_reason": "brak nowych dowodów — utrzymano poprzednią ocenę"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Brak nowych dowodów w podglądanych źródłach — utrzymuję poprzednią ocenę (18%).",
+      "trend_vs_prev": 0,
+      "rationale": "Brak nowych dowodów w podglądanych źródłach — utrzymuję poprzednią ocenę (18%).",
+      "key_findings": [],
+      "score_raw": 18,
+      "evidence_grade": "none",
+      "delta_capped": false,
+      "change_reason": "brak nowych dowodów — utrzymano poprzednią ocenę"
+    }
+  },
+  "sources_found": 0,
+  "engine_status": "no-new-evidence",
+  "assessment_path": "data/assessments/2026-12-08.json",
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 0,
+      "agent_reach": 17,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 0,
+      "agent_reach": 1,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 2,
+    "new": 0
+  },
+  "evidence": []
+}
