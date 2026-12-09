@@ -143,6 +143,18 @@
       "grade": "official",
       "confirmed": true,
       "snippet": "A50 / S50 Nazwa odcinka : Obwodnica Aglomeracji Warszawskiej odcinek DK92 - S7 System realizacji : z perspektywą do 2033 r.) ### Aktualnie realizowany etap - #### Przygotowanie Studium techniczno-ekonomiczno-środowiskowe"
+    },
+    {
+      "id": "6154b30ecf4d",
+      "date": "2026-12-09",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Obwodnica Warszawy S50 z nowym przebiegiem hybrydowym przez Nową Suchą a nie Sochaczew - wiadomości",
+      "url": "https://e-sochaczew.pl/artykul/obwodnica-warszawy-s50-n2603789",
+      "host": "e-sochaczew.pl",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "…dnia przedstawiono wyniki analizy wariantów przebiegu Obwodnicy Aglomeracji Warszawskiej na <strong>odcinku od drogi krajowej nr 92 do trasy S7</strong>."
     }
   ]
 }

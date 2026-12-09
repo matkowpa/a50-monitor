@@ -7215,6 +7215,121 @@
         "merged": 2,
         "new": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Nowe dowody dotyczą wyłącznie zachodniego odcinka OAW (DK92–S7) i nie zawierają żadnych rozstrzygnięć dla odcinka wschodniego przez gminę Sobienie-Jeziory. Brak podstaw do zmiany oceny — utrzymuję 37%.",
+          "rationale": "Wszystkie trzy nowe pozycje odnoszą się do odcinka OAW między DK92 a S7 (rejon Sochaczewa, Nowej Suchej), a nie do odcinka wschodniego, na którym leży gmina Sobienie-Jeziory. Ministerstwo Infrastruktury wprost wskazuje, że na tym etapie żaden z wariantów odcinka DK92–S7 nie jest preferowany, co potwierdza wczesną fazę procesu i brak wiążących rozstrzygnięć także dla wschodu. Scenariusz północny (pas między wsią a doliną Wisły, w tym nowy ślad przez środkowo-północny pas gminy) pozostaje hipotezą bez oficjalnego potwierdzenia w wariancie, studium czy decyzji środowiskowej. Ponieważ dowody są nieistotne dla tego scenariusza, score trzymam blisko poprzedniej oceny (37%), a jakość dowodów dla tego terenu pozostaje niska.",
+          "key_findings": [
+            {
+              "claim": "Nowe doniesienia o przebiegu S50/A50 dotyczą wyłącznie odcinka od DK92 do S7 (rejon Sochaczewa i Nowej Suchej), a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://e-sochaczew.pl/artykul/obwodnica-warszawy-s50-n2603789",
+                "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2dzYi1MLTFnQkRnM1prNVUyeDFFa3NZTUFLWHRsZXp4cUJZVUR0cUtSc21JNFdsYlVGamZpU0JFamdUcXoxVjRtUnhhdG9JbUlaUVRrTUxFcFJFbHFhaHhfM1NNTWJGTGp3dmttcG9ieU5yTlRkUTFRMWFVV1VSRVJFbw?oc=5"
+              ]
+            },
+            {
+              "claim": "Resort infrastruktury potwierdza, że na obecnym etapie żaden z przedstawionych wariantów OAW na odcinku DK92–S7 nie jest preferowany, co wskazuje na brak rozstrzygnięć wariantowych również dla pozostałych odcinków.",
+              "evidence_urls": [
+                "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58"
+              ]
+            },
+            {
+              "claim": "Brak nowych, oficjalnych sygnałów (komunikat GDDKiA, wskazanie wariantu, DŚU, przetarg STEŚ) dotyczących przebiegu trasy przez północną część gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58",
+                "https://e-sochaczew.pl/artykul/obwodnica-warszawy-s50-n2603789"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Wszystkie trzy nowe dowody dotyczą wyłącznie zachodniego odcinka OAW (DK92–S7, rejon Sochaczewa i Nowej Suchej) i nie odnoszą się do odcinka wschodniego ani do gminy Sobienie-Jeziory. Brak nowych sygnałów dla scenariusza południowego, więc utrzymuję poprzednią ocenę 18%.",
+          "rationale": "Nowe materiały opisują wyłącznie rozstrzygnięcia dla odcinka od DK92 do S7, czyli fragmentu zachodniego OAW, oddalonego o ponad 60 km od gminy Sobienie-Jeziory. Ministerstwo Infrastruktury wskazuje, że na tym etapie żaden z wariantów tego odcinka nie jest preferowany, co potwierdza jedynie wczesną fazę procedury, ale nie mówi nic o korytarzu wschodnim. Dla scenariusza południowego nadal brak jakiegokolwiek oficjalnego dokumentu GDDKiA, studium, raportu OOŚ czy przetargu STEŚ, który wskazywałby przebieg na południe od wsi Sobienie-Jeziory. Poprzednia ocena 18% opierała się na tym samym stanie wiedzy, a nowe dowody jej nie podważają ani nie wzmacniają. Zgodnie z rubryką przy braku istotnych nowych sygnałów score pozostaje bez zmian, a confidence pozostaje niska.",
+          "key_findings": [
+            {
+              "claim": "Nowe dowody dotyczą wyłącznie zachodniego odcinka OAW od DK92 do S7 — przedstawiono wyniki analizy wariantów dla tego fragmentu, a nie dla odcinka wschodniego.",
+              "evidence_urls": [
+                "https://e-sochaczew.pl/artykul/obwodnica-warszawy-s50-n2603789"
+              ]
+            },
+            {
+              "claim": "Pierwszy ujawniony fragment przebiegu A50 dotyczy okolic Sochaczewa, czyli rejonu odległego od gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2dzYi1MLTFnQkRnM1prNVUyeDFFa3NZTUFLWHRsZXp4cUJZVUR0cUtSc21JNFdsYlVGamZpU0JFamdUcXoxVjRtUnhhdG9JbUlaUVRrTUxFcFJFbHFhaHhfM1NNTWJGTGp3dmttcG9ieU5yTlRkUTFRMWFVV1VSRVJFbw?oc=5"
+              ]
+            },
+            {
+              "claim": "Minister Infrastruktury potwierdza, że na obecnym etapie żaden z wariantów odcinka DK92–S7 nie jest preferowany, co oznacza brak rozstrzygnięć także dla kierunku wschodniego.",
+              "evidence_urls": [
+                "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "Obwodnica Warszawy S50 z nowym przebiegiem hybrydowym przez Nową Suchą a nie Sochaczew - wiadomości",
+          "url": "https://e-sochaczew.pl/artykul/obwodnica-warszawy-s50-n2603789",
+          "source": "grounding",
+          "published": "2026-12-09",
+          "snippet": "…dnia przedstawiono wyniki analizy wariantów przebiegu Obwodnicy Aglomeracji Warszawskiej na <strong>odcinku od drogi krajowej nr 92 do trasy S7</strong>.",
+          "stance": "neutral"
+        },
+        {
+          "title": "Przebieg A50 w okolicy Sochaczewa - poznaliśmy pierwszy fragment - UM Sochaczew",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2dzYi1MLTFnQkRnM1prNVUyeDFFa3NZTUFLWHRsZXp4cUJZVUR0cUtSc21JNFdsYlVGamZpU0JFamdUcXoxVjRtUnhhdG9JbUlaUVRrTUxFcFJFbHFhaHhfM1NNTWJGTGp3dmttcG9ieU5yTlRkUTFRMWFVV1VSRVJFbw?oc=5",
+          "source": "Google News: A50 przebieg",
+          "published": "2026-12-09",
+          "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2dzYi1MLTFnQkRnM1prNVUyeDFFa3NZTUFLWHRsZXp4cUJZVUR0cUtSc21JNFdsYlVGamZpU0JFamdUcXoxVjRtUnhhdG9JbUlaUVRrTUxFcFJFbHFhaHhfM1NNTWJGTGp3dmttcG9ieU5yTlRkUTFRMWFVV1VSRVJFbw?oc=5\" target=\"_blank\">Przebieg A50 w okolicy Sochaczewa - poznaliśmy pierwszy fragment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UM Sochaczew</font>",
+          "stance": "neutral"
+        },
+        {
+          "title": "Minister Infrastruktury",
+          "url": "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58",
+          "source": "exa",
+          "published": "",
+          "snippet": "Co istotne, w ramach aktualnego etapu prac żaden z dotychczas przedstawionych wariantów przebiegu OAW na odcinku od drogi krajowej nr 92 (bez węzła) do drogi ekspresowej S7 (z węzłem) nie jest preferowany ani rekomendowany do wniosku 0 wydanie decyzji o",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 3,
+      "source_funnel": {
+        "fetched": {
+          "engine": 1,
+          "feeds": 1,
+          "agent_reach": 18,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 1,
+          "feeds": 1,
+          "agent_reach": 1,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 3
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-09.json"
     }
   ]
 }
