@@ -155,6 +155,42 @@
       "grade": "media",
       "confirmed": false,
       "snippet": "…dnia przedstawiono wyniki analizy wariantów przebiegu Obwodnicy Aglomeracji Warszawskiej na <strong>odcinku od drogi krajowej nr 92 do trasy S7</strong>."
+    },
+    {
+      "id": "92c7f74b1924",
+      "date": "2026-12-10",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "OAW. GDDKiA wskazała preferowany wariant zachodniego odcinka obwodnicy Warszawy - Grojec24.net",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5",
+      "host": "news.google.com",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk"
+    },
+    {
+      "id": "95b0454273f2",
+      "date": "2026-12-10",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "BIP - Urząd Gminy w Chynowie » BIP - Urząd Gminy w Chynowie » Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Aglomeracji Warszawskiej (OAW)",
+      "url": "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw",
+      "host": "bip.chynow.pl",
+      "grade": "local_gov",
+      "confirmed": true,
+      "snippet": "- na terenie naszej gminy nie prowadzi się prac projektowych, - nie istnieją koncepcje, mapy ani rysunki przebiegu OAW na terenie gminy Chynów. Do niedawna nie było podstaw do protestu, bo nie istniał żaden Kiedy sytuacja się zmieniła W ost"
+    },
+    {
+      "id": "c94dec4c6f6c",
+      "date": "2026-12-10",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "host": "gov.pl",
+      "grade": "official",
+      "confirmed": true,
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzyst"
     }
   ]
 }

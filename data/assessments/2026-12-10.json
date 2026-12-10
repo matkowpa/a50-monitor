@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-10",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą wyłącznie zachodniego odcinka OAW (DK92–S7) i wyboru jego wariantu, nie wnosząc nic o odcinku wschodnim, na którym leży gmina Sobienie-Jeziory. Brak nowych sygnałów co do wariantu północnego, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Wszystkie nowe pozycje opisują rozstrzygnięcie GDDKiA dla pierwszej, zachodniej części OAW (DK92–S7), a nie odcinek wschodni, w którym leży gmina Sobienie-Jeziory. Oficjalny komunikat GDDKiA potwierdza jedynie wybór najkorzystniejszego wariantu tej pierwszej części, bez jakiegokolwiek odniesienia do pasa między wsią a doliną Wisły. Komunikat gminy Góra Kalwaria wskazuje, że dla odcinka południowo-wschodniego nie są prowadzone prace projektowe, co utrzymuje wczesną fazę procesu i brak wiążących wariantów. Pojedynczy materiał lokalny o A50 w powiecie otwockim nie wskazuje przebiegu przez północną część gminy, więc nie podnosi tego score; pozostaje on blisko poprzedniej wartości 37, z confidence niską z uwagi na brak dowodów dotyczących wprost tego scenariusza.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant wyłącznie dla pierwszej, zachodniej części OAW, bez rozstrzygnięć dla odcinka wschodniego obejmującego gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5"
+          ]
+        },
+        {
+          "claim": "Gmina Góra Kalwaria publikuje stanowisko GDDKiA, że nie są prowadzone prace projektowe związane z przebiegiem południowo-wschodniego odcinka OAW.",
+          "evidence_urls": [
+            "https://gorakalwaria.pl/wiadomosci/temat/242"
+          ]
+        },
+        {
+          "claim": "Media lokalne powiatu otwockiego relacjonują decyzję o wariancie zachodnim OAW i otwarcie pytają o przyszłość A50 w powiecie, nie wskazując jednak wariantu przez północną część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5"
+          ]
+        },
+        {
+          "claim": "Docelowy pierścień wokół Warszawy mają tworzyć S50 i A50, co potwierdza ramy projektu, ale nie przesądza przebiegu przez gminę.",
+          "evidence_urls": [
+            "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+          ]
+        },
+        {
+          "claim": "Inne gminy (np. Chynów) otrzymują komunikaty, że na ich terenie nie istnieją koncepcje ani rysunki przebiegu OAW, co potwierdza ogólnie wczesną fazę dokumentacyjną.",
+          "evidence_urls": [
+            "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe materiały dotyczą wyłącznie zachodniego odcinka OAW (DK92–S7) i wyboru jego wariantu inwestorskiego; nie pojawił się żaden sygnał o korytarzu wschodnim przez powiat otwocki. Brak podstaw do zmiany oceny scenariusza południowego w gminie Sobienie-Jeziory.",
+      "rationale": "Nowe dowody z 9–10 grudnia 2026 r. opisują rozstrzygnięcie GDDKiA dla pierwszej, zachodniej części OAW, oddalonej o ponad 60 km od gminy Sobienie-Jeziory, i nie zawierają żadnej informacji o wariantach na wschód od S7. Komunikat GDDKiA oraz media ogólnopolskie potwierdzają jedynie ramową strukturę pierścienia (S50 + A50) i kolejność procedowania, co było już uwzględnione w poprzedniej ocenie. Stanowiska gmin Góra Kalwaria i Chynów wskazują, że dla odcinka południowo-wschodniego nie prowadzi się prac projektowych ani nie istnieją mapy przebiegu, więc hipoteza trasy na południe od wsi pozostaje niepotwierdzona. Wobec braku nowych, istotnych dowodów dotyczących tego scenariusza score utrzymuję na poziomie poprzedniej oceny (18), a confidence pozostaje niska z powodu szczupłości i pośredniości materiałów.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant pierwszej części OAW, ale dotyczy to wyłącznie części zachodniej — nie odcinka wschodniego przez powiat otwocki.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Media ogólnopolskie opisują planowany przebieg pierwszego odcinka OAW i ramowy podział na S50 oraz A50, bez jakichkolwiek odniesień do korytarza w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+          ]
+        },
+        {
+          "claim": "Gmina Góra Kalwaria informuje, że nie są prowadzone prace projektowe związane z przebiegiem południowo-wschodniego odcinka OAW, co potwierdza brak wariantów dla tego terenu.",
+          "evidence_urls": [
+            "https://gorakalwaria.pl/wiadomosci/temat/242"
+          ]
+        },
+        {
+          "claim": "Gmina Chynów podaje, że nie istnieją koncepcje ani mapy przebiegu OAW na jej terenie — to kolejny sygnał wczesnej fazy procedury, bez przełożenia na korytarz wschodni.",
+          "evidence_urls": [
+            "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+          ]
+        },
+        {
+          "claim": "Materiały prasowe o wyborze wariantu zachodniego nie zawierają żadnej informacji o przebiegu A50 w powiecie otwockim, więc nie zmieniają oceny scenariusza południowego w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim? - iOtwock.info",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5\" target=\"_blank\">Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iOtwock.info</font>",
+      "stance": "neutral"
+    },
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej – znamy planowany przebieg pierwszego odcinka",
+      "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+      "source": "grounding",
+      "published": "2026-12-09",
+      "snippet": "Docelowo pierścień wokół <strong>Warszawy</strong> utworzą droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+      "stance": "neutral"
+    },
+    {
+      "title": "OAW. GDDKiA wskazała preferowany wariant zachodniego odcinka obwodnicy Warszawy - Grojec24.net",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-09",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5\" target=\"_blank\">OAW. GDDKiA wskazała preferowany wariant zachodniego odcinka obwodnicy Warszawy</a>&nbsp;",
+      "stance": "neutral"
+    },
+    {
+      "title": "Wiemy, którędy ma przebiegać nowa obwodnica Warszawy. GDDKiA wskazała wariant - Miejski Reporter",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxpTzZjaHdVR0lxTWF5VEkwZFNOT0I5azJEZ05BaWgxZ09oTWZZSkgxSThvLWxERjZxczBUSmNqWXV4ZVV0ZlhvajgzVTlDYmlFbkpsMTZKNFlKaEhraGVrRnpqMUpBR0tjejBSX0M0a3pkWkJ6S0F2eXlNUmRtTWxiOVdvVVBJN3hmNVJMekVseWozdDQxVDdPMmsyX0lpUTkxUTRB?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-09",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxpTzZjaHdVR0lxTWF5VEkwZFNOT0I5azJEZ05BaWgxZ09oTWZZSkgxSThvLWxERjZxczBUSmNqWXV4ZVV0ZlhvajgzVTlDYmlFbkpsMTZKNFlKaEhraGVrRnpqMUpBR0tjejBSX0M0a3pkWkJ6S0F2eXlNUmRtTWxiOVdvVVBJN3hmNVJMekVseWozdDQxVDdPMmsyX0lpUTkxUTRB?oc=5\" target=\"_blank\">Wiemy, którędy ma przebiegać nowa obwodnica Warszawy. GDDKiA wskazała wariant</a>&nbsp;&nbsp;<font colo",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    },
+    {
+      "title": "BIP - Urząd Gminy w Chynowie » BIP - Urząd Gminy w Chynowie » Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Aglomeracji Warszawskiej (OAW)",
+      "url": "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw",
+      "source": "exa",
+      "published": "",
+      "snippet": "- na terenie naszej gminy nie prowadzi się prac projektowych, - nie istnieją koncepcje, mapy ani rysunki przebiegu OAW na terenie gminy Chynów. Do niedawna nie było podstaw do protestu, bo nie istniał żaden Kiedy sytuacja się zmieniła W ostatnich tygodniach pojawiły się nowe warianty przebiegu trasy OAW - Wariant 4 i Podwariant 4B, które zakładają lokalizację OAW w pobliżu istniejącego śladu DK 50",
+      "stance": "neutral"
+    },
+    {
+      "title": "Gmina Góra Kalwaria",
+      "url": "https://gorakalwaria.pl/wiadomosci/temat/242",
+      "source": "exa",
+      "published": "",
+      "snippet": "GDDKiA: prace projektowe dla południowo-wchodniego odcina... \"W związku z informacjami pojawiającymi się w przestrzeni medialnej informujmy, że nie są prowadzone prace projektowe związane z przebiegiem południowo-wschodniej części OAW - poinformowała na",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 7,
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 3,
+      "agent_reach": 17,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 3,
+      "agent_reach": 3,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 7
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-10.json"
+}

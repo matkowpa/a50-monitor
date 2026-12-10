@@ -1,0 +1,191 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [
+      {
+        "label": "brave",
+        "resultCount": 5,
+        "webSearchQueries": [
+          "A50 obwodnica Warszawy Sobienie-Jeziory przebieg trasy"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+      ],
+      "score": 32.059016393442626,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-10T18:02:15.663755+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka\nDocelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+        "container": "www.otomoto.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 86,
+        "item_id": "WB5",
+        "local_rank_score": 0.384,
+        "local_relevance": 0.26,
+        "metadata": {},
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.8,
+        "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+        "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Polish infrastructure route topic; prioritize grounding for official route/map details and use community sources for local context."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.6,
+      "hackernews": 0.05,
+      "reddit": 0.2,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route",
+        "ranking_query": "Jaki jest planowany przebieg trasy obwodnicy autostradowej Warszawy A50 w okolicy Sobienie-Jeziory?",
+        "search_query": "A50 obwodnica Warszawy Sobienie-Jeziory przebieg trasy",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-10",
+  "range_to": "2026-12-10",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions A50 and planned Warsaw ring route, but not Sobienie-Jeziory; only general relevance to the specific route query.",
+      "final_score": 32.059016393442626,
+      "freshness": 86,
+      "fun_explanation": "Dry infrastructure news; no punchline or wit.",
+      "fun_score": 8.0,
+      "item_id": "WB5",
+      "local_relevance": 0.26,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB5",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-10",
+        "range_to": "2026-12-10"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 1
+      },
+      "rerank_score": 30.0,
+      "rrf_score": 0.009836065573770491,
+      "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka\nDocelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+          "container": "www.otomoto.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 86,
+          "item_id": "WB5",
+          "local_rank_score": 0.384,
+          "local_relevance": 0.26,
+          "metadata": {},
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.8,
+          "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz autostrada <strong>A50</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+          "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+      "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-10T18:02:12.407327Z",
+      "attempted": true,
+      "items_returned": 1,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-10T18:02:11.643248Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Some sources failed: reddit"
+  ]
+}
