@@ -191,6 +191,30 @@
       "grade": "official",
       "confirmed": true,
       "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzyst"
+    },
+    {
+      "id": "9cc582efae97",
+      "date": "2026-12-11",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "host": "gov.pl",
+      "grade": "official",
+      "confirmed": true,
+      "snippet": "10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warsza"
+    },
+    {
+      "id": "b0fe5683051d",
+      "date": "2026-12-11",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Autostrada A50 – Obwodnica Aglomeracji Warszawskiej (OAW) - Radziejowice",
+      "url": "https://radziejowice.pl/autostrada-a50-obwodnica-aglomeracji-warszawskiej-oaw/",
+      "host": "radziejowice.pl",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "# Autostrada A50 – Obwodnica Aglomeracji Warszawskiej (OAW) 10.12.2026 Wariant hybrydowy w Gminie Radziejowice ! Po wielu latach prac projektowych, badań i konsultacji 9 grudnia br. Generalna Dyrekcja Dróg Krajowych i Autostrad (GDDKiA) w W"
     }
   ]
 }

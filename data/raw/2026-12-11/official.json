@@ -1,0 +1,50 @@
+{
+  "day": "2026-12-11",
+  "sources": [
+    {
+      "id": "gddkia-oaw",
+      "label": "GDDKiA — projekt OAW (zachodnia część)",
+      "status": "ok",
+      "changed": false,
+      "baseline": null,
+      "error": null,
+      "chars": 7188
+    },
+    {
+      "id": "gddkia-a50s50",
+      "label": "GDDKiA — odcinek A50/S50 DK92–S7",
+      "status": "ok",
+      "changed": false,
+      "baseline": null,
+      "error": null,
+      "chars": 4141
+    },
+    {
+      "id": "gmina-sobienie",
+      "label": "Gmina Sobienie-Jeziory — aktualności",
+      "status": "error",
+      "changed": null,
+      "baseline": null,
+      "error": "HTTP Error 403: Forbidden",
+      "chars": null
+    },
+    {
+      "id": "rdos-warszawa",
+      "label": "RDOŚ Warszawa — komunikaty",
+      "status": "ok",
+      "changed": true,
+      "baseline": null,
+      "error": null,
+      "chars": 4383
+    }
+  ],
+  "items": [
+    {
+      "title": "RDOŚ Warszawa — komunikaty — zmiana na stronie (Regionalna Dyrekcja Ochrony Środowiska w Warszawie - Regionalna Dyrekcja Ochrony Środowisk)",
+      "url": "https://www.gov.pl/web/rdos-warszawa#zmiana-de1eaf32992862e5",
+      "source": "official:rdos-warszawa",
+      "published": "2026-12-11",
+      "snippet": "09.12.2026 ⏎ Rozstrzygnięcie w sprawie Elektrowni Kozienice"
+    }
+  ]
+}

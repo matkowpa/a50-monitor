@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-11",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody dotyczą rozstrzygnięć dla zachodnich części OAW (DK92–S7 oraz odcinek po zachodniej stronie stolicy) i nie zawierają żadnego odniesienia do odcinka wschodniego ani do pasa między wsią Sobienie-Jeziory a doliną Wisły. Brak nowych, istotnych sygnałów dla scenariusza północnego, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe pozycje to komunikaty GDDKiA o wskazaniu najkorzystniejszego wariantu pierwszej i drugiej części OAW po zachodniej stronie Warszawy oraz relacje medialne o preferowanym przebiegu pierwszych 60 km — żaden z nich nie dotyczy odcinka wschodniego, w którym leży gmina Sobienie-Jeziory. Materiał o wariancie hybrydowym w gminie Radziejowice i posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych dla trasy DK92–S7 również mieszczą się wyłącznie w zadaniu zachodnim. Ponieważ żaden dowód nie potwierdza ani nie wyklucza korytarza przez północną część gminy (między wsią a terenami zalewowymi Natura 2000), nie ma podstaw do zmiany score względem poprzedniej oceny 37. Utrzymuję 37 punktów, a jakość dowodów dla tego scenariusza pozostaje niska, bo dotyczą one innego odcinka inwestycji.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant pierwszej części OAW, czyli odcinka zachodniego — komunikat nie odnosi się do odcinka wschodniego ani do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Drugi komunikat GDDKiA dotyczy wariantu drugiej części OAW po zachodniej stronie stolicy, a nie przebiegu przez powiat otwocki.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Media ogólnopolskie opisują wyłącznie preferowany przebieg pierwszego, około 60-kilometrowego fragmentu OAW, bez wskazania rozstrzygnięć dla wschodniej części trasy.",
+          "evidence_urls": [
+            "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlg1aXd6clZTU2drc2U3ZTJIakpRTEJlNkRnZ1E1NlVxRHhpbDU0ZWJkRUdlaVBwZG13MTUxMEhzUHE0WF9ZQVFBcEVSd09Wd20xVUE5MmVQU21SRmdOVG5aZEpWZmUxX0ZMM2hZUzIxVmJhUHFXakc5MTY0TWluOGZacUg3a0ZJa1hwREdGLTVaUXhIMmNVYnNRaDRqc3NaUE1faTJzbWR4ZlBuSzcwUWhyX0hEaTYxTE5JMldwaEs?oc=5"
+          ]
+        },
+        {
+          "claim": "Rozstrzygnięcie dla gminy Radziejowice (wariant hybrydowy) potwierdza, że obecny etap prac dotyczy zachodniego odcinka OAW, a nie terenu na wschód od Wisły.",
+          "evidence_urls": [
+            "https://radziejowice.pl/autostrada-a50-obwodnica-aglomeracji-warszawskiej-oaw/"
+          ]
+        },
+        {
+          "claim": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych 9 grudnia 2026 r. dotyczyło trasy OAW od DK92 do S7, czyli zadania poza obszarem gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.trakt.eu/oaw-dk92-s7/1055-2/"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW, w rejonie DK92–S7, Grójca i Radziejowic, i nie zawierają informacji o wariantach na wschód od S7. Brak podstaw do zmiany oceny scenariusza południowego.",
+      "rationale": "Utrzymuję score 18, ponieważ żaden z nowych materiałów nie wskazuje wariantu przez południową część gminy Sobienie-Jeziory ani nie rozstrzyga korytarza wschodniego. Komunikaty GDDKiA i media opisują preferowany przebieg pierwszej części OAW na zachód od Warszawy oraz posiedzenie ZOPI dla DK92–S7. Dowody o Grójcu i Radziejowicach są geograficznie odległe i nie dotyczą tej strony gminy. Confidence pozostaje niska z powodu braku oficjalnych informacji o odcinku wschodnim.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała preferowany przebieg pierwszego fragmentu OAW o długości 60 km, ale materiał nie dotyczy odcinka na wschód od S7.",
+          "evidence_urls": [
+            "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144"
+          ]
+        },
+        {
+          "claim": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych 9 grudnia 2026 r. dotyczyło trasy OAW od DK92 do S7, czyli zachodniego fragmentu.",
+          "evidence_urls": [
+            "https://www.trakt.eu/oaw-dk92-s7/1055-2/"
+          ]
+        },
+        {
+          "claim": "Rozstrzygnięcia dla Grójca i Radziejowic dotyczą zachodniej części OAW i nie wskazują wariantu przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnJ6M3dScVlhaXViSmlEckxIOHo1Szhtdk5sTy1SWUZiTUcyM1ltMXd3YnFsbmYySDdPd1BEcmJXaXRqUzJSRlFhOFI4UGtsSnl1ZWhrRjZkTmFSUkk1ZEpyblFOaWFCOWVjT2NrY2ZNd2F2R1FhcHN1SDZ6T0lFSmZsSFdIRFROX2pCTkZVU19WOTBNRXJZNGZHYzZMdDd4M0tCNFNoSkUxMWIyM011bGJPdmZWX2wtVktlOHRwVUIxZw?oc=5",
+            "https://radziejowice.pl/autostrada-a50-obwodnica-aglomeracji-warszawskiej-oaw/"
+          ]
+        },
+        {
+          "claim": "Komunikaty GDDKiA o pierwszej i drugiej części OAW dotyczą przebiegu po zachodniej stronie stolicy, nie odcinka wschodniego.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Autostrada A50 pod Grójcem. Najgorszego wariantu udało się uniknąć, ale nie wszyscy odetchną - SAD24",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnJ6M3dScVlhaXViSmlEckxIOHo1Szhtdk5sTy1SWUZiTUcyM1ltMXd3YnFsbmYySDdPd1BEcmJXaXRqUzJSRlFhOFI4UGtsSnl1ZWhrRjZkTmFSUkk1ZEpyblFOaWFCOWVjT2NrY2ZNd2F2R1FhcHN1SDZ6T0lFSmZsSFdIRFROX2pCTkZVU19WOTBNRXJZNGZHYzZMdDd4M0tCNFNoSkUxMWIyM011bGJPdmZWX2wtVktlOHRwVUIxZw?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-11",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnJ6M3dScVlhaXViSmlEckxIOHo1Szhtdk5sTy1SWUZiTUcyM1ltMXd3YnFsbmYySDdPd1BEcmJXaXRqUzJSRlFhOFI4UGtsSnl1ZWhrRjZkTmFSUkk1ZEpyblFOaWFCOWVjT2NrY2ZNd2F2R1FhcHN1SDZ6T0lFSmZsSFdIRFROX2pCTkZVU19WOTBNRXJZNGZHYzZMdDd4M0tCNFNoSkUxMWIyM011bGJPdmZWX2wtVktlOHRwVUIxZw?oc=5\" target=\"_blank\">Autostrada A50 pod Grójcem. Najgorszego wariantu udało się unikną",
+      "stance": "neutral"
+    },
+    {
+      "title": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych, 9 grudnia 2026 r.",
+      "url": "https://www.trakt.eu/oaw-dk92-s7/1055-2/",
+      "source": "Trakt: OAW DK92-S7 (STEŚ)",
+      "published": "2026-12-11",
+      "snippet": "W środę, 9 grudnia 2026 r. odbyło się posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych przebiegu trasy od DK92 do S7. Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Więcej: [&#8230;]",
+      "stance": "neutral"
+    },
+    {
+      "title": "Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km - Motoryzacja w INTERIA.PL",
+      "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+      "source": "grounding",
+      "published": "2026-12-10",
+      "snippet": "Generalna Dyrekcja Dróg Krajowych i Autostrad wskazała preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km - Interia Motoryzacja",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlg1aXd6clZTU2drc2U3ZTJIakpRTEJlNkRnZ1E1NlVxRHhpbDU0ZWJkRUdlaVBwZG13MTUxMEhzUHE0WF9ZQVFBcEVSd09Wd20xVUE5MmVQU21SRmdOVG5aZEpWZmUxX0ZMM2hZUzIxVmJhUHFXakc5MTY0TWluOGZacUg3a0ZJa1hwREdGLTVaUXhIMmNVYnNRaDRqc3NaUE1faTJzbWR4ZlBuSzcwUWhyX0hEaTYxTE5JMldwaEs?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlg1aXd6clZTU2drc2U3ZTJIakpRTEJlNkRnZ1E1NlVxRHhpbDU0ZWJkRUdlaVBwZG13MTUxMEhzUHE0WF9ZQVFBcEVSd09Wd20xVUE5MmVQU21SRmdOVG5aZEpWZmUxX0ZMM2hZUzIxVmJhUHFXakc5MTY0TWluOGZacUg3a0ZJa1hwREdGLTVaUXhIMmNVYnNRaDRqc3NaUE1faTJzbWR4ZlBuSzcwUWhyX0hEaTYxTE5JMldwaEs?oc=5\" target=\"_blank\">Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km</a>",
+      "stance": "neutral"
+    },
+    {
+      "title": "Wielka Obwodnica Warszawy Nabiera Kształtów. 60 Km Trasy - Elektromobilni.pl",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OdlUxSG5GTTlvblJraHNTaHlhdlIzMnFnVS16MXloWFhzUFQ0ZldHZGhLd1lYaENjNFMxa21iSi1kMGdMRGVTTXZFX3FVWjhKNE5GZF9fU01XQUw3N0lpaDRfeTdFRTFETWlRTGQ2TThkSkhOblFBOVh3?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9OdlUxSG5GTTlvblJraHNTaHlhdlIzMnFnVS16MXloWFhzUFQ0ZldHZGhLd1lYaENjNFMxa21iSi1kMGdMRGVTTXZFX3FVWjhKNE5GZF9fU01XQUw3N0lpaDRfeTdFRTFETWlRTGQ2TThkSkhOblFBOVh3?oc=5\" target=\"_blank\">Wielka Obwodnica Warszawy Nabiera Kształtów. 60 Km Trasy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Elektromobilni.pl</font>",
+      "stance": "neutral"
+    },
+    {
+      "title": "Autostrada A50 – Obwodnica Aglomeracji Warszawskiej (OAW) - Radziejowice",
+      "url": "https://radziejowice.pl/autostrada-a50-obwodnica-aglomeracji-warszawskiej-oaw/",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "# Autostrada A50 – Obwodnica Aglomeracji Warszawskiej (OAW) 10.12.2026 Wariant hybrydowy w Gminie Radziejowice ! Po wielu latach prac projektowych, badań i konsultacji 9 grudnia br. Generalna Dyrekcja Dróg Krajowych i Autostrad (GDDKiA) w Warszawie ogłosiła preferowany wariant inwestorski przyszłej budowy autostrady przez naszą Gminę. Zarówno Wójt, jak i mieszkańcy oraz przedsiębiorcy z naszego te",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. OAW",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 8,
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 7,
+      "agent_reach": 15,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 7,
+      "agent_reach": 4,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 12
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-11.json"
+}
