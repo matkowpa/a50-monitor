@@ -7674,6 +7674,156 @@
       },
       "engine_status": "ok",
       "assessment_path": "data/assessments/2026-12-11.json"
+    },
+    {
+      "date": "2026-12-12",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92–S7) i nie wnoszą żadnych informacji o odcinku wschodnim, w którym leży gmina Sobienie-Jeziory. Brak podstaw do zmiany oceny scenariusza północnego — pozostaje ona na poziomie poprzedniej oceny.",
+          "rationale": "Wszystkie pięć nowych pozycji opisuje wskazanie wariantu inwestorskiego dla pierwszej i drugiej części OAW po zachodniej stronie Warszawy oraz 60,4-km fragment łączący DK92 w okolicach Sochaczewa z S7 na południe od Warszawy — czyli odcinek, który nie dotyka powiatu otwockiego. Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych opisane przez gminę Prażmów również ma charakter regionalny i dotyczy zachodu. Żaden z dowodów nie wskazuje wariantu przebiegu przez północny pas gminy Sobienie-Jeziory (między wsią a doliną Wisły), ani nie potwierdza odejścia od takiego korytarza. Zgodnie z regułą braku istotnych nowych sygnałów score pozostaje równy poprzedniej ocenie (37), a wiarygodność oceny pozostaje niska ze względu na szczupłość i pośredniość materiału. Scenariusz północny nadal obciąża kolizja z terenami zalewowymi i obszarem Natura 2000 Dolina Środkowej Wisły, co jest już uwzględnione w ocenie bazowej.",
+          "key_findings": [
+            {
+              "claim": "Wskazany najkorzystniejszy wariant pierwszej i drugiej części OAW dotyczy wyłącznie przebiegu po zachodniej stronie Warszawy, a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Pierwszy, liczący 60,4 km fragment obwodnicy połączy DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, co potwierdza zachodni zakres obecnie rozstrzyganego odcinka.",
+              "evidence_urls": [
+                "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+                "https://gorakalwaria.pl/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl"
+              ]
+            },
+            {
+              "claim": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych opisane przez gminę Prażmów miało charakter regionalny i dotyczyło zachodniego odcinka OAW, nie zaś wariantów na wschód od Wisły.",
+              "evidence_urls": [
+                "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo"
+              ]
+            },
+            {
+              "claim": "Brak jakiegokolwiek nowego dowodu wskazującego korytarz przez północny pas gminy Sobienie-Jeziory (między wsią a doliną Wisły) lub potwierdzającego odejście od takiego przebiegu.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+                "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92–S7) i nie rozstrzygają korytarza wschodniego, więc scenariusz południowy przez gminę Sobienie-Jeziory pozostaje bez potwierdzenia w dokumentach. Brak nowych sygnałów dla tej strony gminy — score utrzymany na poziomie 18.",
+          "rationale": "Wszystkie nowe materiały opisują wskazanie wariantu preferowanego dla zachodniej części OAW, tj. odcinka łączącego DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, a nie odcinka wschodniego. Posiedzenie ZOPI w Prażmowie oraz komunikaty GDDKiA o pierwszej i drugiej części OAW po zachodniej stronie stolicy nie zawierają żadnego odniesienia do gminy Sobienie-Jeziory ani do jej południowej części. Dowody o Grójcu, Radziejowicach czy Górze Kalwarii są geograficznie odległe od analizowanego scenariusza i nie mogą podnieść jego oceny. Ponieważ nie pojawił się żaden oficjalny dokument wskazujący korytarz przez południe gminy (studium, raport OOŚ, DŚU, przetarg na STEŚ odcinka wschodniego), score pozostaje na poziomie poprzedniej oceny, a jakość dowodów dla tego scenariusza jest niska.",
+          "key_findings": [
+            {
+              "claim": "GDDKiA wskazała najkorzystniejszy wariant drugiej części OAW po zachodniej stronie stolicy — dokument nie dotyczy korytarza wschodniego przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Pierwsza część OAW również została rozstrzygnięta wyłącznie dla przebiegu po zachodniej stronie Warszawy, bez odniesienia do powiatu otwockiego.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Media opisują 60,4 km odcinek OAW łączący DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, czyli fragment zachodni, a nie wschodni.",
+              "evidence_urls": [
+                "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+              ]
+            },
+            {
+              "claim": "Wariant inwestorski zachodniej części OAW ogłoszono w Górze Kalwarii, co potwierdza, że obecny etap procesu dotyczy zachodniego, a nie wschodniego odcinka obwodnicy.",
+              "evidence_urls": [
+                "https://gorakalwaria.pl/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl"
+              ]
+            },
+            {
+              "claim": "Posiedzenie ZOPI opisane przez gminę Prażmów dotyczyło regionalnego etapu OAW po zachodniej stronie Warszawy i nie zawiera informacji o wariantach przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km - Top Car News",
+          "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+          "source": "grounding",
+          "published": "2026-12-10",
+          "snippet": "Liczący 60,4 km fragment <strong>obwodnicy</strong> połączy drogę krajową 92 w okolicach Sochaczewa z drogą ekspresową S7 na południe od <strong>Warszawy</strong>.",
+          "stance": "neutral"
+        },
+        {
+          "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-10",
+          "snippet": "10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. OAW",
+          "stance": "neutral"
+        },
+        {
+          "title": "Gmina Góra Kalwaria",
+          "url": "https://gorakalwaria.pl/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl",
+          "source": "exa",
+          "published": "2026-12-10",
+          "snippet": "Wczoraj Generalna Dyrekcja Dróg Krajowych (GDDKiA) w Warszawie wskazała wariant preferowany (nazywany też wariantem inwestycyjnym) zachodniej części Obwodnicy Aglomeracji Warszawskiej (OAW). 60-kilometrowy odcinek kończy się koncepcją węzła na przecięciu OAW z drogą ekspresową nr 7 w Podolu, w gminie Grójec. Podole jest położone mniej więcej w połowie drogi między miastami Tarczyn i Grójec, w lini",
+          "stance": "neutral"
+        },
+        {
+          "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-09",
+          "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+          "stance": "neutral"
+        },
+        {
+          "title": "OAW – co się dziś wydarzyło? - Aktualności - Gmina Prażmów - WWW - Gmina Prażmów",
+          "url": "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo",
+          "source": "exa",
+          "published": "2026-12-09",
+          "snippet": "Dziś w siedzibie centrali Generalnej Dyrekcji Dróg Krajowych i Autostrad odbyło się posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych (ZOPI). Spotkanie miało charakter regionalny i było organizowane przez warszawski oddział GDDKiA. Formalnie decyzja o wyborze wariantu zapadnie dopiero na KOPI, czyli Komisji Oceny Przedsięwzięć Inwestycyjnych, która ma odbyć się na początku przyszłego roku. Cz",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 5,
+      "source_funnel": {
+        "fetched": {
+          "engine": 1,
+          "feeds": 7,
+          "agent_reach": 19,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 1,
+          "feeds": 7,
+          "agent_reach": 6,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 14
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-12.json"
     }
   ]
 }
