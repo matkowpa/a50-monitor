@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-13",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody dotyczą zachodniego odcinka OAW (DK92/Sochaczew–S7) i nie odnoszą się do wschodniego fragmentu przez powiat otwocki ani do północnego pasa gminy Sobienie-Jeziory. Brak nowych sygnałów dla tego scenariusza — score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe pozycje opisują wskazanie najkorzystniejszego wariantu drugiej części OAW po zachodniej stronie Warszawy oraz blisko 40-km fragment z nowym mostem na Wiśle, czyli zadanie odległe od gminy Sobienie-Jeziory. Żaden z dowodów nie wskazuje wariantu, studium ani decyzji środowiskowej dotyczącej odcinka wschodniego (S7 → S17 → A2), w którym leży rozpatrywany pas północny. Ministerstwo Infrastruktury podkreśla, że na obecnym etapie żaden z przedstawionych wariantów nie został rozstrzygnięty, co nie zmienia oceny w żadną stronę. Zgodnie z rubryką brak istotnych nowych dowodów oznacza utrzymanie score na poziomie 37, przy obniżonej confidence z uwagi na pośredni charakter materiałów. Scenariusz północny pozostaje hipotezą opartą na geometrii korytarza i uwarunkowaniach środowiskowych (Natura 2000, tereny zalewowe), a nie na oficjalnym wariancie.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy — dotyczy to innego zadania niż odcinek wschodni przez powiat otwocki.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Media ogólnopolskie informują o nowym moście na Wiśle i blisko 40 km ekspresówki w ramach zachodniego fragmentu OAW, bez odniesienia do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3lsdFBqemt3OWFoVFRGdG1lT0dDeDBLVnhka0hSZkpkbkY5MGlncy05MU1pX0VqeEFjX0FjaG9LWC15T1J6MU1odlFWalV0R0VPdGx4NEJ3cFlrTUNVM2c3UkZ2dERid01PZXlROUdqblRRdHRxd3UzdTVMNkM3Tk5KWHBDZFZyMHBWckNTY1ZSWl9JdWt2VVphemg3N0RwUFJUOGxBWUdaQjhBbmtxYlE2YXFaeXBtUnc?oc=5"
+          ]
+        },
+        {
+          "claim": "Publikacja o kształtowaniu się nowej obwodnicy Warszawy (most i pięć węzłów) nie zawiera informacji o wariancie przebiegu przez północną część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlnLTJNWTNYbENvMlhWc3JzclZrQzRacC1iMEF6czlzd2hWeGo2S2c2UHRrczJHNUtpdzZESUtHTVgyY3hMVng4d1UyYWVFZy1Oa0V6WW1meE1vNmlDeGRoSGIwU1A2LW1lVjBvVjdKQ1N2dTBhNHk0azR3ZV9kWVVMZ0ZhckEwTW4tQnNlWUJ4WTNRM2hUMDhWdnlaMlBwUTc1SWN5QWJ0M3JWM2ZwT0R3WEF6ekx5Mlp4dWhQS3lGSmhF?oc=5"
+          ]
+        },
+        {
+          "claim": "Ministerstwo Infrastruktury zaznacza, że na obecnym etapie prac żaden z przedstawionych wariantów przebiegu OAW nie został rozstrzygnięty.",
+          "evidence_urls": [
+            "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92–S7) i nie zawierają żadnego odniesienia do gminy Sobienie-Jeziory ani do odcinka wschodniego. Brak nowych sygnałów dla scenariusza południowego, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe materiały (komunikat GDDKiA o najkorzystniejszym wariancie drugiej części OAW, doniesienia o moście i pięciu węzłach, wypowiedź Ministerstwa Infrastruktury) opisują wyłącznie odcinek zachodni po zachodniej stronie Warszawy, a nie wschodni, który dotyczy gminy Sobienie-Jeziory. Żaden z dowodów nie wskazuje korytarza przez południową część gminy (rejon Śniadkowa Dolnego i Górnego), nie ma też oficjalnego potwierdzenia wariantu omijającego tę stronę. Ministerstwo zaznacza, że na obecnym etapie żaden z wariantów nie jest rozstrzygnięty, co dodatkowo osłabia wartość informacyjną nowych przekazów. Wobec braku istotnych nowych sygnałów score utrzymuję na 18, a confidence pozostaje niska z uwagi na szczupłość i pośredniość dowodów.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA przedstawiła najkorzystniejszy wariant drugiej części OAW, ale dotyczy on odcinka po zachodniej stronie Warszawy — bez odniesienia do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Media opisują wskazanie przez GDDKiA wariantu zachodniego fragmentu OAW wraz z nowym mostem na Wiśle i blisko 40 km ekspresówki, bez informacji o przebiegu przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3lsdFBqemt3OWFoVFRGdG1lT0dDeDBLVnhka0hSZkpkbkY5MGlncy05MU1pX0VqeEFjX0FjaG9LWC15T1J6MU1odlFWalV0R0VPdGx4NEJ3cFlrTUNVM2c3UkZ2dERid01PZXlROUdqblRRdHRxd3UzdTVMNkM3Tk5KWHBDZFZyMHBWckNTY1ZSWl9JdWt2VVphemg3N0RwUFJUOGxBWUdaQjhBbmtxYlE2YXFaeXBtUnc?oc=5"
+          ]
+        },
+        {
+          "claim": "Przekazy o nowej obwodnicy Warszawy z mostem i pięcioma węzłami nie zawierają wskazania korytarza przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlnLTJNWTNYbENvMlhWc3JzclZrQzRacC1iMEF6czlzd2hWeGo2S2c2UHRrczJHNUtpdzZESUtHTVgyY3hMVng4d1UyYWVFZy1Oa0V6WW1meE1vNmlDeGRoSGIwU1A2LW1lVjBvVjdKQ1N2dTBhNHk0azR3ZV9kWVVMZ0ZhckEwTW4tQnNlWUJ4WTNRM2hUMDhWdnlaMlBwUTc1SWN5QWJ0M3JWM2ZwT0R3WEF6ekx5Mlp4dWhQS3lGSmhF?oc=5"
+          ]
+        },
+        {
+          "claim": "Ministerstwo Infrastruktury wskazuje, że na obecnym etapie prac przygotowawczych żaden z przedstawionych wariantów przebiegu OAW nie jest rozstrzygnięty, co nie daje podstaw do podniesienia oceny scenariusza południowego.",
+          "evidence_urls": [
+            "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Nowy most na Wiśle i blisko 40 km ekspresówki. GDDKiA wskazała wariant zachodniego fragmentu OAW - Radio Kolor 103 FM",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3lsdFBqemt3OWFoVFRGdG1lT0dDeDBLVnhka0hSZkpkbkY5MGlncy05MU1pX0VqeEFjX0FjaG9LWC15T1J6MU1odlFWalV0R0VPdGx4NEJ3cFlrTUNVM2c3UkZ2dERid01PZXlROUdqblRRdHRxd3UzdTVMNkM3Tk5KWHBDZFZyMHBWckNTY1ZSWl9JdWt2VVphemg3N0RwUFJUOGxBWUdaQjhBbmtxYlE2YXFaeXBtUnc?oc=5",
+      "source": "Google News: OAW GDDKiA warianty konsultacje",
+      "published": "2026-12-11",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3lsdFBqemt3OWFoVFRGdG1lT0dDeDBLVnhka0hSZkpkbkY5MGlncy05MU1pX0VqeEFjX0FjaG9LWC15T1J6MU1odlFWalV0R0VPdGx4NEJ3cFlrTUNVM2c3UkZ2dERid01PZXlROUdqblRRdHRxd3UzdTVMNkM3Tk5KWHBDZFZyMHBWckNTY1ZSWl9JdWt2VVphemg3N0RwUFJUOGxBWUdaQjhBbmtxYlE2YXFaeXBtUnc?oc=5\" target=\"_blank\">Nowy most na Wiśle i blisko 40 km ekspresówki. GDDKiA wskazała wariant zacho",
+      "stance": "neutral"
+    },
+    {
+      "title": "Nowa obwodnica Warszawy nabiera kształtów. W planach most i pięć węzłów - Portal Samorządowy",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlnLTJNWTNYbENvMlhWc3JzclZrQzRacC1iMEF6czlzd2hWeGo2S2c2UHRrczJHNUtpdzZESUtHTVgyY3hMVng4d1UyYWVFZy1Oa0V6WW1meE1vNmlDeGRoSGIwU1A2LW1lVjBvVjdKQ1N2dTBhNHk0azR3ZV9kWVVMZ0ZhckEwTW4tQnNlWUJ4WTNRM2hUMDhWdnlaMlBwUTc1SWN5QWJ0M3JWM2ZwT0R3WEF6ekx5Mlp4dWhQS3lGSmhF?oc=5",
+      "source": "Google News: obwodnica Warszawy decyzja środowiskowa RDOŚ",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlnLTJNWTNYbENvMlhWc3JzclZrQzRacC1iMEF6czlzd2hWeGo2S2c2UHRrczJHNUtpdzZESUtHTVgyY3hMVng4d1UyYWVFZy1Oa0V6WW1meE1vNmlDeGRoSGIwU1A2LW1lVjBvVjdKQ1N2dTBhNHk0azR3ZV9kWVVMZ0ZhckEwTW4tQnNlWUJ4WTNRM2hUMDhWdnlaMlBwUTc1SWN5QWJ0M3JWM2ZwT0R3WEF6ekx5Mlp4dWhQS3lGSmhF?oc=5\" target=\"_blank\">Nowa obwodnica Warszawy nabiera kształtów. W planach most i pię",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Minister Infrastruktury",
+      "url": "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9",
+      "source": "exa",
+      "published": "",
+      "snippet": "W kontekście prowadzonych prac przygotowawczych do budowy Obwodnicy Aglomeracji Warszawskiej warto podkreślić, że na obecnym etapie prac żaden z przedstawionych wariantów przebiegu OAW na odcinku do drogi krajowej nr 92 (bez węzła) do drogi ekspresowej S7",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 4,
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 9,
+      "agent_reach": 19,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 9,
+      "agent_reach": 6,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 16
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-13.json"
+}
