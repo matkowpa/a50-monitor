@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-14T19:02:55.179303+00:00",
+  "feeds": [
+    "https://news.google.com/rss/search?q=%22Sobienie-Jeziory%22+A50&hl=pl&gl=PL&ceid=PL:pl",
+    "https://news.google.com/rss/search?q=%22obwodnica+autostradowa+Warszawy%22&hl=pl&gl=PL&ceid=PL:pl",
+    "https://news.google.com/rss/search?q=A50+przebieg+wariant+autostrada&hl=pl&gl=PL&ceid=PL:pl",
+    "https://www.gddkia.gov.pl/rss/aktualnosci",
+    "https://trakt.eu/oaw-dk92-s7/feed/"
+  ],
+  "rotated_queries": [
+    "site:rynekinfrastruktury.pl OAW",
+    "site:trakt.eu OAW",
+    "site:gazetaotwock.pl A50",
+    "site:iotwock.info A50",
+    "site:tuwiazowna.pl obwodnica"
+  ],
+  "items": [
+    {
+      "title": "Plany sytuacyjne",
+      "url": "https://www.trakt.eu/oaw-dk92-s7/plany-sytuacyjne-14-grudnia-2026/",
+      "source": "Trakt: OAW DK92-S7 (STEŚ)",
+      "publisher": "",
+      "published": "2026-12-14",
+      "snippet": "14 grudnia 2026 JPG 902_plan_sytuacyjny_Hybryda_PLN-02.01plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.02plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.03plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.03aplik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.04plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.05plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.05aplik JPG JPG 902_plan_sytuacyjny_Hybryda_"
+    },
+    {
+      "title": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych, 9 grudnia 2026 r.",
+      "url": "https://www.trakt.eu/oaw-dk92-s7/1055-2/",
+      "source": "Trakt: OAW DK92-S7 (STEŚ)",
+      "publisher": "",
+      "published": "2026-12-11",
+      "snippet": "W środę, 9 grudnia 2026 r. odbyło się posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych przebiegu trasy od DK92 do S7. Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Więcej: [&#8230;]"
+    },
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim? - iOtwock.info",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5",
+      "source": "Google News: site:iotwock.info A50",
+      "publisher": "iotwock.info",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5\" target=\"_blank\">Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iOtwock.info</font>"
+    }
+  ]
+}

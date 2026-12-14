@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-14",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92–S7) — wskazania wariantu Hybryda Północ i planów sytuacyjnych Trakt — a nie odcinka wschodniego, w którym leży gmina Sobienie-Jeziory. Brak jakiegokolwiek oficjalnego sygnału o wariancie przez północny pas gminy, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Najsilniejsze nowe dowody to komunikaty GDDKiA z 9 i 10 grudnia 2026 r. o najkorzystniejszym wariancie pierwszej i drugiej części OAW po zachodniej stronie Warszawy, czyli zadania odległego od powiatu otwockiego. Plany sytuacyjne Trakt (arkusze Hybryda PLN) również należą do zadania DK92–S7 i nie zawierają arkuszy dla gminy Sobienie-Jeziory. Jedyny materiał odnoszący się wprost do gminy to redakcyjne zestawienie Sobienie.pl, które zbiera dokumenty GDDKiA i uchwałę rady gminy, ale w dostępnym fragmencie nie wskazuje żadnego wariantu przebiegu przez północną część gminy. Wobec braku oficjalnego wskazania korytarza, studium czy przetargu dla odcinka wschodniego (S7 → S17 → A2) score utrzymuję blisko poprzedniej wartości 37, a jakość dowodów dla tego konkretnego scenariusza pozostaje niska.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy — zadanie nie obejmuje odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wybrany wariant Hybryda Północ dotyczy pierwszej części OAW na odcinku od DK92 pod Sochaczewem do S7 w Podolu koło Grójca, a nie przebiegu przez powiat otwocki.",
+          "evidence_urls": [
+            "https://d4g.pl/filmy/a50-wariant/",
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Opublikowane plany sytuacyjne (arkusze Hybryda PLN-02.01–02.03) należą do studium STEŚ dla zadania OAW DK92–S7, więc nie dokumentują wariantów w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.trakt.eu/oaw-dk92-s7/plany-sytuacyjne-14-grudnia-2026/"
+          ]
+        },
+        {
+          "claim": "Lokalne zestawienie Sobienie.pl zbiera dokumenty GDDKiA i uchwałę rady gminy w sprawie A50, ale w dostępnym fragmencie nie wskazuje wariantu prowadzącego przez północny pas gminy.",
+          "evidence_urls": [
+            "https://sobienie.pl/a50"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Brak nowych dowodów dotyczących wschodniego odcinka OAW; materiały z 9–14 grudnia 2026 dotyczą zachodniego odcinka DK92–S7. Utrzymuję score 18 dla scenariusza południowego przez gminę Sobienie-Jeziory.",
+      "rationale": "Poprzednia ocena tego scenariusza wynosiła 18 i opierała się na braku oficjalnego wskazania korytarza przez południową część gminy. Nowe dowody dotyczą wyboru wariantu Hybryda Północ dla odcinka DK92–S7 oraz drugiej części OAW po zachodniej stronie Warszawy, a więc nie odnoszą się do odcinka wschodniego przez Sobienie-Jeziory. Lokalne opracowanie o A50 a gminie Sobienie-Jeziory nie dostarcza oficjalnego potwierdzenia przebiegu przez rejon Śniadkowa Dolnego i Górnego. Wobec braku nowych, istotnych sygnałów dla tego scenariusza score pozostaje bez zmiany, a confidence jest niska.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant pierwszej części OAW na odcinku DK92–S7, czyli po zachodniej stronie Warszawy, a nie przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://d4g.pl/filmy/a50-wariant/"
+          ]
+        },
+        {
+          "claim": "Komunikat GDDKiA o najkorzystniejszym wariancie drugiej części OAW dotyczy zachodniej strony Warszawy, nie wschodniego odcinka przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Plany sytuacyjne Trakt dotyczą wariantu Hybryda Północ DK92–S7 i nie stanowią dowodu na korytarz przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.trakt.eu/oaw-dk92-s7/plany-sytuacyjne-14-grudnia-2026/"
+          ]
+        },
+        {
+          "claim": "Lokalne opracowanie o A50 i gminie Sobienie-Jeziory nie wskazuje oficjalnego wariantu prowadzącego przez rejon Śniadkowa Dolnego i Górnego.",
+          "evidence_urls": [
+            "https://sobienie.pl/a50"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Plany sytuacyjne",
+      "url": "https://www.trakt.eu/oaw-dk92-s7/plany-sytuacyjne-14-grudnia-2026/",
+      "source": "Trakt: OAW DK92-S7 (STEŚ)",
+      "published": "2026-12-14",
+      "snippet": "14 grudnia 2026 JPG 902_plan_sytuacyjny_Hybryda_PLN-02.01plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.02plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.03plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.03aplik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.04plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.05plik JPG JPG 902_plan_sytuacyjny_Hybryda_PLN-02.05aplik JPG JPG 902_plan_sytuacyjny_Hybryda_",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "A50 pod Warszawą: wybrany wariant Hybryda Północ (DK92 – S7) – ściągawka | d4g.pl",
+      "url": "https://d4g.pl/filmy/a50-wariant/",
+      "source": "grounding",
+      "published": "2026-12-09",
+      "snippet": "W skrócie: 9.12.2026 GDDKiA wskazała najkorzystniejszy wariant pierwszej części Obwodnicy Aglomeracji Warszawskiej (A50/S50): <strong>od DK92 pod Sochaczewem do S7 w Podolu koło Grójca</strong>.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    },
+    {
+      "title": "A50 a gmina Sobienie-Jeziory — co naprawdę wiadomo | Sobienie.pl",
+      "url": "https://sobienie.pl/a50",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "To opracowanie redakcji, nie pismo urzędu. Zebraliśmy dokumenty GDDKiA, uchwałę rady gminy i przepisy w jedno miejsce. Oficjalne stanowisko gminy znajdziesz na stronie urzędu. ## Stan sprawy w trzech pytaniach Sprawdzone 9 grudnia 2026 ### Czy wiadomo, którędy A50 pójdzie przez naszą gminę? NIE Dla wschodniej strony Wisły nie istnieje ani jeden wariant przebiegu. Nie ma osi trasy, nie ma miejsca m",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 5,
+  "source_funnel": {
+    "fetched": {
+      "engine": 2,
+      "feeds": 3,
+      "agent_reach": 18,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 2,
+      "feeds": 3,
+      "agent_reach": 5,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 10
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-14.json"
+}
