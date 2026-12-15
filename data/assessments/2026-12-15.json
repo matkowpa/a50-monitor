@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-15",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody z 9–15 grudnia 2026 r. dotyczą wyłącznie zachodniego odcinka OAW (DK92–S7: Tarczyn, Prażmów, Góra Kalwaria) i nie zawierają żadnego rozstrzygnięcia ani arkusza wariantowego dla gminy Sobienie-Jeziory. Brak nowych sygnałów odnoszących się do północnego pasa tej gminy, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Cztery z pięciu nowych materiałów to komunikaty i relacje o wskazaniu najkorzystniejszego wariantu pierwszej i drugiej części OAW po zachodniej stronie Warszawy, czyli o zadaniu geometrycznie odległym od powiatu otwockiego. Materiał o A50 przez gminę Tarczyn oraz o sporze w otulinie parku krajobrazowego również dotyczy zachodu i nie przenosi się na wschodni odcinek S7–S17–A2. Żaden dowód nie potwierdza ani nie wyklucza prowadzenia trasy między wsią Sobienie-Jeziory a doliną Wisły, w tym nowego śladu przez środkowo-północny pas gminy. Utrzymuję score 37, ponieważ scenariusz północny pozostaje hipotezą bez oficjalnego wariantu, a jakość dowodów dla tego konkretnego pasa jest ograniczona.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA 9 i 10 grudnia 2026 r. przedstawiła najkorzystniejszy wariant pierwszej i drugiej części OAW po zachodniej stronie Warszawy, czyli zadania niezwiązanego z gminą Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wariant inwestorski zachodniego odcinka OAW ogłoszono 10 grudnia 2026 r., a przekaz gminy Góra Kalwaria dotyczy tego samego zachodniego zadania i nie rozstrzyga przebiegu przez północną część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://gorakalwaria.pl/index.php/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl"
+          ]
+        },
+        {
+          "claim": "Spór o przebieg A50 w otulinie parku krajobrazowego i wskazanie wariantu do wniosku o decyzję środowiskową dotyczą odcinka zachodniego, bez odniesienia do terenów zalewowych Natury 2000 Dolina Środkowej Wisły w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://warszawa.tvp.pl/97012229/nowy-wariant-autostrady-a50-mieszkancy-nie-kryja-oburzenia"
+          ]
+        },
+        {
+          "claim": "Publikacja o A50 przez gminę Tarczyn, setkach budynków do wyburzenia i niepewnej przyszłości Prażmowa opisuje zachodni fragment trasy i nie zawiera informacji o wariancie przez północny pas gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92–S7: Tarczyn, Prażmów, Góra Kalwaria) i nie zawierają żadnego wskazania korytarza dla odcinka wschodniego przez gminę Sobienie-Jeziory. Brak nowych sygnałów dla scenariusza południowego, więc score pozostaje na poziomie poprzedniej oceny 18.",
+      "rationale": "Wszystkie pięć nowych materiałów odnosi się do wyboru wariantu inwestorskiego pierwszej i drugiej części OAW po zachodniej stronie Warszawy — w tym do wariantu przez gminę Tarczyn i sporu o otulinę parku krajobrazowego — a nie do odcinka S7–S17–A2, na którym leży Sobienie-Jeziory. Żaden z dowodów nie wskazuje korytarza przez południową część gminy (rejon Śniadkowa Dolnego i Górnego), nie zawiera rysunków wariantów ani decyzji środowiskowej dla tego terenu. Zgodnie z kontekstem geograficznym DK50 nie przecina gminy, a przetarg na STEŚ odcinka wschodniego pozostaje odległy, więc nie ma podstaw do korekty score w żadną stronę. Utrzymuję 18 — za scenariuszem południowym nie stoi żaden nowy, oficjalny dokument, a dotychczasowe przesłanki (geometryczne uprzywilejowanie środkowej/północnej części gminy) pozostają niezmienione. Confidence pozostaje niska, bo dowody są nieistotne dla ocenianego scenariusza, a nie dlatego, że są sprzeczne.",
+      "key_findings": [
+        {
+          "claim": "Nowe dowody opisują wyłącznie wybór najkorzystniejszego wariantu zachodniej części OAW (DK92–S7), a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wariant inwestorski zachodniego odcinka OAW został przedstawiony samorządom, m.in. w Górze Kalwarii, co dotyczy rejonu na zachód od Wisły, a nie przebiegu przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://gorakalwaria.pl/index.php/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl"
+          ]
+        },
+        {
+          "claim": "Dyskusja o A50 przez gminę Tarczyn i wpływie na Prażmów dotyczy kolizji z zabudową na zachodzie OAW i nie przenosi się na wskazanie korytarza w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5"
+          ]
+        },
+        {
+          "claim": "Spór o przebieg OAW w otulinie parku krajobrazowego oraz analiza wielokryterialna dotyczą wariantu zachodniego, bez odniesienia do południowej części gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://warszawa.tvp.pl/97012229/nowy-wariant-autostrady-a50-mieszkancy-nie-kryja-oburzenia"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "A50 przez gminę Tarczyn. Setki budynków do wyburzenia i niepewna przyszłość Prażmowa - Przegląd Piaseczyński",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-15",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5\" target=\"_blank\">A50 przez gminę Tarczyn. Setki budynków do wyburz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Spór o przebieg Obwodnicy Aglomeracji Warszawskiej. Trasa w otulinie parku krajobrazowego",
+      "url": "https://warszawa.tvp.pl/97012229/nowy-wariant-autostrady-a50-mieszkancy-nie-kryja-oburzenia",
+      "source": "exa",
+      "published": "2026-12-12",
+      "snippet": "– Analiza wielokryterialna wskazała jeden najkorzystniejszy wariant i tenże wariant będziemy przedstawiać we wniosku o uzyskanie deyzji środowiskowej do Regionalnej Dyrekcji Ochrony Środowiska – przekazała **Małgorzata Tarnowska, rzeczniczka GDDKiA,",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Gmina Góra Kalwaria",
+      "url": "https://gorakalwaria.pl/index.php/wiadomosci/155486/poznalismy-wariant-inwestorski-zachodniego-odcinka-obwodnicy-agl",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "### Poznaliśmy wariant inwestorski zachodniego odcinka Obwodnicy Aglomeracji Warszawskiej Tematyka - Obwodnica A50 Data publikacji - 10 grudnia 2026, godz. 15:16 Wczoraj Generalna Dyrekcja Dróg Krajowych (GDDKiA) w Warszawie wskazała wariant preferowany (nazywany też wariantem inwestycyjnym) zachodniej części Obwodnicy Aglomeracji Warszawskiej (OAW). 60-kilometrowy odcinek kończy się koncepcją węz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 5,
+  "source_funnel": {
+    "fetched": {
+      "engine": 2,
+      "feeds": 8,
+      "agent_reach": 18,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 2,
+      "feeds": 8,
+      "agent_reach": 7,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 17
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-15.json"
+}
