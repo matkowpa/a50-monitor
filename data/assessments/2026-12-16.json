@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-16",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Wszystkie trzy nowe dowody dotyczą wskazania najkorzystniejszych wariantów zachodnich części OAW (Sochaczew–S7 pod Grójcem) i nie odnoszą się do odcinka wschodniego S7–S17–A2 ani do przebiegu przez północną część gminy Sobienie-Jeziory. Brak nowych sygnałów dla tego scenariusza, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe materiały to dwa oficjalne komunikaty GDDKiA (09.12.2026 i 10.12.2026) o najkorzystniejszych wariantach pierwszej i drugiej części OAW po zachodniej stronie Warszawy oraz artykuł drivemode.pl o 60 km trasy Sochaczew–S7 pod Grójcem. Żaden z nich nie dotyczy wschodniego odcinka OAW, na którym leży gmina Sobienie-Jeziory, ani nie wskazuje wariantu w rejonie pasa między wsią a doliną Wisły. Zgodnie z kontekstem geograficznym północna granica gminy to tereny zalewowe i Natura 2000 Dolina Środkowej Wisły, co pozostaje głównym czynnikiem obniżającym szansę na poprowadzenie tam nowego śladu. Ponieważ nie pojawił się żaden dowód o wadze komunikatu GDDKiA, wskazania wariantu, DŚU lub przetargu dla odcinka wschodniego, score utrzymuję na 37, a jakość dowodów dla tego scenariusza oceniam jako niską.",
+      "key_findings": [
+        {
+          "claim": "Oficjalny komunikat GDDKiA z 10.12.2026 wskazuje najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy, czyli zadania odległego od powiatu otwockiego.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Komunikat GDDKiA z 09.12.2026 dotyczy najkorzystniejszego wariantu pierwszej części OAW, również po zachodniej stronie Warszawy, a nie odcinka wschodniego S7–S17–A2.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Materiał drivemode.pl opisuje proponowane 60 km trasy od Sochaczewa do S7 pod Grójcem, co odpowiada odcinkowi zachodniemu OAW, a nie przebiegowi przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRNZ09RR0ZBdWFuT1pNd2c2WWZ1RDV4VndJczkxcTgzSWVESEYtd0I3RmZKQ2tRM3ZXQ1FncjVEMGU4Rl9jd0JpaS1ta0FVcmVQV00wLU9Tb2dSRGZudn5xZkY2ZzU5Nm5aaUVybVJXanFXMWYzM1c1c0dSMm9sZ3dUX1BZQ1lHUXF4MFZsenc5OXM?oc=5"
+          ]
+        },
+        {
+          "claim": "Żaden z nowych dowodów nie odnosi się do wariantu przebiegu przez północną część gminy Sobienie-Jeziory ani do pasa między wsią a doliną Wisły, więc nie zmienia oceny tego scenariusza.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRNZ09RR0ZBdWFuT1pNd2c2WWZ1RDV4VndJczkxcTgzSWVESEYtd0I3RmZKQ2tRM3ZXQ1FncjVEMGU4Rl9jd0JpaS1ta0FVcmVQV00wLU9Tb2dSRGZudn5xZkY2ZzU5Nm5aaUVybVJXanFXMWYzM1c1c0dSMm9sZ3dUX1BZQ1lHUXF4MFZsenc5OXM?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Trzy nowe materiały dotyczą wyłącznie wyboru wariantu inwestorskiego pierwszej i drugiej części OAW po zachodniej stronie Warszawy (Sochaczew – S7 pod Grójcem), a nie odcinka S7–S17–A2, na którym leży gmina Sobienie-Jeziory. Brak jakiegokolwiek nowego sygnału o korytarzu przez południową część gminy, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe dowody to komunikat GDDKiA o najkorzystniejszym wariancie pierwszej i drugiej części OAW oraz artykuł o 60 km trasy od Sochaczewa do S7 pod Grójcem — wszystkie dotyczą zachodniego odcinka OAW, położonego po przeciwnej stronie Warszawy niż gmina Sobienie-Jeziory. Żaden z materiałów nie odnosi się do odcinka wschodniego (S7 k. Grójca → S17 → A2), nie wskazuje wariantu przebiegu przez rejon Śniadkowa Dolnego i Górnego ani nie zawiera rysunków czy decyzji środowiskowej dla tego terenu. Zgodnie z rubryką dowód dotyczący innego odcinka nie zmienia oceny scenariusza SOUTH, a jedynie obniża confidence. Utrzymuję score 18, blisko poprzedniej oceny i poniżej kotwicy eksperckiej 25–30%, ponieważ nadal nie ma żadnego oficjalnego dokumentu potwierdzającego korytarz po południowej stronie wsi, a proces planistyczny dla odcinka wschodniego (przetarg na STEŚ, warianty) pozostaje nierozstrzygnięty. Ewentualna zmiana score wymagałaby komunikatu GDDKiA, wskazania wariantu lub decyzji środowiskowej dotyczącej tego właśnie fragmentu gminy.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA przedstawiła samorządom najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy — dokument nie dotyczy odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wybór najkorzystniejszego wariantu pierwszej części OAW również odnosi się do przebiegu po zachodniej stronie aglomeracji, a nie do korytarza S7–S17–A2.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Publikacja o proponowanych 60 km trasy od Sochaczewa do S7 pod Grójcem opisuje zachodni fragment OAW i nie zawiera żadnych informacji o wariancie przez południową część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRNZ09RR0ZBdWFuT1pNd2c2WWZ1RDV4VndJczkxcTgzSWVESEYtd0I3RmZKQ2tRM3ZXQ1FncjVEMGU4Rl9jd0JpaS1ta0FVcmVQV00wLU9Tb2dSRGZudm5xZkY2ZzU5Nm5aaUVybVJXanFXMWYzM1c1c0dSMm9sZ3dUX1BZQ1lHUXF4MFZsenc5OXM?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Duża obwodnica Warszawy coraz bliżej. Oto proponowane 60 km trasy od Sochaczewa do S7 pod Grójcem - drivemode.pl",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRNZ09RR0ZBdWFuT1pNd2c2WWZ1RDV4VndJczkxcTgzSWVESEYtd0I3RmZKQ2tRM3ZXQ1FncjVEMGU4Rl9jd0JpaS1ta0FVcmVQV00wLU9Tb2dSRGZudm5xZkY2ZzU5Nm5aaUVybVJXanFXMWYzM1c1c0dSMm9sZ3dUX1BZQ1lHUXF4MFZsenc5OXM?oc=5",
+      "source": "Google News: OAW GDDKiA warianty konsultacje",
+      "published": "2026-12-14",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRNZ09RR0ZBdWFuT1pNd2c2WWZ1RDV4VndJczkxcTgzSWVESEYtd0I3RmZKQ2tRM3ZXQ1FncjVEMGU4Rl9jd0JpaS1ta0FVcmVQV00wLU9Tb2dSRGZudm5xZkY2ZzU5Nm5aaUVybVJXanFXMWYzM1c1c0dSMm9sZ3dUX1BZQ1lHUXF4MFZsenc5OXM?oc=5\" target=\"_blank\">Duża obwodnica Warszawy coraz bliżej. Oto proponowane 60 km trasy od Sochaczewa do S7 pod Grójcem</a>&nbsp;&nbsp;<font color=\"#6",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 3,
+  "source_funnel": {
+    "fetched": {
+      "engine": 2,
+      "feeds": 10,
+      "agent_reach": 16,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 2,
+      "feeds": 10,
+      "agent_reach": 5,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 17
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-16.json"
+}
