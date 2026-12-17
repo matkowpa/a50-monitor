@@ -227,6 +227,18 @@
       "grade": "media",
       "confirmed": false,
       "snippet": "Monika Łaguna / miv 2026-12-12 | Mazowsze Drogowcy ogłosili właśnie nowy wariant przebiegu planowanej autostrady A50, czyli Obwodnicy Aglomeracji Warszawskiej. Droga ma przebiegać **przez otulinę Bolimskiego Parku Krajobrazowego**. – Analiz"
+    },
+    {
+      "id": "efe28535b92d",
+      "date": "2026-12-17",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Grójec: GDDKiA wskazała preferowany przebieg OAW",
+      "url": "https://grojec.twoje-miasto.pl/art-komunikacja-transport/gddkia-wskazala-preferowany-przebieg-oaw-i1559586",
+      "host": "grojec.twoje-miasto.pl",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "GDDKiA wskazała preferowany przebieg południowej części odcinka Obwodnicy Aglomeracji Warszawskiej, łączącego drogę krajową nr 92 z drogą ekspresową S7 na południe od Warszawy. Szczegółowe plany sytuacyjne i mapa preferowanego wariantu są d"
     }
   ]
 }
