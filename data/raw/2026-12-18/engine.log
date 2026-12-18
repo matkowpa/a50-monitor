@@ -1,0 +1,295 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [
+      {
+        "label": "brave",
+        "resultCount": 5,
+        "webSearchQueries": [
+          "A50 obwodnica Warszawy Sobienie-Jeziory przebieg trasy"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144"
+      ],
+      "score": 30.259016393442625,
+      "sources": [
+        "grounding"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL"
+    },
+    {
+      "candidate_ids": [
+        "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+      ],
+      "score": 24.219354838709677,
+      "sources": [
+        "grounding"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-18T09:29:46.142429+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL\nGeneralna Dyrekcja Dr\u00f3g Krajowych i Autostrad wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+        "container": "motoryzacja.interia.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 68,
+        "item_id": "WB1",
+        "local_rank_score": 0.28700000000000003,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.8,
+        "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i Autostrad wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+        "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News\nLicz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+        "container": "topcarnews.net",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 68,
+        "item_id": "WB4",
+        "local_rank_score": 0.28700000000000003,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.8,
+        "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+        "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Polish infrastructure route topic; prioritize grounding for official/planning context.",
+      "Hacker News likely low yield for this local road topic; keep low weight."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.6,
+      "hackernews": 0.05,
+      "reddit": 0.2,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route",
+        "ranking_query": "Jaki jest planowany przebieg trasy obwodnicy autostradowej Warszawy A50 w okolicy Sobienie-Jeziory?",
+        "search_query": "A50 obwodnica Warszawy Sobienie-Jeziory przebieg trasy",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-18",
+  "range_to": "2026-12-18",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions A50 and preferred route of the Warsaw agglomeration bypass, but not Sobienie-Jeziory; capped at 30.",
+      "final_score": 30.259016393442625,
+      "freshness": 68,
+      "fun_explanation": "Dry road-news headline and official GDDKiA snippet; no wit or punchline.",
+      "fun_score": 8.0,
+      "item_id": "WB1",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB1",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-18",
+        "range_to": "2026-12-18"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 1
+      },
+      "rerank_score": 30.0,
+      "rrf_score": 0.009836065573770491,
+      "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i Autostrad wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL\nGeneralna Dyrekcja Dr\u00f3g Krajowych i Autostrad wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+          "container": "motoryzacja.interia.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 68,
+          "item_id": "WB1",
+          "local_rank_score": 0.28700000000000003,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.8,
+          "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i Autostrad wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu <strong>Obwodnicy</strong> Aglomeracji Warszawskiej.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+          "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+      "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144"
+    },
+    {
+      "candidate_id": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+      "cluster_id": "cluster-2",
+      "explanation": "Duplicate/republished A50 route item; no Sobienie-Jeziory mention and weaker sourcing.",
+      "final_score": 24.219354838709677,
+      "freshness": 68,
+      "fun_explanation": "Straight infrastructure update with route details; purely informational, no humor.",
+      "fun_score": 5.0,
+      "item_id": "WB4",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB4",
+            "native_rank": 2,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-18",
+        "range_to": "2026-12-18"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 2
+      },
+      "rerank_score": 20.0,
+      "rrf_score": 0.00967741935483871,
+      "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News\nLicz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+          "container": "topcarnews.net",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 68,
+          "item_id": "WB4",
+          "local_rank_score": 0.28700000000000003,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.8,
+          "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+          "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+      "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-18T09:29:38.893519Z",
+      "attempted": true,
+      "items_returned": 2,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-18T09:29:38.491342Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Some sources failed: reddit"
+  ]
+}
+
+--- STDERR ---
+/last30days · researching: obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory
+⏳ [95mProcessing[0m Organizing findings...
+[Planner] Plan: intent=factual, freshness=balanced_recent, cluster_mode=none, subqueries=1, source=llm
+[Planner]   sq1 label=A50 route search="A50 obwodnica Warszawy Sobienie-Jeziory przebieg trasy" sources=[grounding,reddit]
+[RedditKeyless] Tier 1 (RSS) 0 posts; score-only; 0 scored cards
+✓ Research complete (12.8s) - Reddit: 0 threads, YouTube: 0 videos, HN: 0 stories, Web: 2 results
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-18/report.json
+[last30days] Saved output to /home/runner/work/a50-monitor/a50-monitor/data/raw/2026-12-18/obwodnica-autostradowa-warszawy-a50-przebieg-trasy-sobienie-jeziory-raw.json

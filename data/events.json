@@ -239,6 +239,30 @@
       "grade": "media",
       "confirmed": false,
       "snippet": "GDDKiA wskazała preferowany przebieg południowej części odcinka Obwodnicy Aglomeracji Warszawskiej, łączącego drogę krajową nr 92 z drogą ekspresową S7 na południe od Warszawy. Szczegółowe plany sytuacyjne i mapa preferowanego wariantu są d"
+    },
+    {
+      "id": "0b7d18eba26c",
+      "date": "2026-12-18",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Mazowieckie. Wariant przebiegu drugiej części Obwodnicy Aglomeracji Warszawskiej wybrany | TVN Warszawa",
+      "url": "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-wariant-przebiegu-drugiej-czesci-obwodnicy-aglomeracji-warszawskiej-wybrany-st9382253",
+      "host": "tvn24.pl",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "GDDKiA zaproponowała, by OAW ... Długość tego odcinka ma wynieść 39,5 kilometra, a przebieg jest połączeniem dwóch analizowanych wariantów. Odcinek w całości wytyczony został nowym śladem, na zachód od istniejącego przebiegu DK50, z nowym m"
+    },
+    {
+      "id": "aa4d9f962b65",
+      "date": "2026-12-18",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Czas na północną część Obwodnicy Aglomeracji Warszawskiej - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+      "host": "gov.pl",
+      "grade": "official",
+      "confirmed": true,
+      "snippet": "## Czas na północną część Obwodnicy Aglomeracji Warszawskiej 17.12.2026 W ubiegłym tygodniu wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Teraz poznaliśmy najkorzystniejszą ofertę w przetargu na opracow"
     }
   ]
 }
