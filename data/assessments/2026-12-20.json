@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-20",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Brak nowych dowodów dotyczących wschodniego odcinka OAW lub wariantu przez północną część gminy Sobienie-Jeziory; utrzymuję score 37.",
+      "rationale": "Nowe komunikaty GDDKiA z 9–17 grudnia 2026 r. dotyczą zachodniej i północnej części OAW, a nie odcinka wschodniego. Materiał o A50 opisuje odcinek Sochaczew–S7, a komunikat gminy Chynów dotyczy zachodniej części obwodnicy. Żaden nowy dowód nie wskazuje wariantu przez pas między wsią Sobienie-Jeziory a doliną Wisły ani takiego wariantu nie wyklucza. Zgodnie z rubryką brak istotnych sygnałów oznacza pozostawienie score na poziomie 37 przy confidence niska.",
+      "key_findings": [
+        {
+          "claim": "Komunikat GDDKiA z 17.12.2026 dotyczy północnej części OAW w rejonie Modlina i Zalewu Zegrzyńskiego, nie gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej"
+          ]
+        },
+        {
+          "claim": "Rozstrzygnięcia wariantowe z 9–10.12.2026 dotyczą zachodniej części OAW (DK92–S7), a nie odcinka wschodniego.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Materiał o nowej autostradzie A50 opisuje odcinek 60,4 km łączący DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, czyli fragment zachodni.",
+          "evidence_urls": [
+            "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+          ]
+        },
+        {
+          "claim": "Komunikat gminy Chynów dotyczy sprzeciwu wobec OAW na jej terenie i nie odnosi się do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+          ]
+        },
+        {
+          "claim": "Materiał o Transprojekcie Gdańskim nie zawiera wskazania wariantu przebiegu przez północną część gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1RFT3pZbHZwMUN4NEpZUEszU3l4VnRYVWJlRGdsd0laa1NtYWxaUFd3dzI1WFh4QlhGQklHc2ltbmxfNEh5VGM0R05Qa1Nrelc0SEdRSFVuVldWVVBJUzZGbEw3SEhxLS00NEliWDVjY2pnSzFvSjVlS2RBRHg3VmhDTjVZUVRTclA0SWo2U3BSZGotNjRMOTBWVXFOZGpvMFlscUFUUDQtQjdMdFJvV2ZncEtneEdBelJ5Vm1lVGRvSjl0TVNqOXdadWtpU0lLRkp3cTY1QzZ5X3hCOTZOTWpkV0RSc1V3YlE?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Nowe dowody z grudnia 2026 r. dotyczą wyłącznie rozstrzygnięć wariantowych dla zachodniej części OAW (Sochaczew–S7) oraz uruchomienia prac nad częścią północną; nie ma żadnego sygnału o wariantach, studium lub przetargu STEŚ dla odcinka wschodniego, na którym leży gmina Sobienie-Jeziory. Brak podstaw do zmiany score — pozostaje 18.",
+      "rationale": "Cały pakiet nowych materiałów odnosi się do zachodniego odcinka OAW (60,4 km od DK92 w okolicach Sochaczewa do S7) oraz do części północnej, gdzie dopiero wskazano najkorzystniejszy wariant. Żaden dokument nie wskazuje wariantu przebiegu, raportu OOŚ, decyzji środowiskowej ani przetargu STEŚ dla odcinka S7 → S17 → A2, czyli obszaru obejmującego gminę Sobienie-Jeziory. Komunikat gminy Chynów jest lokalnym sprzeciwem na zachodzie i nie dotyczy korytarza wschodniego. Zgodnie z zasadą braku istotnych nowych dowodów score pozostaje na poziomie poprzedniej oceny (18), a jakość dowodów dla tego scenariusza jest niska, bo dotyczą one innych odcinków inwestycji.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejsze warianty wyłącznie dla zachodniej części OAW (dwa komunikaty z 9 i 10.12.2026), a nie dla odcinka wschodniego obejmującego gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "W grudniu 2026 r. GDDKiA otworzyła etap prac nad północną częścią OAW, co potwierdza kolejność przygotowań i brak jakiegokolwiek procesu wariantowego dla odcinka wschodniego.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej"
+          ]
+        },
+        {
+          "claim": "Publikowany opis A50 dotyczy 60,4 km odcinka łączącego DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, czyli fragmentu położonego poza gminą Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+          ]
+        },
+        {
+          "claim": "Lokalne stanowiska samorządów w nowych materiałach (gmina Chynów) dotyczą zachodniego przebiegu OAW i nie odnoszą się do korytarza przez powiat otwocki.",
+          "evidence_urls": [
+            "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+          ]
+        },
+        {
+          "claim": "Informacja o szansie Transprojektu Gdańskiego na zlecenie w ramach OAW nie precyzuje zakresu terytorialnego dla odcinka wschodniego ani wariantu przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1RFT3pZbHZwMUN4NEpZUEszU3l4VnRYVWJlRGdsd0laa1NtYWxaUFd3dzI1WFh4QlhGQklHc2ltbmxfNEh5VGM0R05Qa1Nrelc0SEdRSFVuVldWVVBJUzZGbEw3SEhxLS00NEliWDVjY2pnSzFvSjVlS2RBRHg3VmhDTjVZUVRTclA0SWo2U3BSZGotNjRMOTBWVXFOZGpvMFlscUFUUDQtQjdMdFJvV2ZncEtneEdBelJ5Vm1lVGRvSjl0TVNqOXdadWtpU0lLRkp3cTY1QzZ5X3hCOTZOTWpkV0RSc1V3YlE?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "OAW. Transprojekt Gdański z szansą na zlecenie ważne dla Warszawy i Mazowsza - Rynek Infrastruktury",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1RFT3pZbHZwMUN4NEpZUEszU3l4VnRYVWJlRGdsd0laa1NtYWxaUFd3dzI1WFh4QlhGQklHc2ltbmxfNEh5VGM0R05Qa1Nrelc0SEdRSFVuVldWVVBJUzZGbEw3SEhxLS00NEliWDVjY2pnSzFvSjVlS2RBRHg3VmhDTjVZUVRTclA0SWo2U3BSZGotNjRMOTBWVXFOZGpvMFlscUFUUDQtQjdMdFJvV2ZncEtneEdBelJ5Vm1lVGRvSjl0TVNqOXdadWtpU0lLRkp3cTY1QzZ5X3hCOTZOTWpkV0RSc1V3YlE?oc=5",
+      "source": "Google News: site:rynekinfrastruktury.pl OAW",
+      "published": "2026-12-17",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1RFT3pZbHZwMUN4NEpZUEszU3l4VnRYVWJlRGdsd0laa1NtYWxaUFd3dzI1WFh4QlhGQklHc2ltbmxfNEh5VGM0R05Qa1Nrelc0SEdRSFVuVldWVVBJUzZGbEw3SEhxLS00NEliWDVjY2pnSzFvSjVlS2RBRHg3VmhDTjVZUVRTclA0SWo2U3BSZGotNjRMOTBWVXFOZGpvMFlscUFUUDQtQjdMdFJvV2ZncEtneEdBelJ5Vm1lVGRvSjl0TVNqOXdadWtpU0lLRkp3cTY1QzZ5X3hCOTZOTWpkV0RSc1V3YlE?oc=5\" target=\"_blank\">OAW. Transpr",
+      "stance": "neutral"
+    },
+    {
+      "title": "Czas na północną część Obwodnicy Aglomeracji Warszawskiej - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+      "source": "exa",
+      "published": "2026-12-17",
+      "snippet": "## Czas na północną część Obwodnicy Aglomeracji Warszawskiej 17.12.2026 W ubiegłym tygodniu wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Teraz poznaliśmy najkorzystniejszą ofertę w przetargu na opracowanie północnej części tej trasy, od S7 do S8. Złożyła ją firma Transprojekt Gdański. Jeśli nie wpłyną odwołania od wyboru, na początku przyszłego roku podpiszem",
+      "stance": "neutral"
+    },
+    {
+      "title": "Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km - Top Car News",
+      "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+      "source": "grounding",
+      "published": "2026-12-10",
+      "snippet": "Liczący 60,4 km fragment obwodnicy <strong>połączy drogę krajową 92 w okolicach Sochaczewa z drogą ekspresową S7 na południe od Warszawy</strong>.",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    },
+    {
+      "title": "BIP - Urząd Gminy w Chynowie » BIP - Urząd Gminy w Chynowie » Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Aglomeracji Warszawskiej (OAW)",
+      "url": "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw",
+      "source": "exa",
+      "published": "",
+      "snippet": "## Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Aglomeracji Warszawskiej (OAW) Sprzeciwiamy się poprowadzeniu OAW przez teren Gminy Chynów i przedstawiamy aktualną informację dotyczącą naszej gminy. 1.Sytuacja w sąsiednich gminach i powiatach: Na obszarze gmin i powiatów zlokalizowanych na zachód i północ od Gminy Chynów (m.in. w powiatach pruszkowskim, grodziskim i piaseczyńskim) a",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 6,
+  "source_funnel": {
+    "fetched": {
+      "engine": 3,
+      "feeds": 12,
+      "agent_reach": 20,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 3,
+      "feeds": 12,
+      "agent_reach": 7,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 22
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-20.json"
+}
