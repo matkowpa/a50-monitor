@@ -9036,6 +9036,146 @@
       },
       "engine_status": "ok",
       "assessment_path": "data/assessments/2026-12-20.json"
+    },
+    {
+      "date": "2026-12-21",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Wszystkie nowe dowody z 9–18 grudnia 2026 r. dotyczą zachodniej i północnej (rejon Modlina/Zegrza) części OAW oraz gmin Grójec, Pniewy i Chynów — żaden nie odnosi się do odcinka wschodniego przez powiat otwocki. Brak nowych sygnałów dla scenariusza północnego w gminie Sobienie-Jeziory, więc score pozostaje na poziomie poprzedniej oceny.",
+          "rationale": "Nowe komunikaty GDDKiA Oddział Warszawa z 9–17 grudnia 2026 r. opisują wskazanie wariantów dla zachodniej części OAW oraz rozpoczęcie prac nad częścią północną w rejonie Modlina i Zalewu Zegrzyńskiego — nie zawierają żadnych odniesień do odcinka wschodniego (S7 → S17 → A2), na którym leży gmina Sobienie-Jeziory. Materiał o przebiegu A50 w powiecie grójeckim dotyczy wyłącznie gmin Grójec i Pniewy, a komunikat gminy Chynów jest sprzeciwem wobec wariantów zachodnich. Żaden z dowodów nie potwierdza wariantu prowadzącego pasem między wsią Sobienie-Jeziory a doliną Wisły ani takiego wariantu nie wyklucza, więc nie ma podstaw do zmiany score w którąkolwiek stronę. Utrzymuję 37, czyli nieco poniżej kotwicy bazowej 45, ponieważ nadal brak oficjalnego procesu (STEŚ, raport OOŚ, DŚU) wskazującego korytarz przez północną stronę gminy, a wcześniejsze ustalenia pozostają aktualne. Confidence pozostaje niska — dowody są nieistotne dla ocenianego scenariusza i dotyczą wyłącznie innych odcinków inwestycji.",
+          "key_findings": [
+            {
+              "claim": "Komunikaty GDDKiA z 9–17 grudnia 2026 r. dotyczą wskazania wariantów dla zachodniej części OAW oraz rozpoczęcia prac nad częścią północną w rejonie Modlina — nie odnoszą się do odcinka wschodniego przez powiat otwocki.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Publikacja map przebiegu A50 w powiecie grójeckim obejmuje wyłącznie tereny gmin Grójec i Pniewy, czyli zachodni fragment OAW, a nie rejon gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.grojec24.net/news-tak-ma-przebiegac-autostrada-a50-w-powiecie-grojeckim-jest-mapa-i-plany-sytuacyjne,13137.html"
+              ]
+            },
+            {
+              "claim": "Komunikat gminy Chynów to sprzeciw wobec poprowadzenia OAW przez tę gminę i dotyczy zachodniej części obwodnicy, bez odniesienia do wariantów na wschód od Wisły.",
+              "evidence_urls": [
+                "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+              ]
+            },
+            {
+              "claim": "Żaden z nowych dowodów nie wskazuje wariantu prowadzącego pasem między wsią Sobienie-Jeziory a doliną Wisły ani nie wyklucza takiego przebiegu, co nakazuje utrzymać score blisko poprzedniej oceny.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+                "https://www.grojec24.net/news-tak-ma-przebiegac-autostrada-a50-w-powiecie-grojeckim-jest-mapa-i-plany-sytuacyjne,13137.html"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Nowy pakiet dowodów dotyczy wyłącznie zachodniego i północnego odcinka OAW (Grójec, Pniewy, Chynów, rejon Modlina) — nie zawiera żadnego materiału o odcinku S7 → S17 → A2, na którym leży gmina Sobienie-Jeziory. Brak podstaw do zmiany oceny, więc score pozostaje na poziomie 18.",
+          "rationale": "Wszystkie pięć nowych pozycji odnosi się do innych zadań OAW: publikacji map dla gmin Grójec i Pniewy, wskazania najkorzystniejszego wariantu części zachodniej oraz rozpoczęcia prac nad częścią północną. Żaden dokument nie wskazuje wariantu przebiegu, raportu OOŚ, decyzji środowiskowej ani przetargu STEŚ dla odcinka wschodniego/potudniowo-wschodniego, który obejmowałby gminę Sobienie-Jeziory. Komunikat gminy Chynów jest stanowiskiem samorządu dotyczącym innego terenu i nie przenosi się na geometrię korytarza na wschód od Wisły. Scenariusz SOUTH pozostaje hipotezą bez potwierdzenia w oficjalnym procesie inwestycyjnym, a jego bazowa ocena 25–30% została już wcześniej skorygowana w dół wobec braku jakichkolwiek rysunków wariantów dla tego obszaru. Zgodnie z regułą braku istotnych nowych sygnałów utrzymuję poprzednią wartość i obniżoną wagę dowodową.",
+          "key_findings": [
+            {
+              "claim": "GDDKiA opublikowała mapy przebiegu OAW przez gminy Grójec i Pniewy — dotyczy to zachodniego odcinka, nie rejonu Sobienie-Jezior.",
+              "evidence_urls": [
+                "https://www.grojec24.net/news-tak-ma-przebiegac-autostrada-a50-w-powiecie-grojeckim-jest-mapa-i-plany-sytuacyjne,13137.html"
+              ]
+            },
+            {
+              "claim": "Ogłoszono przejście do północnej części OAW po wskazaniu wariantu po zachodniej stronie Warszawy — odcinek wschodni (S7 → S17 → A2) nie jest przedmiotem tych komunikatów.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Stanowisko gminy Chynów przeciw OAW jest dowodem samorządowym dotyczącym innego korytarza i nie zmienia oceny scenariusza południowego w gminie Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "Tak ma przebiegać autostrada A50 w powiecie grójeckim. Jest mapa i plany sytuacyjne",
+          "url": "https://www.grojec24.net/news-tak-ma-przebiegac-autostrada-a50-w-powiecie-grojeckim-jest-mapa-i-plany-sytuacyjne,13137.html",
+          "source": "exa",
+          "published": "2026-12-18",
+          "snippet": "Generalna Dyrekcja Dróg Krajowych i Autostrad opublikowała mapy przedstawiające przebieg Obwodnicy Aglomeracji Warszawskiej (OAW) przez tereny gmin Grójec i Pniewy. Jak już informowaliśmy, w ubiegłym tygodniu GDDKiA wskazała preferowany wariant przebiegu zachodniego odcinka Obwodnicy Aglomeracji Warszawskiej. Nowa autostrada A50 ma przebiegać przez północną część gminy Grójec, a węzeł łączący ją z",
+          "stance": "neutral"
+        },
+        {
+          "title": "Czas na północną część Obwodnicy Aglomeracji Warszawskiej - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+          "source": "exa",
+          "published": "2026-12-17",
+          "snippet": "## Czas na północną część Obwodnicy Aglomeracji Warszawskiej 17.12.2026 W ubiegłym tygodniu wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Teraz poznaliśmy najkorzystniejszą ofertę w przetargu na opracowanie północnej części tej trasy, od S7 do S8. Złożyła ją firma Transprojekt Gdański. Jeśli nie wpłyną odwołania od wyboru, na początku przyszłego roku podpiszem",
+          "stance": "neutral"
+        },
+        {
+          "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-10",
+          "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+          "stance": "neutral"
+        },
+        {
+          "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-09",
+          "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+          "stance": "neutral"
+        },
+        {
+          "title": "BIP - Urząd Gminy w Chynowie » BIP - Urząd Gminy w Chynowie » Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Aglomeracji Warszawskiej (OAW)",
+          "url": "https://bip.chynow.pl/gmina-chynow-komunikat-w-sprawie-planow-budowy-obwodnicy-aglomeracji-warszawskiej-oaw",
+          "source": "exa",
+          "published": "",
+          "snippet": "## Gmina Chynów – komunikat w sprawie planów budowy Obwodnicy Sprzeciwiamy się poprowadzeniu OAW przez teren Gminy Chynów i przedstawiamy aktualną informację dotyczącą naszej gminy. 1.Sytuacja w sąsiednich gminach i powiatach: Na obszarze gmin i powiatów zlokalizowanych na zachód i północ od Gminy Chynów (m.in. w powiatach pruszkowskim, grodziskim i piaseczyńskim) a także w gminach Belsk Duży, Pni",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 5,
+      "source_funnel": {
+        "fetched": {
+          "engine": 3,
+          "feeds": 10,
+          "agent_reach": 18,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 3,
+          "feeds": 10,
+          "agent_reach": 8,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 21
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-21.json"
     }
   ]
 }

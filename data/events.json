@@ -263,6 +263,18 @@
       "grade": "official",
       "confirmed": true,
       "snippet": "## Czas na północną część Obwodnicy Aglomeracji Warszawskiej 17.12.2026 W ubiegłym tygodniu wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Teraz poznaliśmy najkorzystniejszą ofertę w przetargu na opracow"
+    },
+    {
+      "id": "f0dcce7cdc38",
+      "date": "2026-12-21",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "Tak ma przebiegać autostrada A50 w powiecie grójeckim. Jest mapa i plany sytuacyjne",
+      "url": "https://www.grojec24.net/news-tak-ma-przebiegac-autostrada-a50-w-powiecie-grojeckim-jest-mapa-i-plany-sytuacyjne,13137.html",
+      "host": "grojec24.net",
+      "grade": "media",
+      "confirmed": false,
+      "snippet": "Generalna Dyrekcja Dróg Krajowych i Autostrad opublikowała mapy przedstawiające przebieg Obwodnicy Aglomeracji Warszawskiej (OAW) przez tereny gmin Grójec i Pniewy. Jak już informowaliśmy, w ubiegłym tygodniu GDDKiA wskazała preferowany war"
     }
   ]
 }
