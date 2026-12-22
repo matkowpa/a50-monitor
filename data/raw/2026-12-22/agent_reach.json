@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-12-22T10:05:30.152435+00:00",
+  "status": "ok",
+  "backend": "agent-reach/exa.web_search_exa via mcporter",
+  "queries": [
+    "oficjalne stanowisko lub uchwała gminy Sobienie-Jeziory i sąsiednich gmin w sprawie przebiegu autostrady A50 (Obwodnicy Aglomeracji Warszawskiej) przez ich teren",
+    "aktualne komunikaty GDDKiA o wariantach przebiegu autostrady A50 / Obwodnicy Aglomeracji Warszawskiej na południe i południowy wschód od Warszawy",
+    "artykuł prasowy o planowanym przebiegu drogi A50 przez gminę Sobienie-Jeziory w powiecie otwockim — protesty mieszkańców i sadowników",
+    "analiza Studium Techniczno-Ekonomiczno-Środowiskowego (STEŚ) i wybór wariantu Obwodnicy Aglomeracji Warszawskiej wraz z przeprawą mostową przez Wisłę",
+    "wypowiedź samorządowca lub posła o trasie A50/S50 w powiatach otwockim, grójeckim i piaseczyńskim — węzeł Kołbiel, Góra Kalwaria, Celestynów"
+  ],
+  "errors": [
+    "oficjalne stanowisko lub uchwała gminy Sobienie-Jeziory i sąsiednich gmin w sprawie przebiegu autostrady A50 (Obwodnicy Aglomeracji Warszawskiej) przez ich teren: mcporter exit 1: ",
+    "aktualne komunikaty GDDKiA o wariantach przebiegu autostrady A50 / Obwodnicy Aglomeracji Warszawskiej na południe i południowy wschód od Warszawy: mcporter exit 1: ",
+    "artykuł prasowy o planowanym przebiegu drogi A50 przez gminę Sobienie-Jeziory w powiecie otwockim — protesty mieszkańców i sadowników: mcporter exit 1: "
+  ],
+  "items": [
+    {
+      "title": "Czas na północną część Obwodnicy Aglomeracji Warszawskiej - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/czas-na-polnocna-czesc-obwodnicy-aglomeracji-warszawskiej",
+      "source": "exa",
+      "published": "2026-12-17",
+      "snippet": "## Czas na północną część Obwodnicy Aglomeracji Warszawskiej 17.12.2026 W ubiegłym tygodniu wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Teraz poznaliśmy najkorzystniejszą ofertę w przetargu na opracowanie północnej części tej trasy, od S7 do S8. Złożyła ją firma Transprojekt Gdański. Jeśli nie wpłyną odwołania od wyboru, na początku przyszłego roku podpiszem"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz"
+    },
+    {
+      "title": "Autostrada A50 – Obwodnica Aglomeracji Warszawskiej (OAW) - Radziejowice",
+      "url": "https://radziejowice.pl/autostrada-a50-obwodnica-aglomeracji-warszawskiej-oaw/",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "Merytoryczne uwagi, konstruktywne rozmowy, liczne spotkania Wójta z Dyrekcją GDDKiA oraz biurem projektowym, opinie, petycje, wnioski i sugestie mieszkańców oraz firm poskutkowały najpierw rewizją i zaproponowaniem dodatkowego wariantu nr 4, a obecnie"
+    },
+    {
+      "title": "A50 przez powiat otwocki? GDDKiA: wariant DK50 będzie analizowany - wiadomości Otwock",
+      "url": "https://iotwock.info/artykul/a50-przez-powiat-otwocki-n1860551",
+      "source": "exa",
+      "published": "2026-09-21",
+      "snippet": "Wschodnia część Obwodnicy Aglomeracji Warszawskiej (OAW), czyli planowana autostrada A50, nie ma jeszcze wyznaczonego przebiegu. Po spotkaniu samorządów z GDDKiA wiadomo, że wariant w śladzie obecnej DK50 będzie obowiązkowo analizowany, a pierwsze warianty trasy przez nasz region pojawią się najwcześniej w 2028 roku. 16 września w warszawskim oddziale Generalnej Dyrekcji Dróg Krajowych i Autostrad"
+    },
+    {
+      "title": "A50 a nasza gmina — sprawdziliśmy, co naprawdę wiadomo",
+      "url": "https://sobienie.pl/aktualnosci/a50-a-nasza-gmina-sprawdzilismy-co-naprawde-wiadomo",
+      "source": "exa",
+      "published": "2026-09-08",
+      "snippet": "Dla wschodniej strony Wisły nie ma osi trasy, nie ma miejsca mostu, nie ma numerów działek — i nie ma nawet firmy, która miałaby to narysować, bo przetargu na ... GDDKiA napisała 15 lipca wprost, że prowadzone analizy nie obejmują obszarów na wschód od S7."
+    },
+    {
+      "title": "Stanowisko w sprawie planowanego przebiegu drogi A50 – Obwodnicy Aglomeracji Warszawskiej",
+      "url": "https://sobienie.pl/aktualnosci/stanowisko-w-sprawie-planowanego-przebiegu-drogi-a50-obwodnicy-aglomeracji-1119",
+      "source": "exa",
+      "published": "2026-07-03",
+      "snippet": "Oficjalne• 3 lipca 2026 07:51 Zapraszamy mieszkańców oraz osoby, którym nie jest obojętna przyszłość Gminy Sobienie-Jeziory, do podpisania sprzeciwu wobec planowanego przebiegu drogi A50 – Obwodnicy Aglomeracji Warszawskiej - przez teren naszej Gminy. Poniższe stanowisko jest dostępne do podpisu w tradycyjnej formie papierowej (u Radnych i Sołtysów) oraz on-line (link poniżej): https://www.petycje"
+    },
+    {
+      "title": "Sobienie-Jeziory przeciwko planowanemu przebiegowi A50",
+      "url": "https://www.przegladotwocki.pl/artykul/5250,sobienie-jeziory-przeciwko-planowanemu-przebiegowi-a50",
+      "source": "exa",
+      "published": "2026-06-24",
+      "snippet": "Na obecnym etapie nie zapadły jeszcze ostateczne decyzje dotyczące przebiegu Obwodnicy Aglomeracji Warszawskiej. Samorząd Sobieni-Jezior deklaruje jednak gotowość do udziału w dalszych rozmowach, jednocześnie podkreślając, że będzie bronił interesów"
+    },
+    {
+      "title": "A50 przez Sobienie-Jeziory? Gmina mówi „nie”. Narasta spór o południowo-wschodni odcinek OAW - Portalotwocki.pl - żyj lokalnie",
+      "url": "https://portalotwocki.pl/a50-przez-sobienie-jeziory-gmina-mowi-nie-narasta-spor-o-poludniowo-wschodni-odcinek-oaw/",
+      "source": "exa",
+      "published": "2026-06-24",
+      "snippet": "Na obecnym etapie nie ma jeszcze ostatecznej decyzji dotyczącej przebiegu południowo-wschodniego fragmentu Obwodnicy Aglomeracji Warszawskiej. GDDKiA prowadzi analizy w ramach Studium Techniczno-Ekonomiczno-Środowiskowego, a wybór preferowanego wariantu ma"
+    },
+    {
+      "title": "Projektujemy zachodnią część Obwodnicy Aglomeracji Warszawskiej - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/projektujemy-zachodnia-czesc-obwodnicy-aglomeracji-warszawskiej",
+      "source": "exa",
+      "published": "2026-04-07",
+      "snippet": "07.04.2026 ### Cztery warianty przebiegu OAW po stronie zachodniej Spośród projektowanych obecnie wariantów zachodniej części OAW, trzy są poprowadzone po nowym śladzie, a założeniem czwartego wariantu jest jak największe wykorzystanie istniejącej drogi krajowej nr 50. Wariant czwarty, jak i tzw. podwariant tarczyński zostały wprowadzone w wyniku przeanalizowania i uwzględnienia wniosków oraz opin"
+    },
+    {
+      "title": "Nowe warianty autostrady A50. Jest stanowczy sprzeciw Rady Powiatu Grójeckiego",
+      "url": "https://www.grojec24.net/news-nowe-warianty-autostrady-a50-jest-stanowczy-sprzeciw-rady-powiatu-grojeckiego,12198.html",
+      "source": "exa",
+      "published": "2025-10-31",
+      "snippet": "## Rada Powiatu Grójeckiego: Proponowany wariant 4 spowoduje całkowity paraliż komunikacyjny Powiatu Przeciwna tej koncepcji jest gmina Grójec, czemu jednoznaczny wyraz dał burmistrz Dariusz Gwiazda podczas niedawnego spotkania. Głos w tej sprawie zabrała też w środę Rada Powiatu Grójeckiego. Jak czytamy w podjętej uchwale \"w związku z propozycjami przedstawionymi przez Generalną Dyrekcję Dróg Kra"
+    },
+    {
+      "title": "A50 a gmina Sobienie-Jeziory — co naprawdę wiadomo | Sobienie.pl",
+      "url": "https://sobienie.pl/a50",
+      "source": "exa",
+      "published": "",
+      "snippet": "To opracowanie redakcji, nie pismo urzędu. Zebraliśmy dokumenty GDDKiA, uchwałę rady gminy i przepisy w jedno miejsce. Oficjalne stanowisko gminy znajdziesz na stronie urzędu. Raport · stan na 9 grudnia 2026 ## Stan sprawy w trzech pytaniach Sprawdzone 9 grudnia 2026 ### Czy wiadomo, którędy A50 pójdzie przez naszą gminę? NIE Dla wschodniej strony Wisły nie istnieje ani jeden wariant przebiegu. Ni"
+    }
+  ]
+}
