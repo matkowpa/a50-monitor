@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [
+      {
+        "label": "brave",
+        "resultCount": 5,
+        "webSearchQueries": [
+          "A50 obwodnica autostradowa Warszawy przebieg trasy Sobienie-Jeziory"
+        ]
+      }
+    ],
+    "hiring_signals_mode": false,
+    "plan_source": "llm",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+      ],
+      "score": 57.38253968253968,
+      "sources": [
+        "grounding"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News"
+    },
+    {
+      "candidate_ids": [
+        "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144"
+      ],
+      "score": 55.61774193548387,
+      "sources": [
+        "grounding"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL"
+    },
+    {
+      "candidate_ids": [
+        "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+      ],
+      "score": 47.748437499999994,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka"
+    },
+    {
+      "candidate_ids": [
+        "https://archive.is/puz7p"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://archive.is/puz7p"
+      ],
+      "score": 29.05409836065574,
+      "sources": [
+        "grounding"
+      ],
+      "title": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "HTTP 404: Not Found"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-23T09:53:58.740736+00:00",
+  "items_by_source": {
+    "grounding": [
+      {
+        "body": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg\nWyb\u00f3r korytarza obwodnicy zewn\u0119trznej nie jest jest jednak prosty. Wybrali <strong>przebieg obwodnicy</strong> aglomeracji warszawskiej.",
+        "container": "archive.is",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 58,
+        "item_id": "WB3",
+        "local_rank_score": 0.275,
+        "local_relevance": 0.2,
+        "metadata": {},
+        "published_at": "2026-12-11",
+        "relevance_hint": 0.8,
+        "snippet": "Wyb\u00f3r korytarza obwodnicy zewn\u0119trznej nie jest jest jednak prosty. Wybrali <strong>przebieg obwodnicy</strong> aglomeracji warszawskiej.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg",
+        "url": "https://archive.is/PuZ7p",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL\nGeneralna Dyrekcja Dr\u00f3g Krajowych i <strong>Autostrad</strong> wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu Obwodnicy Aglomeracji Warszawskiej.",
+        "container": "motoryzacja.interia.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 54,
+        "item_id": "WB2",
+        "local_rank_score": 0.265,
+        "local_relevance": 0.2,
+        "metadata": {},
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.8,
+        "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i <strong>Autostrad</strong> wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu Obwodnicy Aglomeracji Warszawskiej.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+        "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News\nLicz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+        "container": "topcarnews.net",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 54,
+        "item_id": "WB4",
+        "local_rank_score": 0.265,
+        "local_relevance": 0.2,
+        "metadata": {},
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.8,
+        "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+        "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+        "why_relevant": "Brave web search"
+      },
+      {
+        "body": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka\nDocelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz <strong>autostrada A50</strong>.",
+        "container": "www.otomoto.pl",
+        "date_confidence": "high",
+        "engagement": {},
+        "freshness": 54,
+        "item_id": "WB5",
+        "local_rank_score": 0.265,
+        "local_relevance": 0.2,
+        "metadata": {},
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.8,
+        "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz <strong>autostrada A50</strong>.",
+        "source": "grounding",
+        "source_quality": 0.6,
+        "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+        "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+        "why_relevant": "Brave web search"
+      }
+    ],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "cline-pass/deepseek-v4.1-flash-1017",
+    "reasoning_provider": "cline",
+    "rerank_model": "cline-pass/deepseek-v4.1-flash-1017"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "balanced_recent",
+    "intent": "factual",
+    "notes": [
+      "Factual infrastructure route query; prioritize grounding sources and preserve exact proper nouns."
+    ],
+    "raw_topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+    "source_weights": {
+      "grounding": 0.55,
+      "hackernews": 0.05,
+      "reddit": 0.25,
+      "youtube": 0.15
+    },
+    "subqueries": [
+      {
+        "label": "A50 route",
+        "ranking_query": "Jaki jest przebieg trasy obwodnicy autostradowej Warszawy A50 w rejonie Sobienie-Jeziory?",
+        "search_query": "A50 obwodnica autostradowa Warszawy przebieg trasy Sobienie-Jeziory",
+        "sources": [
+          "grounding",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-23",
+  "range_to": "2026-12-23",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+      "cluster_id": "cluster-1",
+      "explanation": "Mentions A50 and gives specific 60.4 km route endpoints, but not Sobienie-Jeziory.",
+      "final_score": 57.38253968253968,
+      "freshness": 54,
+      "fun_explanation": "Dry road-news headline with no punchline.",
+      "fun_score": 8.0,
+      "item_id": "WB4",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB4",
+            "native_rank": 3,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-23",
+        "range_to": "2026-12-23"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 3
+      },
+      "rerank_score": 78.0,
+      "rrf_score": 0.00873015873015873,
+      "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News\nLicz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+          "container": "topcarnews.net",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 54,
+          "item_id": "WB4",
+          "local_rank_score": 0.265,
+          "local_relevance": 0.2,
+          "metadata": {},
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.8,
+          "snippet": "Licz\u0105cy 60,4 km fragment <strong>obwodnicy</strong> po\u0142\u0105czy drog\u0119 krajow\u0105 92 w okolicach Sochaczewa z drog\u0105 ekspresow\u0105 S7 na po\u0142udnie od <strong>Warszawy</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+          "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Top Car News",
+      "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+    },
+    {
+      "candidate_id": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nid,23586144",
+      "cluster_id": "cluster-2",
+      "explanation": "Mentions A50 and preferred route of first ring segment, but not Sobienie-Jeziory.",
+      "final_score": 55.61774193548387,
+      "freshness": 54,
+      "fun_explanation": "Official infrastructure update; zero comedic angle.",
+      "fun_score": 7.0,
+      "item_id": "WB2",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB2",
+            "native_rank": 2,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-23",
+        "range_to": "2026-12-23"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 2
+      },
+      "rerank_score": 75.0,
+      "rrf_score": 0.008870967741935484,
+      "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i <strong>Autostrad</strong> wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu Obwodnicy Aglomeracji Warszawskiej.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL\nGeneralna Dyrekcja Dr\u00f3g Krajowych i <strong>Autostrad</strong> wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu Obwodnicy Aglomeracji Warszawskiej.",
+          "container": "motoryzacja.interia.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 54,
+          "item_id": "WB2",
+          "local_rank_score": 0.265,
+          "local_relevance": 0.2,
+          "metadata": {},
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.8,
+          "snippet": "Generalna Dyrekcja Dr\u00f3g Krajowych i <strong>Autostrad</strong> wskaza\u0142a preferowany <strong>przebieg</strong> pierwszego fragmentu Obwodnicy Aglomeracji Warszawskiej.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+          "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "T\u0119dy pobiegnie ca\u0142kowicie nowa autostrada A50. Na pocz\u0105tek 60 km - Motoryzacja w INTERIA.PL",
+      "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tedy-pobiegnie-calkowicie-nowa-autostrada-a50-na-poczatek-60,nId,23586144"
+    },
+    {
+      "candidate_id": "https://otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+      "cluster_id": "cluster-3",
+      "explanation": "Mentions A50 and planned first segment route, but lacks Sobienie-Jeziory and specific route detail.",
+      "final_score": 47.748437499999994,
+      "freshness": 54,
+      "fun_explanation": "Straight planning news, no wit or shareable twist.",
+      "fun_score": 6.0,
+      "item_id": "WB5",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB5",
+            "native_rank": 4,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-23",
+        "range_to": "2026-12-23"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 4
+      },
+      "rerank_score": 62.0,
+      "rrf_score": 0.00859375,
+      "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz <strong>autostrada A50</strong>.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka\nDocelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz <strong>autostrada A50</strong>.",
+          "container": "www.otomoto.pl",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 54,
+          "item_id": "WB5",
+          "local_rank_score": 0.265,
+          "local_relevance": 0.2,
+          "metadata": {},
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.8,
+          "snippet": "Docelowo pier\u015bcie\u0144 wok\u00f3\u0142 <strong>Warszawy</strong> utworz\u0105 droga ekspresowa S50 oraz <strong>autostrada A50</strong>.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+          "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "Obwodnica Aglomeracji Warszawskiej \u2013 znamy planowany przebieg pierwszego odcinka",
+      "url": "https://www.otomoto.pl/news/obwodnica-aglomeracji-warszawskiej-znamy-przebieg"
+    },
+    {
+      "candidate_id": "https://archive.is/puz7p",
+      "cluster_id": "cluster-4",
+      "explanation": "Mentions broader Warsaw agglomeration ring route, but no A50 or Sobienie-Jeziory.",
+      "final_score": 29.05409836065574,
+      "freshness": 58,
+      "fun_explanation": "Dry route-selection report; reads like a press release.",
+      "fun_score": 5.0,
+      "item_id": "WB3",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "WB3",
+            "native_rank": 1,
+            "source": "grounding",
+            "subquery_label": "A50 route"
+          }
+        ],
+        "range_from": "2026-11-23",
+        "range_to": "2026-12-23"
+      },
+      "native_ranks": {
+        "A50 route:grounding": 1
+      },
+      "rerank_score": 30.0,
+      "rrf_score": 0.009016393442622951,
+      "snippet": "Wyb\u00f3r korytarza obwodnicy zewn\u0119trznej nie jest jest jednak prosty. Wybrali <strong>przebieg obwodnicy</strong> aglomeracji warszawskiej.",
+      "source": "grounding",
+      "source_items": [
+        {
+          "body": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg\nWyb\u00f3r korytarza obwodnicy zewn\u0119trznej nie jest jest jednak prosty. Wybrali <strong>przebieg obwodnicy</strong> aglomeracji warszawskiej.",
+          "container": "archive.is",
+          "date_confidence": "high",
+          "engagement": {},
+          "freshness": 58,
+          "item_id": "WB3",
+          "local_rank_score": 0.275,
+          "local_relevance": 0.2,
+          "metadata": {},
+          "published_at": "2026-12-11",
+          "relevance_hint": 0.8,
+          "snippet": "Wyb\u00f3r korytarza obwodnicy zewn\u0119trznej nie jest jest jednak prosty. Wybrali <strong>przebieg obwodnicy</strong> aglomeracji warszawskiej.",
+          "source": "grounding",
+          "source_quality": 0.6,
+          "title": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg",
+          "url": "https://archive.is/PuZ7p",
+          "why_relevant": "Brave web search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "grounding"
+      ],
+      "subquery_labels": [
+        "A50 route"
+      ],
+      "title": "Obwodnica aglomeracji warszawskiej. Poznali\u015bmy jej przebieg",
+      "url": "https://archive.is/PuZ7p"
+    }
+  ],
+  "source_status": {
+    "grounding": {
+      "at": "2026-12-23T09:53:45.891150Z",
+      "attempted": true,
+      "items_returned": 4,
+      "source": "grounding",
+      "state": "ok"
+    },
+    "reddit": {
+      "at": "2026-12-23T09:53:45.168615Z",
+      "attempted": true,
+      "detail": "HTTP 404: Not Found",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "error"
+    }
+  },
+  "topic": "obwodnica autostradowa Warszawy A50 przebieg trasy Sobienie-Jeziory",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source.",
+    "Some sources failed: reddit"
+  ]
+}
