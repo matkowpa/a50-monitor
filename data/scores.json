@@ -9594,6 +9594,106 @@
       },
       "engine_status": "ok",
       "assessment_path": "data/assessments/2026-12-24.json"
+    },
+    {
+      "date": "2026-12-25",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Nowe dowody z 9–10 grudnia 2026 r. dotyczą wyłącznie zachodniej części OAW (Sochaczew–S7 pod Grójcem) i nie zawierają żadnego odniesienia do odcinka wschodniego ani do gminy Sobienie-Jeziory. Brak nowych sygnałów o wariancie prowadzącym przez pas między wsią a doliną Wisły — score pozostaje na poziomie poprzedniej oceny.",
+          "rationale": "Dwa oficjalne komunikaty GDDKiA Oddział Warszawa z 9 i 10 grudnia 2026 r. domykają wybór najkorzystniejszego wariantu pierwszej i drugiej części OAW, ale oba opisują przebieg po zachodniej stronie aglomeracji, a nie odcinek wschodni (S7 → S17 → A2), w którym leży gmina Sobienie-Jeziory. Żaden z materiałów nie wskazuje wariantu, korytarza, studium ani przetargu STEŚ dla odcinka wschodniego, więc kluczowe ogniwo dowodowe — oficjalne potwierdzenie przebiegu — pozostaje nierozstrzygnięte. Scenariusz NORTH opiera się nadal na kotwicy analiz eksperckich (obwodnica wsi po stronie północnej ~10–12% plus nowy ślad przez środkowo-północny pas ~30–35%), korygowanej w dół przez wcześniejszą ocenę do 37. Zgodnie z rubryką brak nowych, istotnych dowodów oznacza utrzymanie score i obniżoną confidence; dowody dotyczące wyłącznie innej części inwestycji nie mogą podnosić ani obniżać tej wartości.",
+          "key_findings": [
+            {
+              "claim": "GDDKiA 10.12.2026 przedstawiła samorządom najkorzystniejszy wariant drugiej części OAW po zachodniej stronie — komunikat nie dotyczy odcinka wschodniego ani gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "GDDKiA 09.12.2026 wskazała najkorzystniejszy wariant pierwszej części OAW, również w odniesieniu do przebiegu po zachodniej stronie aglomeracji, bez informacji o wariancie przez dolinę Wisły w gminie Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Nowe dowody to dwa komunikaty GDDKiA z 9–10.12.2026 o najkorzystniejszych wariantach pierwszej i drugiej części OAW, oba dotyczące zachodniej strony aglomeracji — nie wnoszą nic o korytarzu wschodnim przez powiat otwocki. Brak jakiegokolwiek oficjalnego sygnału o wariancie prowadzącym na południe od wsi Sobienie-Jeziory, więc score pozostaje na poziomie poprzedniej oceny.",
+          "rationale": "Poprzednia ocena tego scenariusza wynosiła 18 i opierała się na braku oficjalnych wariantów dla odcinka wschodniego oraz na odległym kalendarzu (przetarg na STEŚ ok. 2027 r., rysunki wariantów ok. 2027/2028). Nowe dowody z 9–10.12.2026 to komunikaty GDDKiA Oddział Warszawa o najkorzystniejszych wariantach pierwszej i drugiej części OAW, ale wprost zlokalizowanych po zachodniej stronie aglomeracji — czyli w zadaniu niezwiązanym z gminą Sobienie-Jeziory. Żaden z tych dokumentów nie wskazuje wariantu, węzła ani korytarza na wschód od S7, a tym bardziej konkretnej strony gminy (Śniadków Dolny/Górny, płaskowyż ku południowej granicy). Zgodnie z rubryką dowód dotyczący innego odcinka nie podnosi ani nie obniża tego score — utrzymuję 18, a przy braku materiału o kluczowym ogniwie (wariant przebiegu) confidence pozostaje niska. Scenariusz SOUTH wymagałby dodatkowo korytarza wyraźnie odsuniętego na południe od DK50, co przy geometrycznym dążeniu do skrócenia trasy ku S17/A2 jest wariantem najmniej naturalnym.",
+          "key_findings": [
+            {
+              "claim": "GDDKiA 10.12.2026 przedstawiła samorządom najkorzystniejszy wariant drugiej części OAW, ale dotyczy on przebiegu po zachodniej stronie aglomeracji, a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "Komunikat GDDKiA z 09.12.2026 o najkorzystniejszym wariancie pierwszej części OAW również odnosi się do zachodniej części obwodnicy i nie przesądza niczego o korytarzu w powiecie otwockim.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "W nowych dowodach nie ma żadnego oficjalnego dokumentu (studium, raport OOŚ, DŚU, ogłoszenie przetargu) wskazującego korytarz przez południową część gminy Sobienie-Jeziory, co utrzymuje ocenę na dotychczasowym poziomie przy niskiej confidence.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-10",
+          "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+          "stance": "neutral"
+        },
+        {
+          "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-09",
+          "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 2,
+      "source_funnel": {
+        "fetched": {
+          "engine": 2,
+          "feeds": 12,
+          "agent_reach": 21,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 2,
+          "feeds": 12,
+          "agent_reach": 6,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 20
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-25.json"
     }
   ]
 }
