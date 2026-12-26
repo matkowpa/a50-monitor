@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-26",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody z 9–10 grudnia 2026 r. dotyczą wyłącznie zachodniego odcinka OAW (A2/DK92 → S7) i nie zawierają żadnego wskazania wariantu, korytarza ani przetargu STEŚ dla odcinka wschodniego, w którym leży gmina Sobienie-Jeziory. Brak nowych sygnałów dla scenariusza północnego — score pozostaje na poziomie poprzedniej oceny (37).",
+      "rationale": "Nowe materiały domykają wybór najkorzystniejszego wariantu pierwszej i drugiej części OAW po zachodniej stronie Warszawy, a żaden z nich nie odnosi się do odcinka S7 → S17 → A2. To potwierdza jedynie tempo procedowania OAW jako całości, nie przesądza jednak niczego o przebiegu przez gminę Sobienie-Jeziory. Scenariusz północny wymagałby poprowadzenia trasy przez tereny zalewowe i obszar Natura 2000 Dolina Środkowej Wisły, co pozostaje silną barierą środowiskową i nie zostało w nowych dowodach w żaden sposób przełamane. Ponieważ dowody są sprzeczne z tezą scenariusza wyłącznie pośrednio i nie dotyczą jego strony gminy, score utrzymuję na 37, a confidence obniżam do poziomu niskiego z powodu braku rozstrzygających źródeł.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA przedstawiła samorządom najkorzystniejszy wariant drugiej części OAW po zachodniej stronie stolicy — komunikat nie dotyczy odcinka wschodniego przez powiat otwocki.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wskazanie najkorzystniejszego wariantu pierwszej części OAW również ogranicza się do przebiegu po zachodniej stronie aglomeracji.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wybrany odcinek zachodni ma 39,5 km i jest połączeniem dwóch analizowanych wariantów, co potwierdza, że decyzje wariantowe zapadają etapami dla poszczególnych części OAW, a nie dla całej trasy.",
+          "evidence_urls": [
+            "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-wariant-przebiegu-drugiej-czesci-obwodnicy-aglomeracji-warszawskiej-wybrany-st9382253"
+          ]
+        },
+        {
+          "claim": "Media lokalne i branżowe relacjonujące wybór wariantu OAW koncentrują się na odcinku zachodnim, nie wskazując żadnego korytarza na wschód od S7.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody z 9–10.12.2026 dotyczą wyłącznie zachodniego odcinka OAW (wskazanie najkorzystniejszych wariantów pierwszej i drugiej części po zachodniej stronie Warszawy) i nie odnoszą się do odcinka wschodniego ani do gminy Sobienie-Jeziory. Brak nowych sygnałów dla scenariusza południowego, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe materiały to komunikaty GDDKiA Oddział Warszawa i relacje mediów o rozstrzygnięciu wariantów zachodniej części OAW — odcinka położonego po przeciwnej stronie aglomeracji niż gmina Sobienie-Jeziory. Żaden z dowodów nie wskazuje wariantu, korytarza, studium ani przetargu STEŚ dla odcinka wschodniego (S7 → S17 → A2), który jedynie mógłby dotyczyć tej gminy. Zgodnie z rubryką dowód dotyczący innego fragmentu inwestycji nie modyfikuje score tego scenariusza, a jedynie obniża confidence. Utrzymuję score 18, spójny z poprzednią oceną i z odległym kalendarzem dla wschodniego odcinka (przetarg na STEŚ ok. 2027 r., rysunki wariantów ok. 2027/2028). Dodatkowo kontekst geograficzny (DK50 biegnie na północ od gminy, nie przez nią) osłabia przesłankę „korytarza DK50 przez środek gminy”, na której opierały się starsze analizy eksperckie.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejszy wariant drugiej części OAW po zachodniej stronie stolicy — rozstrzygnięcie dotyczy wyłącznie odcinka zachodniego, nie wschodniego.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Analogicznie wskazano najkorzystniejszy wariant pierwszej części OAW po zachodniej stronie Warszawy — brak jakiegokolwiek odniesienia do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Media ogólnopolskie opisują wybór wariantu drugiej części OAW o długości 39,5 km po zachodniej stronie aglomeracji, bez informacji o odcinku wschodnim.",
+          "evidence_urls": [
+            "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-wariant-przebiegu-drugiej-czesci-obwodnicy-aglomeracji-warszawskiej-wybrany-st9382253"
+          ]
+        },
+        {
+          "claim": "Lokalne serwisy w kontekście rozstrzygnięć z 9–10.12.2026 pytają o A50 w powiecie otwockim, ale nie podają żadnego wariantu ani korytarza dla gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim? - iOtwock.info",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-10",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcjJaLWdrSGNNNHljcFdhRjE5cDZOeUN3eG9nNlZqSzRnZUJVUUpsb1hJc09RTldZdW1pVFZEV1ZZQnN2YUVPbHdmeE5NT0xsQUR0N3FtSVNkMWw2OEhoODlrSk93M0FicVQ0?oc=5\" target=\"_blank\">Obwodnica Aglomeracji Warszawskiej: GDDKiA wybrała wariant zachodni. Co z A50 w powiecie otwockim?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iOtwock.info</font>",
+      "stance": "neutral"
+    },
+    {
+      "title": "Mazowieckie. Wariant przebiegu drugiej części Obwodnicy Aglomeracji Warszawskiej wybrany | TVN Warszawa",
+      "url": "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-wariant-przebiegu-drugiej-czesci-obwodnicy-aglomeracji-warszawskiej-wybrany-st9382253",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "10.12.2026, 21:14 Protest przeciwko budowie autostrady A50 Długość tego odcinka ma wynieść 39,5 kilometra, a przebieg jest połączeniem dwóch analizowanych wariantów. Odcinek w całości wytyczony został nowym śladem, na zachód od istniejącego",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskazaliśmy też wariant preferowany do dalszych prac. Nad przygo",
+      "stance": "neutral"
+    },
+    {
+      "title": "OAW. GDDKiA wskazała preferowany wariant zachodniego odcinka obwodnicy Warszawy - Grojec24.net",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-09",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEt3a2xmeXhSMnZVSXJicWNMSE9SczZkUGJxODZ0c0loVzFHdDRZV2dVcDllSnYxeDRqSUMyS1dINWp3bTVlTzFnNmZrWXR6dVdPNkdXNjRHZFVMWXNEQlJaTnZyRjkyc3h2dEliMFFqX05McVZTRE5KTkFzNVU1VEt3enNncUh2VzZkbk45WlYwd1g4TUZ5Yk1ORklNX1NYWlpRMTFtdndQNWJmS244ag?oc=5\" target=\"_blank\">OAW. GDDKiA wskazała preferowany wariant zachodniego odcinka obwodnicy Warszawy</a>&nbsp;",
+      "stance": "neutral"
+    },
+    {
+      "title": "Wiemy, którędy ma przebiegać nowa obwodnica Warszawy. GDDKiA wskazała wariant - Miejski Reporter",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxpTzZjaHdVR0lxTWF5VEkwZFNOT0I5azJEZ05BaWgxZ09oTWZZSkgxSThvLWxERjZxczBUSmNqWXV4ZVV0ZlhvajgzVTlDYmlFbkpsMTZKNFlKaEhraGVrRnpqMUpBR0tjejBSX0M0a3pkWkJ6S0F2eXlNUmRtTWxiOVdvVVBJN3hmNVJMekVseWozdDQxVDdPMmsyX0lpUTkxUTRB?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-09",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxpTzZjaHdVR0lxTWF5VEkwZFNOT0I5azJEZ05BaWgxZ09oTWZZSkgxSThvLWxERjZxczBUSmNqWXV4ZVV0ZlhvajgzVTlDYmlFbkpsMTZKNFlKaEhraGVrRnpqMUpBR0tjejBSX0M0a3pkWkJ6S0F2eXlNUmRtTWxiOVdvVVBJN3hmNVJMekVseWozdDQxVDdPMmsyX0lpUTkxUTRB?oc=5\" target=\"_blank\">Wiemy, którędy ma przebiegać nowa obwodnica Warszawy. GDDKiA wskazała wariant</a>&nbsp;&nbsp;<font colo",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 6,
+  "source_funnel": {
+    "fetched": {
+      "engine": 3,
+      "feeds": 9,
+      "agent_reach": 21,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 3,
+      "feeds": 9,
+      "agent_reach": 6,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 18
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-26.json"
+}
