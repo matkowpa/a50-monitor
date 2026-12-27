@@ -2,25 +2,30 @@
   "sources": {
     "gddkia-oaw": {
       "url": "https://www.gov.pl/web/gddkia-warszawa/projektujemy-zachodnia-czesc-obwodnicy-aglomeracji-warszawskiej",
-      "checked_at": "2026-12-26T09:52:56+00:00",
+      "checked_at": "2026-12-27T10:13:50+00:00",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "gddkia-a50s50": {
       "url": "https://www.gov.pl/web/gddkia/a50s50-od-dk92-do-s8",
-      "checked_at": "2026-12-26T09:53:27+00:00",
+      "checked_at": "2026-12-27T10:14:20+00:00",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "gmina-sobienie": {
       "url": "https://sobieniejeziory.pl/asp/aktualnosci,2",
-      "checked_at": "2026-12-26T09:53:57+00:00",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "checked_at": "2026-12-27T10:14:50+00:00",
+      "status": "ok",
+      "fingerprint": "9dbe9b076219b85d",
+      "title": "One moment, please...",
+      "chars": 80,
+      "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
+      "changed": false,
+      "baseline": true
     },
     "rdos-warszawa": {
       "url": "https://www.gov.pl/web/rdos-warszawa",
-      "checked_at": "2026-12-26T09:53:57+00:00",
+      "checked_at": "2026-12-27T10:14:50+00:00",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     }
