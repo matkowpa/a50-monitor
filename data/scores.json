@@ -10085,6 +10085,119 @@
         "merged": 10,
         "new": 0
       }
+    },
+    {
+      "date": "2026-12-29",
+      "scores": {
+        "north": {
+          "score": 37,
+          "confidence": "niska",
+          "summary": "Trzy nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92 k. Sochaczewa – S7 na południe od Warszawy) i nie zawierają żadnych informacji o wariantach odcinka wschodniego przez gminę Sobienie-Jeziory. Utrzymuję poprzednią ocenę 37%.",
+          "rationale": "Nowe materiały GDDKiA z 9–10.12.2026 wskazują najkorzystniejsze warianty pierwszej i drugiej części OAW po zachodniej stronie Warszawy, a komunikat o 60,4 km odcinku A50 wiąże DK92 w okolicach Sochaczewa z S7 na południe od Warszawy — to zadanie odrębne od odcinka wschodniego, którego dotyczy ten scenariusz. Żaden z nowych dowodów nie wskazuje wariantu przebiegu przez północny pas gminy Sobienie-Jeziory (między wsią a doliną Wisły), ani nie wyklucza takiego przebiegu. Zgodnie z kontekstem geograficznym północną granicę gminy wyznacza dolina Wisły z obszarem Natura 2000, co pozostaje głównym ograniczeniem dla wariantu północnego, ale nie pojawił się żaden oficjalny dokument, który by ten wariant potwierdzał lub eliminował. Brak nowych sygnałów oznacza brak podstaw do zmiany score — pozostaje 37%, a jakość dowodów dla tego scenariusza jest niska, bo dotyczą one innego odcinka inwestycji.",
+          "key_findings": [
+            {
+              "claim": "Nowy komunikat o A50 dotyczy wyłącznie pierwszego, 60,4 km fragmentu łączącego DK92 w okolicach Sochaczewa z S7 na południe od Warszawy, czyli odcinka zachodniego — nie wschodniego przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+              ]
+            },
+            {
+              "claim": "GDDKiA przedstawiła samorządom najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy (10.12.2026), co nie wnosi ustaleń o przebiegu przez północną część gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "GDDKiA wskazała najkorzystniejszy wariant pierwszej części OAW po zachodniej stronie (09.12.2026); dokument nie zawiera rozstrzygnięć dla odcinka wschodniego, więc nie zmienia oceny scenariusza północnego.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 37,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        },
+        "south": {
+          "score": 18,
+          "confidence": "niska",
+          "summary": "Nowe dowody dotyczą wyłącznie zachodniej części OAW (DK92 k. Sochaczewa – S7), a nie odcinka południowo-wschodniego, na którym leży gmina Sobienie-Jeziory. Brak jakiegokolwiek oficjalnego sygnału o wariancie prowadzącym trasę na południe od wsi, więc utrzymuję poprzednią ocenę.",
+          "rationale": "Trzy nowe pozycje to komunikaty i materiał medialny o zachodnim odcinku OAW: 60,4 km od DK92 w okolicach Sochaczewa do S7 na południe od Warszawy oraz wskazanie najkorzystniejszych wariantów pierwszej i drugiej części po zachodniej stronie Warszawy. Żaden z tych dowodów nie odnosi się do odcinka wschodniego (S7 – S17 – A2), którego dotyczy scenariusz, ani nie wskazuje wariantu przebiegu przez południową część gminy Sobienie-Jeziory. Zgodnie z rubryką dowód dotyczący innego fragmentu inwestycji nie zmienia score tego scenariusza, a jedynie obniża confidence. Utrzymuję score 18, czyli poniżej kotwicy bazowej 28, ponieważ nadal nie ma żadnego oficjalnego dokumentu (studium, raport OOŚ, DŚU, przetarg STEŚ dla odcinka wschodniego) potwierdzającego korytarz po południowej stronie wsi. Kolejnym momentem weryfikacji pozostaje przetarg na STEŚ odcinka południowo-wschodniego i publikacja wariantów.",
+          "key_findings": [
+            {
+              "claim": "Nowy materiał medialny opisuje wyłącznie pierwszy, 60,4-kilometrowy fragment A50 łączący DK92 w okolicach Sochaczewa z S7 na południe od Warszawy — czyli odcinek zachodni, nie wschodni.",
+              "evidence_urls": [
+                "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html"
+              ]
+            },
+            {
+              "claim": "GDDKiA wskazała najkorzystniejszy wariant drugiej części OAW po zachodniej stronie Warszawy — komunikat nie dotyczy przebiegu przez gminę Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+              ]
+            },
+            {
+              "claim": "GDDKiA wskazała najkorzystniejszy wariant pierwszej części OAW również po zachodniej stronie — brak w komunikacie odniesienia do odcinka wschodniego i gminy Sobienie-Jeziory.",
+              "evidence_urls": [
+                "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+              ]
+            }
+          ],
+          "trend_vs_prev": 0,
+          "score_raw": 18,
+          "evidence_grade": "official",
+          "delta_capped": false,
+          "change_reason": "official: bez zmiany"
+        }
+      },
+      "evidence": [
+        {
+          "title": "Tędy pobiegnie całkowicie nowa autostrada A50. Na początek 60 km - Top Car News",
+          "url": "https://topcarnews.net/pl/tedy-pobiegnie-cakowicie-nowa-autostrada-a50-na-poczatek-60-km-s2109.html",
+          "source": "grounding",
+          "published": "2026-12-10",
+          "snippet": "<strong>Liczący 60,4</strong> km fragment obwodnicy <strong>połączy drogę krajową 92 w okolicach Sochaczewa z drogą ekspresową S7 na południe od Warszawy</strong>.",
+          "stance": "neutral"
+        },
+        {
+          "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-10",
+          "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+          "stance": "neutral"
+        },
+        {
+          "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+          "source": "exa",
+          "published": "2026-12-09",
+          "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+          "stance": "neutral"
+        }
+      ],
+      "sources_found": 3,
+      "source_funnel": {
+        "fetched": {
+          "engine": 3,
+          "feeds": 9,
+          "agent_reach": 22,
+          "facebook": 0,
+          "official": 0
+        },
+        "fresh": {
+          "engine": 3,
+          "feeds": 9,
+          "agent_reach": 7,
+          "facebook": 0,
+          "official": 0
+        },
+        "merged": 19
+      },
+      "engine_status": "ok",
+      "assessment_path": "data/assessments/2026-12-29.json"
     }
   ]
 }
