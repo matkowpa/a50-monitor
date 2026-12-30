@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-30",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą zachodnich części OAW oraz lokalnego opracowania faktów i nie zawierają rozstrzygnięcia dla północnego pasa gminy Sobienie-Jeziory. Utrzymuję score 37 przy confidence niska.",
+      "rationale": "Poprzednia ocena 37 opierała się na braku oficjalnego wariantu wskazującego północny pas gminy. Komunikaty GDDKiA z 9–10.12.2026 dotyczą najkorzystniejszych wariantów pierwszej i drugiej części OAW po zachodniej stronie Warszawy, a nie odcinka wschodniego. Materiał Architektury-Murator opisuje projektanta północy i wariant zachodni, bez rozstrzygnięcia dla gminy Sobienie-Jeziory. Lokalne opracowanie sobienie.pl deklaruje rozdzielenie faktów od zapowiedzi, ale nie przedstawia zatwierdzonego wariantu przez północną część gminy, więc score pozostaje bez wyraźnej zmiany.",
+      "key_findings": [
+        {
+          "claim": "Komunikaty GDDKiA z 9–10.12.2026 dotyczą najkorzystniejszych wariantów pierwszej i drugiej części OAW po zachodniej stronie Warszawy, a nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Opis w Architekturze-Murator dotyczy projektu północy i wariantu zachodniego oraz kolejnych kroków dla odcinków zachodnich, bez rozstrzygnięcia dla północnego pasa gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://architektura.muratorplus.pl/prezentacje/infrastruktura/wielki-ring-wokol-warszawy-nabiera-ksztaltow-wazne-decyzje-dla-polnocnej-i-zachodniej-czesci-obwodnicy-aglomeracji-warszawskiej-aa-KuAN-3nLS-r8mf.html"
+          ]
+        },
+        {
+          "claim": "Lokalne opracowanie sobienie.pl deklaruje rozdzielenie faktów od zapowiedzi i nie przedstawia oficjalnego wariantu przebiegu przez północną część gminy.",
+          "evidence_urls": [
+            "https://sobienie.pl/a50"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Nowe dowody dotyczą wyłącznie zachodniej i północnej części OAW oraz lokalnego opracowania redakcyjnego, które nie wskazuje żadnego wariantu przez południową część gminy Sobienie-Jeziory. Brak oficjalnego sygnału o korytarzu przez tę stronę gminy, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Trzy z czterech nowych pozycji to komunikaty GDDKiA i materiał medialny o wskazaniu najkorzystniejszych wariantów pierwszej i drugiej części OAW po zachodniej stronie Warszawy oraz o wyborze projektanta północy — żaden nie odnosi się do odcinka wschodniego (S7 – S17 – A2), którego dotyczy scenariusz. Czwarty dowód to lokalne opracowanie redakcyjne sobienie.pl, które wprost rozdziela fakty od zapowiedzi i nie podaje wariantu przebiegu przez południową część gminy. Zgodnie z rubryką dowód dotyczący innej części inwestycji nie podnosi tego score, a jedynie osłabia confidence. Utrzymuję score blisko poprzedniej oceny (18), ponieważ nie pojawiło się żadne oficjalne wskazanie wariantu, studium czy przetargu dla odcinka wschodniego.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejsze warianty pierwszej i drugiej części OAW po zachodniej stronie Warszawy — dowody nie dotyczą odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Wybór projektanta północy i wariantu zachodniego pokazuje postęp procesu wyłącznie na odcinkach zachodnim i północnym, a nie na wschodnim.",
+          "evidence_urls": [
+            "https://architektura.muratorplus.pl/prezentacje/infrastruktura/wielki-ring-wokol-warszawy-nabiera-ksztaltow-wazne-decyzje-dla-polnocnej-i-zachodniej-czesci-obwodnicy-aglomeracji-warszawskiej-aa-KuAN-3nLS-r8mf.html"
+          ]
+        },
+        {
+          "claim": "Lokalne opracowanie sobienie.pl rozdziela fakty od zapowiedzi w sprawie A50 w gminie i nie wskazuje wariantu prowadzonego przez południową część gminy.",
+          "evidence_urls": [
+            "https://sobienie.pl/a50"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "Obwodnica Aglomeracji Warszawskiej. Wybrano projektanta północy i wariant zachodni. Kiedy budowa A50 i S50? - Architektura-Murator",
+      "url": "https://architektura.muratorplus.pl/prezentacje/infrastruktura/wielki-ring-wokol-warszawy-nabiera-ksztaltow-wazne-decyzje-dla-polnocnej-i-zachodniej-czesci-obwodnicy-aglomeracji-warszawskiej-aa-KuAN-3nLS-r8mf.html",
+      "source": "exa",
+      "published": "2026-12-18",
+      "snippet": "W przypadku najbardziej zaawansowanych odcinków zachodnich kolejnym krokiem po akceptacji wariantu przez Komisję Oceny Przedsięwzięć Inwestycyjnych będzie złożenie wniosków o decyzje środowiskowe do Regionalnego Dyrektora Ochrony Środowiska w Warszawie,",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    },
+    {
+      "title": "A50 a gmina Sobienie-Jeziory — co naprawdę wiadomo | Sobienie.pl",
+      "url": "https://sobienie.pl/a50",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "To opracowanie redakcji, nie pismo urzędu. Zebraliśmy dokumenty GDDKiA, uchwałę rady gminy i przepisy w jedno miejsce. Oficjalne stanowisko gminy znajdziesz na stronie urzędu. Rozdzielamy fakt, zapowiedź i domysł. Przy każdej informacji piszemy, z czego wynika. Tam, gdzie czegoś nie wiadomo, piszemy „nie wiadomo”, zamiast zgadywać. Raport · stan na 9 grudnia 2026 # A50 a nasza gmina. Od lipca w gm",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 4,
+  "source_funnel": {
+    "fetched": {
+      "engine": 2,
+      "feeds": 7,
+      "agent_reach": 12,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 2,
+      "feeds": 7,
+      "agent_reach": 7,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 16
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-30.json"
+}
