@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-31",
+  "scores": {
+    "north": {
+      "score": 37,
+      "confidence": "niska",
+      "summary": "Nowe dowody z grudnia 2026 r. dotyczą wyłącznie zachodniej części OAW (odcinki od S10/DK92 do S7, Tarczyn, Prażmów) i nie zawierają żadnego rozstrzygnięcia dla odcinka wschodniego ani dla gminy Sobienie-Jeziory. Brak nowych sygnałów dla pasa północnego gminy — score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Wszystkie nowe materiały (komunikaty GDDKiA z 9 i 10.12.2026, artykuł o A50 w gminie Tarczyn, relacja z gminy Prażmów, dokumenty Ministerstwa Infrastruktury) opisują wskazanie najkorzystniejszych wariantów OAW po zachodniej stronie Warszawy oraz zadanie od DK92 do S7 w etapie STEŚ — czyli obszar odległy od powiatu otwockiego. Żaden z dowodów nie wskazuje wariantu, korytarza, studium ani przetargu dotyczącego wschodniego odcinka A50, a tym bardziej pasa między wsią Sobienie-Jeziory a doliną Wisły. Zgodnie z rubryką brak nowych, istotnych dowodów oznacza utrzymanie poprzedniej wartości 37, mimo że kotwica ekspercka (45) pozostaje wyżej. Dodatkowo kontekst geograficzny (Natura 2000 Dolina Środkowej Wisły, tereny zalewowe na północy gminy) działa przeciwko lokalizacji nowego śladu w tym pasie, co uzasadnia pozostanie poniżej kotwicy. Confidence pozostaje niska ze względu na brak jakiegokolwiek oficjalnego dokumentu odnoszącego się do wariantów w tej gminie.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA w grudniu 2026 r. wskazała najkorzystniejsze warianty pierwszej i drugiej części OAW po zachodniej stronie Warszawy — rozstrzygnięcia dotyczą wyłącznie zachodu, nie odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw"
+          ]
+        },
+        {
+          "claim": "Komunikat GDDKiA o planach na 2026 r. wymienia OAW jako priorytet, ale opisuje odcinki od S10 do DK92 po zachodniej stronie Warszawy, bez odniesienia do wariantów na wschód od S7.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/2026-rok-to-nowe-kilometry-drog-w-uzytkowaniu-i-w-projektowaniu"
+          ]
+        },
+        {
+          "claim": "Dyskusja o przebiegu A50 w nowych materiałach dotyczy gminy Tarczyn (powiat piaseczyński) i liczby budynków do wyburzenia — obszar poza powiatem otwockim.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5"
+          ]
+        },
+        {
+          "claim": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych opisane przez gminę Prażmów dotyczy zachodniego odcinka OAW, nie wariantów w gminie Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo"
+          ]
+        },
+        {
+          "claim": "Dokumenty Ministerstwa Infrastruktury dotyczą zadania OAW od DK92 do S7 w etapie STEŚ i nie wskazują żadnego wariantu dla wschodniego odcinka ani dla pasa północnego gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9",
+            "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 37,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    },
+    "south": {
+      "score": 18,
+      "confidence": "niska",
+      "summary": "Wszystkie nowe dowody dotyczą zachodniej części OAW (odcinki S10–DK92 i DK92–S7, gminy Tarczyn i Prażmów) i nie odnoszą się do odcinka wschodniego S7–S17–A2, na którym leży gmina Sobienie-Jeziory. Brak nowych sygnałów dla scenariusza południowego, więc score pozostaje na poziomie poprzedniej oceny.",
+      "rationale": "Nowe pozycje to komunikaty GDDKiA o wskazaniu najkorzystniejszych wariantów pierwszej i drugiej części OAW po zachodniej stronie Warszawy oraz relacja z posiedzenia ZOPI w gminie Prażmów — żadna nie dotyczy odcinka wschodniego. Materiał o A50 przez gminę Tarczyn opisuje skalę wyburzeń na zachodzie, nie przebieg przez powiat otwocki. Dokumenty ministerialne potwierdzają, że OAW od DK92 do S7 jest na etapie STEŚ, a dla odcinka wschodniego nie wskazano żadnego wariantu. Zgodnie z rubryką brak istotnych dowodów dla tego scenariusza oznacza utrzymanie score i niską confidence; dodatkowo kontekst geograficzny (DK50 na północ od gminy) osłabia przesłankę korytarza wzdłuż DK50 przez południe gminy.",
+      "key_findings": [
+        {
+          "claim": "GDDKiA wskazała najkorzystniejsze warianty pierwszej i drugiej części OAW wyłącznie po zachodniej stronie Warszawy — nie dotyczy to odcinka wschodniego przez gminę Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+            "https://www.gov.pl/web/gddkia-warszawa/2026-rok-to-nowe-kilometry-drog-w-uzytkowaniu-i-w-projektowaniu"
+          ]
+        },
+        {
+          "claim": "Posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych w GDDKiA relacjonowane przez gminę Prażmów dotyczy wariantu zachodniego, bez odniesienia do gminy Sobienie-Jeziory.",
+          "evidence_urls": [
+            "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo"
+          ]
+        },
+        {
+          "claim": "Materiał o A50 przez gminę Tarczyn koncentruje się na wyburzeniach i przyszłości Prażmowa, czyli na zachodnim odcinku OAW.",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5"
+          ]
+        },
+        {
+          "claim": "Dokumenty ministerialne sytuują zadanie OAW od DK92 do S7 na etapie STEŚ i nie wskazują rozstrzygnięć dla odcinka wschodniego.",
+          "evidence_urls": [
+            "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58",
+            "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9"
+          ]
+        }
+      ],
+      "trend_vs_prev": 0,
+      "score_raw": 18,
+      "evidence_grade": "official",
+      "delta_capped": false,
+      "change_reason": "official: bez zmiany"
+    }
+  },
+  "evidence": [
+    {
+      "title": "2026 rok to nowe kilometry dróg w użytkowaniu i w projektowaniu - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/2026-rok-to-nowe-kilometry-drog-w-uzytkowaniu-i-w-projektowaniu",
+      "source": "exa",
+      "published": "2026-12-30",
+      "snippet": "### Obwodnica Aglomeracji Warszawskiej – priorytet dla Warszawy i metropolii Wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Chodzi o odcinki od S10 do DK92 oraz od DK92 do S7 na południe od stolicy. Kolejnym etapem będzie posiedzenie Komisji Oceny Przedsięwzięć Inwestycyjnych (KOPI) przy Generalnym Dyrektorze Dróg Krajowych i Autostrad. Dopiero po nim złożymy d",
+      "stance": "neutral"
+    },
+    {
+      "title": "A50 przez gminę Tarczyn. Setki budynków do wyburzenia i niepewna przyszłość Prażmowa - Przegląd Piaseczyński",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5",
+      "source": "Google News: A50 przebieg",
+      "published": "2026-12-15",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2MyMWlhdEM3aktVVnduVHhldEgzSUVBdW5VSDFDUWVJSEFHdXZHYjdNVkNFajBKRW5UN0h6aWlWdE54S1BfeXlPb0NrOHN3Mm5DOWFvUE5YSTJCRlZwNXhzWE14UDFCbG9YcE1GVnZoUFVUYVNBNlR5ZmI3S3hxUHR4Y2ZxdXJrTWVkaGNnQ0JFYmgxMkVnNk9iQkttVm1tQUJ4XzVWTkUzb29wVGJpMk0tUXduZ3dCeWhmRjFfMEhJQk1uSTBaRVpHLTRzQQ?oc=5\" target=\"_blank\">A50 przez gminę Tarczyn. Setki budynków do wyburz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Poznaliśmy najkorzystniejszy wariant drugiej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/poznalismy-najkorzystniejszy-wariant-drugiej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-10",
+      "snippet": "## Poznaliśmy najkorzystniejszy wariant drugiej części OAW 10.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem drugiej części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od S10 do DK92 na zachód od Warszawy. Wczoraj zaprezentowaliśmy rozwiązania dla odcinka OAW od DK92 do S7 na południe od stolicy. Wskaz",
+      "stance": "neutral"
+    },
+    {
+      "title": "Znamy najkorzystniejszy wariant pierwszej części OAW - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/znamy-najkorzystniejszy-wariant-pierwszej-czesci-oaw",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "## Znamy najkorzystniejszy wariant pierwszej części OAW 09.12.2026 Przedstawiliśmy samorządom efekt prac nad przebiegiem pierwszej z dwóch części Obwodnicy Aglomeracji Warszawskiej (OAW) po zachodniej stronie stolicy. Wskazaliśmy najkorzystniejszy wariant przebiegu trasy od DK92 do S7 na południe od Warszawy. Nad przygotowaniem Studium techniczno-ekonomiczno-środowiskowego (STEŚ) dla dwóch odcinkó",
+      "stance": "neutral"
+    },
+    {
+      "title": "OAW – co się dziś wydarzyło? - Aktualności - Gmina Prażmów - WWW - Gmina Prażmów",
+      "url": "https://www.prazmow.pl/gmina/aktualnosci/oaw-co-sie-dzis-wydarzylo",
+      "source": "exa",
+      "published": "2026-12-09",
+      "snippet": "09.12.2026 #### Z profilu Facebook Michał Kmiecik - Wójt Gminy Prażmów. Dziś w siedzibie centrali Generalnej Dyrekcji Dróg Krajowych i Autostrad odbyło się posiedzenie Zespołu Oceny Przedsięwzięć Inwestycyjnych (ZOPI). Spotkanie miało charakter regionalny i było organizowane przez warszawski oddział GDDKiA. Formalnie decyzja o wyborze wariantu zapadnie dopiero na KOPI, czyli Komisji Oceny Przedsię",
+      "stance": "neutral"
+    },
+    {
+      "title": "Minister Infrastruktury",
+      "url": "https://www.gov.pl/attachment/5ce5b55c-605c-4106-b372-797262bc50e9",
+      "source": "exa",
+      "published": "",
+      "snippet": "UZASADNIENIE Obwodnica Aglomeracji Warszawskiej (A50/S50), czyli OAW to zadanie ujęte do realizacji w ramach Rządowego Programu Budowy Dróg Krajowych do 2030 r. (z perspektywą do 2033 r.) uzupełniającego - od S7 (bez węzła) do DK79 (z węzłem) nie rozpoczęto jeszcze prac projektowych etapu STEŚ. W kontekście prowadzonych prac przygotowawczych do budowy Obwodnicy Aglomeracji Warszawskiej warto podkr",
+      "stance": "neutral"
+    },
+    {
+      "title": "Minister Infrastruktury",
+      "url": "https://www.gov.pl/attachment/95669466-2658-467c-b05c-d794b8199e58",
+      "source": "exa",
+      "published": "",
+      "snippet": "OAW od drogi krajowej nr 92 (bez węzła) do drogi ekspresowej S7 etap opracowania dokumentacji Studium Techniczno-Ekonomiczno-Środowiskowego (STEŚ). Co istotne, w ramach aktualnego etapu prac żaden z dotychczas przedstawionych wariantów przebiegu OAW na odcinku od drogi krajowej nr 92 (bez węzła) do drogi ekspresowej S7 (z węzłem) nie jest preferowany ani rekomendowany do wniosku 0 wydanie decyzji",
+      "stance": "neutral"
+    }
+  ],
+  "sources_found": 7,
+  "source_funnel": {
+    "fetched": {
+      "engine": 1,
+      "feeds": 7,
+      "agent_reach": 23,
+      "facebook": 0,
+      "official": 0
+    },
+    "fresh": {
+      "engine": 1,
+      "feeds": 7,
+      "agent_reach": 9,
+      "facebook": 0,
+      "official": 0
+    },
+    "merged": 17
+  },
+  "engine_status": "ok",
+  "assessment_path": "data/assessments/2026-12-31.json"
+}

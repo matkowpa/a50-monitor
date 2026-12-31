@@ -287,6 +287,18 @@
       "grade": "media",
       "confirmed": false,
       "snippet": "W przypadku najbardziej zaawansowanych odcinków zachodnich kolejnym krokiem po akceptacji wariantu przez Komisję Oceny Przedsięwzięć Inwestycyjnych będzie złożenie wniosków o decyzje środowiskowe do Regionalnego Dyrektora Ochrony Środowiska"
+    },
+    {
+      "id": "216479dc7c26",
+      "date": "2026-12-31",
+      "type": "variant",
+      "type_label": "wariant przebiegu",
+      "title": "2026 rok to nowe kilometry dróg w użytkowaniu i w projektowaniu - Generalna Dyrekcja Dróg Krajowych i Autostrad- Oddział Warszawa - Portal Gov.pl",
+      "url": "https://www.gov.pl/web/gddkia-warszawa/2026-rok-to-nowe-kilometry-drog-w-uzytkowaniu-i-w-projektowaniu",
+      "host": "gov.pl",
+      "grade": "official",
+      "confirmed": true,
+      "snippet": "### Obwodnica Aglomeracji Warszawskiej – priorytet dla Warszawy i metropolii Wskazaliśmy najkorzystniejszy wariant przebiegu OAW po zachodniej stronie Warszawy. Chodzi o odcinki od S10 do DK92 oraz od DK92 do S7 na południe od stolicy. Kole"
     }
   ]
 }
